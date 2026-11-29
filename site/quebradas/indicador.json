@@ -1,12 +1,6 @@
 {
-"generado": "2026-11-29T19:02Z",
+"generado": "2026-11-29T21:21Z",
 "lluvia_prevista": {
-"AIFS": {
-"corrida": "20261129_12",
-"mm6": 0.2,
-"mm24": 0.5,
-"mm48": 1.2
-},
 "GFS": {
 "corrida": "20261129_12",
 "mm6": 0.0,
@@ -14,8 +8,8 @@
 "mm48": 0.4
 }
 },
-"mm6": 0.2,
-"mm24": 0.5,
+"mm6": 0.0,
+"mm24": 0.1,
 "horas_lluvia_7d": {},
 "factor_antecedente": 1.0,
 "parametros": {
@@ -37,9 +31,9 @@
 {
 "id": 1,
 "nombre": "Quebrada de Apoquindo (San Carlos de Apoquindo)",
-"p6": 0.027,
-"p24": 0.027,
-"p": 0.027,
+"p6": 0.026,
+"p24": 0.026,
+"p": 0.026,
 "nivel": "bajo",
 "mm_atencion": 10.0,
 "mm_aviso": 16.2

@@ -33544,3 +33544,88 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-11-29 06:05:23,lebu,Lebu,,2026-12-01,2,13,21,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
 2026-11-29 06:05:23,lebu,Lebu,,2026-12-02,3,12,22,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-11-29 06:05:23,lebu,Lebu,,2026-12-03,4,13,22,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-11-29 11:26:27,stgoc,Santiago Sector Centro,,2026-11-29,0,,27,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:27,stgoc,Santiago Sector Centro,,2026-11-30,1,14,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:26:27,stgoc,Santiago Sector Centro,,2026-12-01,2,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:27,stgoc,Santiago Sector Centro,,2026-12-02,3,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:27,stgoc,Santiago Sector Centro,,2026-12-03,4,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:34,colina,Colina,,2026-11-29,0,,27,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:34,colina,Colina,,2026-11-30,1,13,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:26:34,colina,Colina,,2026-12-01,2,12,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:34,colina,Colina,,2026-12-02,3,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:34,colina,Colina,,2026-12-03,4,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:40,melipilla,Melipilla,,2026-11-29,0,,25,0,mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:40,melipilla,Melipilla,,2026-11-30,1,14,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:26:40,melipilla,Melipilla,,2026-12-01,2,12,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:40,melipilla,Melipilla,,2026-12-02,3,12,27,0,madrugada: Nublado / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-11-29 11:26:40,melipilla,Melipilla,,2026-12-03,4,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:45,curacavi,Curacaví,,2026-11-29,0,,26,0,mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:45,curacavi,Curacaví,,2026-11-30,1,14,28,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:26:45,curacavi,Curacaví,,2026-12-01,2,12,28,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:45,curacavi,Curacaví,,2026-12-02,3,13,28,0,madrugada: Nublado / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-11-29 11:26:45,curacavi,Curacaví,,2026-12-03,4,11,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:54,snjosemaipo,San José de Maipo,,2026-11-29,0,,27,0,mañana: Nublado variando a despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:54,snjosemaipo,San José de Maipo,,2026-11-30,1,12,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:26:54,snjosemaipo,San José de Maipo,,2026-12-01,2,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:54,snjosemaipo,San José de Maipo,,2026-12-02,3,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:26:54,snjosemaipo,San José de Maipo,,2026-12-03,4,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:00,stgon,Santiago Sector Norte,,2026-11-29,0,,27,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:00,stgon,Santiago Sector Norte,,2026-11-30,1,13,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:27:00,stgon,Santiago Sector Norte,,2026-12-01,2,12,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:00,stgon,Santiago Sector Norte,,2026-12-02,3,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:00,stgon,Santiago Sector Norte,,2026-12-03,4,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:12,stgoo,Santiago Sector Oriente,SCTB,2026-11-29,0,,27,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:12,stgoo,Santiago Sector Oriente,SCTB,2026-11-30,1,14,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:27:12,stgoo,Santiago Sector Oriente,SCTB,2026-12-01,2,14,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:12,stgoo,Santiago Sector Oriente,SCTB,2026-12-02,3,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:12,stgoo,Santiago Sector Oriente,SCTB,2026-12-03,4,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:48,stgos,Santiago Sector Sur,,2026-11-29,0,,26,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:48,stgos,Santiago Sector Sur,,2026-11-30,1,13,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:27:48,stgos,Santiago Sector Sur,,2026-12-01,2,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:48,stgos,Santiago Sector Sur,,2026-12-02,3,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:48,stgos,Santiago Sector Sur,,2026-12-03,4,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:53,stgop,Santiago Sector Poniente,SCEL,2026-11-29,0,,26,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:53,stgop,Santiago Sector Poniente,SCEL,2026-11-30,1,14,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:27:53,stgop,Santiago Sector Poniente,SCEL,2026-12-01,2,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:53,stgop,Santiago Sector Poniente,SCEL,2026-12-02,3,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:27:53,stgop,Santiago Sector Poniente,SCEL,2026-12-03,4,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:01,rancagua,Rancagua,,2026-11-29,0,,25,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:01,rancagua,Rancagua,,2026-11-30,1,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:01,rancagua,Rancagua,,2026-12-01,2,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:28:01,rancagua,Rancagua,,2026-12-02,3,13,28,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:01,rancagua,Rancagua,,2026-12-03,4,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:08,rengo,Rengo,,2026-11-29,0,,26,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:08,rengo,Rengo,,2026-11-30,1,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:08,rengo,Rengo,,2026-12-01,2,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:28:08,rengo,Rengo,,2026-12-02,3,13,28,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:08,rengo,Rengo,,2026-12-03,4,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:14,snfernando,San Fernando,,2026-11-29,0,,25,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:14,snfernando,San Fernando,,2026-11-30,1,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:14,snfernando,San Fernando,,2026-12-01,2,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:28:14,snfernando,San Fernando,,2026-12-02,3,12,27,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:14,snfernando,San Fernando,,2026-12-03,4,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:22,stacruz,Santa Cruz,,2026-11-29,0,,26,0,mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:22,stacruz,Santa Cruz,,2026-11-30,1,11,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:22,stacruz,Santa Cruz,,2026-12-01,2,12,28,0,madrugada: Nublado / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-11-29 11:28:22,stacruz,Santa Cruz,,2026-12-02,3,11,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-11-29 11:28:22,stacruz,Santa Cruz,,2026-12-03,4,11,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:37,olmue,Villa Alemana/Quilpué,,2026-11-29,0,,25,0,mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:37,olmue,Villa Alemana/Quilpué,,2026-11-30,1,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:28:37,olmue,Villa Alemana/Quilpué,,2026-12-01,2,13,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:28:37,olmue,Villa Alemana/Quilpué,,2026-12-02,3,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:37,olmue,Villa Alemana/Quilpué,,2026-12-03,4,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:52,calera,La Calera/Quillota,,2026-11-29,0,,26,0,mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:52,calera,La Calera/Quillota,,2026-11-30,1,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:28:52,calera,La Calera/Quillota,,2026-12-01,2,13,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:28:52,calera,La Calera/Quillota,,2026-12-02,3,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:28:52,calera,La Calera/Quillota,,2026-12-03,4,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:29:02,andes,Los Andes,,2026-11-29,0,,30,0,mañana: Cubierto variando a despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:29:02,andes,Los Andes,,2026-11-30,1,13,31,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:29:02,andes,Los Andes,,2026-12-01,2,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:29:02,andes,Los Andes,,2026-12-02,3,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:29:02,andes,Los Andes,,2026-12-03,4,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:29:07,snfelipe,San Felipe,,2026-11-29,0,,30,0,mañana: Nublado variando a despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:29:07,snfelipe,San Felipe,,2026-11-30,1,13,31,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-11-29 11:29:07,snfelipe,San Felipe,,2026-12-01,2,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-11-29 11:29:07,snfelipe,San Felipe,,2026-12-02,3,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-11-29 11:29:07,snfelipe,San Felipe,,2026-12-03,4,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial

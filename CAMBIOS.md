@@ -7,6 +7,8 @@ Sitio: https://panchodigevo.github.io/earth2-chile-verificacion/
 ## 2-dic-2026
 
 - **Pestaña Aviso** (`aviso.html`, `verificacion/aviso_pagina.py`): cómo le llegaría a un equipo municipal de emergencias el aviso de impacto de su comuna, para cualquiera de las 352. Arriba, los avisos, alertas y alarmas oficiales de la DMC; luego el aviso de las próximas 72 horas con su nivel (sin aviso, atención, aviso de impacto), qué puede pasar y qué se puede hacer para cada riesgo (frío, calor, lluvia fuerte, viento, nieve, tiempo de incendio, tormentas y, en Santiago oriente, quebradas quemadas), lo que conviene vigilar más adelante, el mensaje corto listo para WhatsApp o SMS y cuánto confiar en el pronóstico en esa comuna. Sale solo de los datos que el sitio ya publica (50 escenarios de AIFS-ENS, ambiente de tormentas de GFS, indicador de quebradas). Reglas a la vista: aviso de impacto desde 60 % de los escenarios, atención desde 30 %; las tormentas llegan a lo más a atención. Es un ejemplo de producto, no una alerta. Enlazada desde Resumen.
+- **En vivo ya no se apaga**: GitHub larga los flujos programados con horas de atraso (En vivo estuvo hasta 22 horas apagado y la lectura horaria de estaciones corrió dos veces al día). Ahora cada vuelta de En vivo encadena la siguiente al terminar, y cada 15 minutos revisa y dispara lo que no partió a tiempo: estaciones y seguimiento (cada hora) y la verificación (cada 6 horas). El seguimiento tiene 55 minutos en vez de 40.
+- **Avisos de la DMC atrasados, a la vista**: cuando la última lectura del Sistema de Alerta de la DMC tiene más de 3 horas, la línea "sin avisos" lo dice y manda al mapa oficial.
 
 ## 12-nov-2026
 

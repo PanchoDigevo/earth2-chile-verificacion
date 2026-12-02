@@ -66,7 +66,7 @@ CSS = """
 .av-items li{border:1px solid var(--line-soft,var(--line));border-left:5px solid var(--medio);border-radius:8px;padding:10px 14px;display:grid;gap:4px}
 .av-items li.aviso{border-left-color:var(--alto)}
 .av-items .tt{font-weight:600;font-size:16px}
-.av-items .pr{font-family:var(--font-data);font-size:14px}
+.av-items .pr{font-size:14px;color:var(--muted)}
 .av-items p{margin:0;max-width:78ch;font-size:15px}
 .av-items .k{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-right:4px}
 .av-dias{display:flex;gap:4px;flex-wrap:wrap;margin:2px 0}
@@ -115,7 +115,7 @@ JS = r"""<script>
     // tormentas: ensamble (chubasco convectivo) y ambiente de GFS a 72 h; a lo más «atención»
     const pt = c.p.tormenta ? niveles(c.p.tormenta, i0) : null, tr = (P && P.comunas[id] && P.comunas[id].tr72) || [];
     if ((pt && pt.nivel) || tr.length) {
-      const cuando = y(tr.map(t => `${dia(t.f)} entre las ${t.desde} y las ${t.hasta} h`));
+      const cuando = y(tr.map(t => t.desde === t.hasta ? `${dia(t.f)} hacia las ${t.hasta} h` : `${dia(t.f)} entre las ${t.desde} y las ${t.hasta} h`));
       const ens = pt && pt.nivel;               // el ensamble solo cuenta si él mismo llega a «atención»
       out.push({...A.tormenta, nivel: 'atencion', max: ens ? pt.max : null, dias: ens ? pt.dias : [], caso: caso('tormenta'), gfs: cuando,
                 gfsDias: [...new Set(tr.map(t => dia(t.f)))], fuerte: tr.some(t => t.n >= 2)});

@@ -124,7 +124,7 @@ JS = r"""<script>
     caja.innerHTML = lista.length
       ? `<strong class="t">Para ${esc(nombre)}, la Dirección Meteorológica de Chile tiene ${conteo(lista)} vigente${lista.length === 1 ? "" : "s"}</strong>
          <ul>${lista.map(a => item(a, a.comunas[id])).join("")}</ul>` + pie().replace("__EXTRA__", "")
-      : `<p class="pie">Sin avisos, alertas ni alarmas de la Dirección Meteorológica de Chile para ${esc(nombre)} (lectura de ${hora(D.generado)}). <a href="__MAPA__" rel="noopener">Mapa oficial</a></p>`;
+      : `<p class="pie">Sin avisos, alertas ni alarmas de la Dirección Meteorológica de Chile para ${esc(nombre)} (lectura de ${hora(D.generado)}${Date.now() / 1000 - D.generado > 3 * 3600 ? "; está atrasada, revise el mapa oficial" : ""}). <a href="__MAPA__" rel="noopener">Mapa oficial</a></p>`;
     caja.hidden = false;
   }
   // lista(id): los vigentes que tocan esa comuna (null si todavía no se leen), para quien arme su propio texto (Aviso)

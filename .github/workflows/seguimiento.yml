@@ -24,7 +24,7 @@ concurrency:
 jobs:
   seguir:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     env:
       EVENTO: ${{ inputs.evento || '2026-10-20-rm' }}
       DESDE: ${{ inputs.desde || '2026-10-20 00:00' }}

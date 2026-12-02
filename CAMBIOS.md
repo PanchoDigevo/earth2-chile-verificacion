@@ -4,6 +4,10 @@ Lo hecho, en orden inverso y en simple. Los commits automáticos (verificación,
 
 Sitio: https://panchodigevo.github.io/earth2-chile-verificacion/
 
+## 2-dic-2026
+
+- **Pestaña Aviso** (`aviso.html`, `verificacion/aviso_pagina.py`): cómo le llegaría a un equipo municipal de emergencias el aviso de impacto de su comuna, para cualquiera de las 352. Arriba, los avisos, alertas y alarmas oficiales de la DMC; luego el aviso de las próximas 72 horas con su nivel (sin aviso, atención, aviso de impacto), qué puede pasar y qué se puede hacer para cada riesgo (frío, calor, lluvia fuerte, viento, nieve, tiempo de incendio, tormentas y, en Santiago oriente, quebradas quemadas), lo que conviene vigilar más adelante, el mensaje corto listo para WhatsApp o SMS y cuánto confiar en el pronóstico en esa comuna. Sale solo de los datos que el sitio ya publica (50 escenarios de AIFS-ENS, ambiente de tormentas de GFS, indicador de quebradas). Reglas a la vista: aviso de impacto desde 60 % de los escenarios, atención desde 30 %; las tormentas llegan a lo más a atención. Es un ejemplo de producto, no una alerta. Enlazada desde Resumen.
+
 ## 12-nov-2026
 
 Revisión general del sitio; se arregló lo que estaba quieto o mal contado.

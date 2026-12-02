@@ -27,6 +27,7 @@ SECCIONES = [
     ("eventos", "eventos.html", 'Eventos<span class="largo">2026</span>'),
     ("quebradas", "quebradas.html", "Quebradas"),
     ("escenarios", "escenarios.html", "Escenarios"),
+    ("aviso", "aviso.html", "Aviso"),
     ("envivo", "envivo.html", "En vivo"),
     ("gemelo", "gemelo.html", "Gemelo"),
     ("metodo", "metodo.html", "Método"),
@@ -254,7 +255,7 @@ ETAPAS = [
      "con lo que mide cada una en este momento, junto a la referencia oficial: el pronóstico y el modelo WRF de la Dirección Meteorológica "
      "de Chile, verificados con la misma vara. Sobre eso: pronóstico por comuna a 48 h y 15 días, 16 escenarios con el ensamble de IA de ECMWF, "
      "dos avisos de tormenta (ambiente a 72 h y salto de rayos del GOES-19 cada 5 min), monitor de lluvia y nieve en la cordillera, "
-     "quebradas quemadas con respuesta por dirección, 76 cámaras públicas y el gemelo del lugar con la nieve pintada sobre el terreno."),
+     "quebradas quemadas con respuesta por dirección, un aviso de impacto de ejemplo para municipios, 76 cámaras públicas y el gemelo del lugar con la nieve pintada sobre el terreno."),
     ("En curso", "curso",
      "Correr nosotros, en las GPUs del POD, modelos globales de Earth-2. FourCastNet 3 ya corre en una GPU del POD de Santiago y sus "
      "primeras corridas comprobadas aparecen en Tu zona como FCN3, pero todavía no llega en cada corrida: falta que la función corra la "

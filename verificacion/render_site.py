@@ -871,6 +871,7 @@ def pagina_resumen(est, ahora, ll=None):
         k = q["cuenta"]
         estado = (f'{k["aviso"]} en aviso y {k["atencion"]} en atención' if (k["aviso"] or k["atencion"]) else "todas en nivel bajo")
         puertas.append(f'<a href="quebradas.html"><span class="q">Quebradas de Santiago oriente</span><p>{q["n_quemadas"]} quebradas con laderas quemadas: {estado}.</p><span class="ir">Ver el mapa →</span></a>')
+    puertas.append('<a href="aviso.html"><span class="q">Aviso para municipios</span><p>Cómo le llegaría a un equipo de emergencias lo que puede pasar en su comuna en 72 horas, con el mensaje corto listo. Ejemplo de producto.</p><span class="ir">Ver el ejemplo →</span></a>')
     puertas.append('<a href="envivo.html"><span class="q">En vivo</span><p>Rayos del satélite GOES-19 y lluvia medida en las estaciones, cada pocos minutos.</p><span class="ir">Ver ahora →</span></a>')
     if ev:
         corto = EVENTOS.get(ev["evento"], (ev["evento"], ev["evento"]))[1]
@@ -1109,6 +1110,8 @@ def render_site(pts):
         import envivo_pagina                 # pestaña En vivo: armazón; los datos los lee el navegador
         print(f"site/envivo.html ({envivo_pagina.pagina(head, escribir, ahora)} KB) listo")
         print(f"site/pronostico.html ({pronostico_pagina.pagina(head, escribir, est, pts, ahora)} KB) listo")
+        import aviso_pagina                  # Aviso: cómo le llegaría el aviso de impacto a un municipio (ejemplo)
+        print(f"site/aviso.html ({aviso_pagina.pagina(head, escribir, ahora)} KB) listo")
         import gemelo_pagina                 # Gemelo: un lugar con su cámara, ahora, viene, escenarios y simulador
         print(f"site/gemelo.html ({gemelo_pagina.pagina(head, escribir, ahora)} KB) listo")
         import zoom_pagina                   # "Por qué 4 km": antes y después de una tormenta real

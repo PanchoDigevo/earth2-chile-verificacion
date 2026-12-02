@@ -127,7 +127,8 @@ JS = r"""<script>
       : `<p class="pie">Sin avisos, alertas ni alarmas de la Dirección Meteorológica de Chile para ${esc(nombre)} (lectura de ${hora(D.generado)}). <a href="__MAPA__" rel="noopener">Mapa oficial</a></p>`;
     caja.hidden = false;
   }
-  window.avisosDMC = {comuna: comuna};
+  // lista(id): los vigentes que tocan esa comuna (null si todavía no se leen), para quien arme su propio texto (Aviso)
+  window.avisosDMC = {comuna: comuna, lista: id => D ? vigentes().filter(a => a.comunas && id in a.comunas) : null};
   fetch("__RAW__?t=" + Math.floor(Date.now() / 600000)).then(r => r.ok ? r.json() : null).then(d => {
     if (!d) return; D = d;
     if (MODO === "comuna") { if (pedida) comuna(pedida[0], pedida[1]); } else if (MODO === "comunas") grupo(); else pais();

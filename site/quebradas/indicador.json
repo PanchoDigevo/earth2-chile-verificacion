@@ -1,11 +1,11 @@
 {
-"generado": "2026-12-03T10:59Z",
+"generado": "2026-12-03T14:35Z",
 "lluvia_prevista": {
 "AIFS": {
-"corrida": "20261203_00",
+"corrida": "20261203_06",
 "mm6": 0.0,
 "mm24": 0.4,
-"mm48": 1.6
+"mm48": 1.9
 },
 "GFS": {
 "corrida": "20261203_06",

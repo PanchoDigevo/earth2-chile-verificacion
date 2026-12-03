@@ -118,7 +118,7 @@ def prueba(R):
         filas = []
         for x in e["dias"]:
             o = x.get("obs")
-            med = (f"{chip(o['partes'])} <span class='small muted'>{num(o['t'], 0)} °C · {num(o['hr'], 0)} % · {num(o['v'], 0)} km/h</span>" if o else "<span class='muted'>sin dato</span>")
+            med = (f"{chip(o['partes'])} <span class='small muted'>{num(o['t'], 1)} °C · {num(o['hr'], 0)} % · {num(o['v'], 0)} km/h</span>" if o else "<span class='muted'>sin dato</span>")
             fcs = []
             for mod in ("IFS", "AIFS"):
                 for da in ("3", "2", "1"):

@@ -14,6 +14,7 @@ on:
         default: true
 permissions:
   contents: write
+  actions: write
 jobs:
   tramo:
     runs-on: ubuntu-latest
@@ -65,3 +66,6 @@ jobs:
           git add hindcast/incendio_forestal/pares.csv hindcast/incendio_forestal/resumen.json
           git commit -m "prueba de tiempo de incendio forestal, verano 2025-2026" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 10; done
+          gh workflow run escenarios.yml || true     # rehace la página Escenarios con la prueba
+        env:
+          GH_TOKEN: ${{ github.token }}

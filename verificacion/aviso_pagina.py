@@ -1,5 +1,5 @@
 """Pestaña Aviso: cómo se vería el aviso de impacto que recibe un equipo municipal de emergencias, para cualquiera de las
-352 comunas, armado con los datos que el sitio ya publica. Es un ejemplo de producto: este sitio no emite alertas.
+345 comunas, armado con los datos que el sitio ya publica. Es un ejemplo de producto: este sitio no emite alertas.
 
 Fuentes (todas se leen en el navegador):
   datos/escenarios_15d.json   probabilidad de cada caso del catálogo en los 50 escenarios de AIFS-ENS, por comuna y día

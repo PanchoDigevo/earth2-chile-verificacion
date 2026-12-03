@@ -1,4 +1,4 @@
-"""Pronóstico en el centro de cada comuna de Chile (verificacion/comunas.csv, 352 comunas desde Wikidata) y en las estaciones
+"""Pronóstico en el centro de cada comuna de Chile (verificacion/comunas.csv, 345 comunas desde Wikidata) y en las estaciones
 de la DMC (estaciones/catalogo.csv), leído de los mismos GRIB globales que ya se bajan para los aeródromos.
 
 Lo llama verify.py por cada GRIB. Escribe data/pronostico_comunas.csv (modelo, run, lead_h, valid, id, t_fc, w_fc, tp_fc) con

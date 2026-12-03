@@ -1,7 +1,7 @@
 """Pestaña Pronóstico (site/pronostico.html): el tiempo que viene en cada comuna de Chile, como lo espera cualquier persona
 (ahora, próximas 48 horas, 15 días), armado con lo que este sitio ya verifica.
 
-- Comunas: verificacion/comunas.csv (352, desde Wikidata). El pronóstico es el del punto de grilla de 25 km que contiene a la comuna.
+- Comunas: verificacion/comunas.csv (345, desde Wikidata). El pronóstico es el del punto de grilla de 25 km que contiene a la comuna.
 - 48 h: data/pronostico_comunas.csv (última corrida de AIFS, IFS, GFS y los modelos propios de Earth-2). Un solo pronóstico: el
   promedio de los modelos, cada uno ajustado con el error que tuvo, a esa hora del día en los últimos 30 días, en un aeródromo que
   cae en el MISMO cuadrado de 0,25° que la comuna (el error es del cuadrado: Tobalaba falla −6,5 °C en la tarde porque su cuadrado

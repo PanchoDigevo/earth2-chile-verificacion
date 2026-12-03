@@ -16,7 +16,7 @@ Faenas (escenarios/faenas.csv): con los mismos 50 escenarios, la probabilidad de
   - chubasco convectivo: 2 mm o más de precipitación convectiva en ese lapso (indicio de tormenta eléctrica; el modelo no da rayos),
   - frío extremo: −10 °C o menos a las 06 UTC (madrugada), llevando la temperatura de la grilla a la altura de la faena con
     6,5 °C por kilómetro de diferencia entre el terreno de la grilla (z del miembro de control) y la faena.
-Comunas de todo Chile (verificacion/comunas.csv, 352): con los mismos escenarios, el porcentaje de miembros que cumple cada caso del
+Comunas de todo Chile (verificacion/comunas.csv, 345): con los mismos escenarios, el porcentaje de miembros que cumple cada caso del
 CATALOGO (helada, calor, lluvia, viento, nieve, tormenta, frío, tiempo de incendio, nublado) por día -> site/datos/escenarios_15d.json.
 Salidas: escenarios/data/actual.json y escenarios/data/historial.csv (para ver cómo cambia la probabilidad de un mismo día).
 Uso: python escenarios/escenarios.py [--fecha YYYY-MM-DD]"""
@@ -284,7 +284,7 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     comunas = list(csv.DictReader(open(os.path.join(AQUI, "comunas.csv"), encoding="utf-8")))
     faenas = list(csv.DictReader(open(os.path.join(AQUI, "faenas.csv"), encoding="utf-8")))
-    chile = list(csv.DictReader(open(os.path.join(AQUI, "..", "verificacion", "comunas.csv"), encoding="utf-8")))   # las 352 comunas
+    chile = list(csv.DictReader(open(os.path.join(AQUI, "..", "verificacion", "comunas.csv"), encoding="utf-8")))   # las 345 comunas
     puntos = [(float(c["lat"]), float(c["lon"])) for c in comunas + faenas + chile]
     run = ultima_corrida(dt.date.fromisoformat(a.fecha) if a.fecha else None)
     try:

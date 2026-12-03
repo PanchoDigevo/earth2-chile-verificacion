@@ -25,7 +25,7 @@ jobs:
           cache: pip
       - run: pip install -r escenarios/requirements.txt pandas
       - name: Escenarios AIFS-ENS
-        run: python escenarios/escenarios.py
+        run: python escenarios/escenarios.py ${{ github.event_name == 'push' && '--forzar' || '' }}   # un cambio de código rehace la corrida actual
       - name: Guardar
         run: |
           git config user.name "earth2-bot"

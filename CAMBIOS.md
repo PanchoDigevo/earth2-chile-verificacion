@@ -6,6 +6,8 @@ Sitio: https://panchodigevo.github.io/earth2-chile-verificacion/
 
 ## 3-dic-2026
 
+- **Zona forestal del centro-sur** (Escenarios, `escenarios.html#forestal`, `escenarios/forestal.py`): 33 comunas forestales de Constitución a Mariquina con el día más probable de tiempo de incendio, calor, viento fuerte y tormenta (rayos) en los próximos 15 días, y Nueva Aldea (Ránquil) destacada. Debajo, una prueba hacia atrás con los incendios del 16 al 18 de enero de 2026: lo que pronosticaban IFS y AIFS 1, 2 y 3 días antes contra lo medido por la DMC, y en todos los días del verano 2025-2026 cuántos días de condición alta marcaron a tiempo y cuántas falsas alarmas dieron (`hindcast/incendio_forestal/`, flujo `incendio-forestal-prueba`). Regla 30-30-30 sin ajustar al evento.
+- Escenarios rehace su página aunque la corrida ya esté procesada, así un cambio de la página se ve sin esperar la corrida siguiente.
 - **Sin comunas repetidas**: siete comunas del Biobío y Ñuble (Arauco, Concepción, Los Ángeles, Lota, Talcahuano, Tomé y Chillán Viejo) salían dos veces en los buscadores de Pronóstico, Escenarios y Aviso, porque Wikidata tiene la ciudad y la comuna por separado. Queda una por comuna: 345 en total.
 - **Aviso: rayos e incendios**: el aviso de tormentas ahora dice que, con vegetación seca, los rayos que caen con poca lluvia pueden encender incendios en bosques y plantaciones, y sugiere avisar a las brigadas para que vigilen dónde caen.
 

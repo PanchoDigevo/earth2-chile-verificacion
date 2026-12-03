@@ -292,7 +292,9 @@ def main():
     except Exception:
         hecha = None
     if hecha == f"{run:%Y-%m-%dT%H:%MZ}" and not a.forzar:     # lo dispara En vivo dos veces al día y queda el cron de respaldo
-        print("corrida AIFS-ENS", run, "ya procesada; nada que hacer"); return
+        print("corrida AIFS-ENS", run, "ya procesada; solo se rehace la página")
+        import render_escenarios
+        render_escenarios.render(); return
     PASOS, MADRUGADA = pasos(run, 18), pasos(run, 6)
     print("corrida AIFS-ENS:", run, flush=True)
     t0 = time.time()

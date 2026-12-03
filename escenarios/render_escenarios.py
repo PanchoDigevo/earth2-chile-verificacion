@@ -4,6 +4,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", "verificacion"))
 from render_site import head, escribir, proj, contorno_path, FRANJAS   # noqa: E402
 from comun import JS_DEF, MESES, d, hora_chile, nav, num, pie  # noqa: E402
+import forestal  # noqa: E402
 
 DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
 
@@ -341,7 +342,7 @@ def render():
   <details><summary>Cómo cambia la probabilidad a medida que se acerca el día</summary><div class="body">{como_cambia(c["comuna"], hist)}</div></details>
 </div>''')
     regla = d("30-30-30", definicion=f"Regla que usa CONAF: temperatura de {num(u['t'], 0)} °C o más, humedad de {num(u['hr'], 0)} % o menos y viento de {num(u['v'], 0)} km/h o más, al mismo tiempo.")
-    html = f"""{head("Escenarios · Earth-2 Chile", "Probabilidad de viento, nieve, tormenta y frío en una faena minera, y de tiempo propicio para incendios por comuna, en los próximos 15 días, con los 50 escenarios del ensamble de IA de ECMWF. Indicador de apoyo, no alerta.")}
+    html = f"""{head("Escenarios · Earth-2 Chile", "Probabilidad de viento, nieve, tormenta y frío en una faena minera, y de tiempo propicio para incendios por comuna y en la zona forestal del centro-sur, en los próximos 15 días, con los 50 escenarios del ensamble de IA de ECMWF. Indicador de apoyo, no alerta.")}
 <body>
 {nav("escenarios")}
 <div class="wrap">
@@ -351,6 +352,7 @@ def render():
   <p class="lead">El modelo de IA de ECMWF calcula 50 escenarios posibles del tiempo a 15 días. Contamos en cuántos de ellos se da cada condición: así se ve qué tan probable es, día por día.</p>
   <div class="aviso"><p class="small">Es un indicador de apoyo a la decisión, no una alerta. Los avisos y alertas oficiales son de la <a href="https://www.meteochile.gob.cl/" rel="noopener">Dirección Meteorológica de Chile</a>, de <a href="https://www.senapred.cl/" rel="noopener">SENAPRED</a> y, para incendios, de <a href="https://www.conaf.cl/" rel="noopener">CONAF</a>.</p></div>
 </header>
+{forestal.bloque(E)}
 {catalogo_html(E) if E else ""}
 <section class="sec-head" id="faenas-sec"><h2>Faenas</h2><p>Riesgos de faena con los mismos 50 escenarios, llevando la temperatura a la altura del lugar.</p></section>
 {faenas}
@@ -379,7 +381,7 @@ document.getElementById('comuna').addEventListener('change', e => {{
 </body>
 </html>
 """
-    kb = escribir("escenarios.html", html.replace("</style>", CSS_ESC + "</style>", 1))
+    kb = escribir("escenarios.html", html.replace("</style>", CSS_ESC + forestal.CSS + "</style>", 1))
     print(f"site/escenarios.html listo ({kb} KB)")
 
 

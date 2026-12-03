@@ -4,6 +4,14 @@ name: incendio-forestal-prueba
 # tramo; el último junta todo en hindcast/incendio_forestal/ (pares.csv y resumen.json).
 on:
   workflow_dispatch:
+    inputs:
+      tramos:
+        description: "Tramos de fechas (JSON), cada uno 'desde hasta'"
+        default: '["2025-11-28 2025-12-26", "2025-12-27 2026-01-24", "2026-01-25 2026-02-21", "2026-02-22 2026-03-15"]'
+      guardar:
+        description: "Guardar el resultado en el repositorio"
+        type: boolean
+        default: true
 permissions:
   contents: write
 jobs:
@@ -14,7 +22,7 @@ jobs:
       fail-fast: false
       matrix:
         modelo: [ifs, aifs]
-        tramo: ["2025-11-28 2025-12-26", "2025-12-27 2026-01-24", "2026-01-25 2026-02-21", "2026-02-22 2026-03-15"]
+        tramo: ${{ fromJson(inputs.tramos) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +34,7 @@ jobs:
           set -- ${{ matrix.tramo }}
           python hindcast/incendio_forestal/extraer.py --modelo ${{ matrix.modelo }} --desde $1 --hasta $2 --salida salida
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: incendio-${{ matrix.modelo }}-${{ strategy.job-index }}
           path: salida/
@@ -45,7 +54,12 @@ jobs:
           path: salida
           merge-multiple: true
       - run: python hindcast/incendio_forestal/juntar.py salida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resultado-incendio
+          path: hindcast/incendio_forestal/*.json
       - name: Guardar
+        if: ${{ inputs.guardar }}
         run: |
           git config user.name "earth2-bot"; git config user.email "actions@users.noreply.github.com"
           git add hindcast/incendio_forestal/pares.csv hindcast/incendio_forestal/resumen.json

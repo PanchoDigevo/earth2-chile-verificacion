@@ -1,0 +1,53 @@
+name: incendio-forestal-prueba
+# Prueba hacia atrás del tiempo de incendio (regla 30-30-30) en la zona forestal del Biobío y Ñuble, verano 2025-2026:
+# lo que pronosticaban IFS y AIFS con 0 a 3 días de anticipación contra lo medido por la DMC. Un trabajo por modelo y
+# tramo; el último junta todo en hindcast/incendio_forestal/ (pares.csv y resumen.json).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tramo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        modelo: [ifs, aifs]
+        tramo: ["2025-11-28 2025-12-26", "2025-12-27 2026-01-24", "2026-01-25 2026-02-21", "2026-02-22 2026-03-15"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r historico/requirements.txt
+      - run: |
+          set -- ${{ matrix.tramo }}
+          python hindcast/incendio_forestal/extraer.py --modelo ${{ matrix.modelo }} --desde $1 --hasta $2 --salida salida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: incendio-${{ matrix.modelo }}-${{ strategy.job-index }}
+          path: salida/
+  juntar:
+    needs: tramo
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: incendio-*
+          path: salida
+          merge-multiple: true
+      - run: python hindcast/incendio_forestal/juntar.py salida
+      - name: Guardar
+        run: |
+          git config user.name "earth2-bot"; git config user.email "actions@users.noreply.github.com"
+          git add hindcast/incendio_forestal/pares.csv hindcast/incendio_forestal/resumen.json
+          git commit -m "prueba de tiempo de incendio forestal, verano 2025-2026" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 10; done

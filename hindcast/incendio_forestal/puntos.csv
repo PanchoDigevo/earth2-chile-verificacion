@@ -1,0 +1,9 @@
+id,nombre,lat,lon,tipo,cerca
+NALDEA,"Nueva Aldea, Ránquil",-36.6535,-72.4587,lugar,D360097
+LIRQUEN,"Lirquén, Penco",-36.7127,-72.9767,lugar,D360019
+HORCONES,"Horcones, Arauco",-37.2065,-73.2113,lugar,D370077
+D360097,"San Nicolás (DMC)",-36.50556,-72.21944,estacion,
+D360011,"Chillán aeródromo (DMC)",-36.58583,-72.03667,estacion,
+D360019,"Concepción Carriel Sur (DMC)",-36.78055,-73.06639,estacion,
+D370077,"La Colcha, Arauco (DMC)",-37.42500,-73.35250,estacion,
+D370033,"Los Ángeles aeródromo (DMC)",-37.39694,-72.42389,estacion,

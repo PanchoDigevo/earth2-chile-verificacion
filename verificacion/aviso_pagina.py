@@ -41,8 +41,8 @@ FAMILIAS = [
      "accion": "Patrullaje preventivo en zonas de interfaz, coordinar con CONAF y Bomberos y recordar la prohibición de quemas."},
 ]
 TORMENTA = {"titulo": "Tormentas",
-            "impacto": "Chubascos con granizo y rayos, anegamientos súbitos y cortes de luz, en lugares difíciles de anticipar.",
-            "accion": "Revisar eventos al aire libre y, ese día, seguir los rayos en vivo para reaccionar con minutos de margen."}
+            "impacto": "Chubascos con granizo y rayos, anegamientos súbitos y cortes de luz, en lugares difíciles de anticipar. Con vegetación seca, los rayos que caen con poca lluvia pueden encender incendios en bosques, plantaciones y pastizales.",
+            "accion": "Revisar eventos al aire libre y, ese día, seguir los rayos en vivo para reaccionar con minutos de margen; en zonas con vegetación, avisar a las brigadas de incendio para que vigilen dónde caen."}
 QUEBRADAS = {"titulo": "Quebradas quemadas",
              "impacto": "Flujo de detritos (barro y piedras) por las quebradas con laderas quemadas si la lluvia se concentra en pocas horas.",
              "accion": "Revisar las salidas de las quebradas, avisar a los vecinos de los conos de deyección y preparar cortes de tránsito."}

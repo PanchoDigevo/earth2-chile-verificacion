@@ -7,6 +7,7 @@ Sitio: https://panchodigevo.github.io/earth2-chile-verificacion/
 ## 3-dic-2026
 
 - **Sin comunas repetidas**: siete comunas del Biobío y Ñuble (Arauco, Concepción, Los Ángeles, Lota, Talcahuano, Tomé y Chillán Viejo) salían dos veces en los buscadores de Pronóstico, Escenarios y Aviso, porque Wikidata tiene la ciudad y la comuna por separado. Queda una por comuna: 345 en total.
+- **Aviso: rayos e incendios**: el aviso de tormentas ahora dice que, con vegetación seca, los rayos que caen con poca lluvia pueden encender incendios en bosques y plantaciones, y sugiere avisar a las brigadas para que vigilen dónde caen.
 
 ## 2-dic-2026
 

@@ -21097,6 +21097,10 @@ GFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
 GFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
@@ -21134,6 +21138,10 @@ GFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.3,0.0
 GFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.3,0.0
 GFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.3,0.0
@@ -21167,6 +21175,10 @@ GFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 GFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 GFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21196,6 +21208,10 @@ GFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 GFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 GFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21221,6 +21237,10 @@ GFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 GFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 GFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21242,6 +21262,10 @@ GFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-01 06:00,6,2026-12-01 03:00,2026-12-01 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 AIFS,2026-12-01 06:00,6,2026-12-01 03:00,2026-12-01 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 AIFS,2026-12-01 06:00,6,2026-12-01 03:00,2026-12-01 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21283,6 +21307,10 @@ AIFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
+AIFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
+AIFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
+AIFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.5,0.0
 AIFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.5,0.0
 AIFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.5,0.0
@@ -21320,6 +21348,10 @@ AIFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.7,0.0
 AIFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.7,0.0
 AIFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.7,0.0
@@ -21353,6 +21385,10 @@ AIFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 AIFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 AIFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21382,6 +21418,10 @@ AIFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 AIFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 AIFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21407,6 +21447,10 @@ AIFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-01 06:00,6,2026-12-01 03:00,2026-12-01 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-01 06:00,6,2026-12-01 03:00,2026-12-01 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-01 06:00,6,2026-12-01 03:00,2026-12-01 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21448,6 +21492,10 @@ IFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
 IFS,2026-12-01 06:00,66,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-01 06:00,72,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-01 12:00,6,2026-12-01 09:00,2026-12-01 15:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21485,6 +21533,10 @@ IFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 IFS,2026-12-01 12:00,60,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-01 12:00,66,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
 IFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-01 18:00,6,2026-12-01 15:00,2026-12-01 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
@@ -21518,6 +21570,10 @@ IFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
 IFS,2026-12-01 18:00,54,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-01 18:00,60,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-02 00:00,6,2026-12-01 21:00,2026-12-02 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21547,6 +21603,10 @@ IFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 IFS,2026-12-02 00:00,48,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-02 00:00,54,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-02 06:00,6,2026-12-02 03:00,2026-12-02 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21572,6 +21632,10 @@ IFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 IFS,2026-12-02 06:00,42,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-02 06:00,48,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 GFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 GFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21589,6 +21653,10 @@ GFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21610,6 +21678,10 @@ IFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 IFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21627,6 +21699,10 @@ IFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 IFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
 AIFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-02 12:00,6,2026-12-02 09:00,2026-12-02 15:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
@@ -21648,6 +21724,10 @@ AIFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-02 12:00,36,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-02 12:00,42,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.2,0.0
 AIFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.2,0.0
 AIFS,2026-12-02 18:00,6,2026-12-02 15:00,2026-12-02 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.2,0.0
@@ -21665,6 +21745,10 @@ AIFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-02 18:00,30,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-02 18:00,36,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 GFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 GFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21678,6 +21762,10 @@ GFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 AIFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 AIFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21691,6 +21779,10 @@ AIFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.2,0.0
 AIFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.2,0.0
 AIFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-03 00:00,6,2026-12-02 21:00,2026-12-03 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21704,6 +21796,10 @@ IFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 IFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 IFS,2026-12-03 00:00,24,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-03 00:00,30,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 GFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 GFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21713,6 +21809,10 @@ GFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 GFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 AIFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 AIFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21722,6 +21822,10 @@ AIFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoqui
 AIFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.2,0.0
 AIFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.2,0.0
 AIFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
 IFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-03 06:00,6,2026-12-03 03:00,2026-12-03 09:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
@@ -21731,16 +21835,36 @@ IFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquin
 IFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
 IFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
 IFS,2026-12-03 06:00,18,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+IFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+IFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+IFS,2026-12-03 06:00,24,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-03 12:00,6,2026-12-03 09:00,2026-12-03 15:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-03 12:00,12,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
 GFS,2026-12-03 12:00,12,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-03 12:00,12,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-03 12:00,12,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-03 12:00,18,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-03 12:00,18,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-03 12:00,18,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-03 12:00,18,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
 GFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 GFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 GFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.1,0.0
 AIFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.1,0.0
 AIFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.1,0.0
 AIFS,2026-12-03 18:00,6,2026-12-03 15:00,2026-12-03 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+AIFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+AIFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+AIFS,2026-12-03 18:00,12,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+GFS,2026-12-04 00:00,6,2026-12-03 21:00,2026-12-04 03:00,Q1,Quebrada de Apoquindo (San Carlos de Apoquindo),Aguas Andinas (La Florida),85565,16.7,0.0,0.0
+GFS,2026-12-04 00:00,6,2026-12-03 21:00,2026-12-04 03:00,Q3,Quebrada de Ramón,Aguas Andinas (La Florida),85565,13.4,0.0,0.0
+GFS,2026-12-04 00:00,6,2026-12-03 21:00,2026-12-04 03:00,SCTB,Tobalaba (Las Condes),Aguas Andinas (La Florida),85565,9.9,0.0,0.0
+GFS,2026-12-04 00:00,6,2026-12-03 21:00,2026-12-04 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0

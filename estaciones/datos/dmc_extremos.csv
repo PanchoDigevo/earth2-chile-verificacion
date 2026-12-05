@@ -5506,7 +5506,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,350901,Escuela de Artillería Linares,-35.8369,-71.5928,160.0,Linares,26.8,14.9,0.0
 2026-12-04,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,22.3,11.1,0.0
 2026-12-04,360019,"Carriel Sur, Concepción Ap.",-36.7805,-73.0664,8.0,Talcahuano,19.7,16.6,0.0
-2026-12-04,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,23.4,10.7,0.7
+2026-12-04,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,23.4,10.7,1.5
 2026-12-04,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,11.0,0.0
 2026-12-04,360097,Liceo Polivalente San Nicolás,-36.5056,-72.2194,118.0,San Nicolás,26.0,14.0,0.0
 2026-12-04,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,29.5,11.2,0.0
@@ -5550,11 +5550,11 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,520006,"Carlos Ibañez, Punta Arenas Ap.",-53.0017,-70.8386,43.0,Punta Arenas,17.6,11.3,0.0
 2026-12-04,520012,Instituto de la Patagonia (Jorge Schytte),-53.13,-70.8875,11.0,Punta Arenas,18.7,12.1,0.0
 2026-12-04,520014,Punta Arenas Unidad Aeropolicial,-53.1528,-70.9264,53.0,Punta Arenas,19.5,12.3,0.0
-2026-12-04,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,18.7,11.2,2.9
-2026-12-04,520030,"Cerro Sombrero, Estrecho de Magallanes",-52.7764,-69.2947,64.0,Primavera,19.2,9.8,0.0
-2026-12-04,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,18.6,11.7,0.6
+2026-12-04,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,18.7,11.2,3.5
+2026-12-04,520030,"Cerro Sombrero, Estrecho de Magallanes",-52.7764,-69.2947,64.0,Primavera,19.2,9.8,0.1
+2026-12-04,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,18.6,11.7,1.0
 2026-12-04,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,19.2,11.7,0.0
-2026-12-04,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,20.3,10.2,2.6
+2026-12-04,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,20.3,10.2,2.7
 2026-12-04,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),17.3,9.8,0.2
 2026-12-04,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,1.4,-2.1,0.4
 2026-12-04,950009,Carvajal - INACH,-67.7758,-68.8883,30.0,Antártica,1.0,-0.2,

@@ -40164,3 +40164,523 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-05 11:53:30,stgoc,Santiago Sector Centro,,2026-12-07,2,13,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
 2026-12-05 11:53:30,stgoc,Santiago Sector Centro,,2026-12-08,3,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
 2026-12-05 11:53:30,stgoc,Santiago Sector Centro,,2026-12-09,4,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:11:03,temuco,Temuco,SCQP,2026-12-06,1,13,22,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:11:03,temuco,Temuco,SCQP,2026-12-07,2,13,22,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:11:03,temuco,Temuco,SCQP,2026-12-08,3,13,21,1,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado y chubascos aislados / noche: Nubosidad parcial
+2026-12-05 14:11:03,temuco,Temuco,SCQP,2026-12-09,4,11,20,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:11:03,temuco,Temuco,SCQP,2026-12-10,5,11,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:11:11,angol,Angol,,2026-12-06,1,14,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 14:11:11,angol,Angol,,2026-12-07,2,13,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:11:11,angol,Angol,,2026-12-08,3,13,27,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nubosidad parcial
+2026-12-05 14:11:11,angol,Angol,,2026-12-09,4,12,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:11:11,angol,Angol,,2026-12-10,5,12,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:13:02,psaavedra,Puerto Saavedra,,2026-12-06,1,12,19,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:13:02,psaavedra,Puerto Saavedra,,2026-12-07,2,13,19,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:13:02,psaavedra,Puerto Saavedra,,2026-12-08,3,13,18,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:13:02,psaavedra,Puerto Saavedra,,2026-12-09,4,11,17,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 14:13:02,psaavedra,Puerto Saavedra,,2026-12-10,5,10,16,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:14:53,villarica,Villarrica/Pucón,,2026-12-06,1,14,24,1,madrugada: Nublado y chubascos aislados / mañana: Nublado y chubascos aislados / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos aislados
+2026-12-05 14:14:53,villarica,Villarrica/Pucón,,2026-12-07,2,14,23,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 14:14:53,villarica,Villarrica/Pucón,,2026-12-08,3,13,22,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos aislados / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:14:53,villarica,Villarrica/Pucón,,2026-12-09,4,12,22,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:14:53,villarica,Villarrica/Pucón,,2026-12-10,5,12,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:16:52,panguipulli,Panguipulli,,2026-12-06,1,14,22,1,madrugada: Nublado y chubascos aislados / mañana: Nublado y chubascos aislados / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos aislados
+2026-12-05 14:16:52,panguipulli,Panguipulli,,2026-12-07,2,14,22,1,madrugada: Nublado y chubascos aislados / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:16:52,panguipulli,Panguipulli,,2026-12-08,3,13,21,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos aislados / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:16:52,panguipulli,Panguipulli,,2026-12-09,4,12,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial
+2026-12-05 14:16:52,panguipulli,Panguipulli,,2026-12-10,5,11,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:18:17,valdivia,Valdivia,SCVD,2026-12-06,1,12,24,1,madrugada: Nublado / mañana: Nublado y chubascos aislados / tarde: Nublado / noche: Nublado
+2026-12-05 14:18:17,valdivia,Valdivia,SCVD,2026-12-07,2,12,23,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:18:17,valdivia,Valdivia,SCVD,2026-12-08,3,12,22,1,madrugada: Nublado y chubascos aislados / mañana: Nublado y chubascos aislados / tarde: Nublado / noche: Nublado
+2026-12-05 14:18:17,valdivia,Valdivia,SCVD,2026-12-09,4,11,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:18:17,valdivia,Valdivia,SCVD,2026-12-10,5,10,21,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:19:25,ranco,Lago Ranco,,2026-12-06,1,12,22,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:19:25,ranco,Lago Ranco,,2026-12-07,2,12,21,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos
+2026-12-05 14:19:25,ranco,Lago Ranco,,2026-12-08,3,12,20,1,madrugada: Nublado y chubascos / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:19:25,ranco,Lago Ranco,,2026-12-09,4,10,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 14:19:25,ranco,Lago Ranco,,2026-12-10,5,10,19,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 14:20:52,riobueno,Río Bueno,,2026-12-06,1,13,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:20:52,riobueno,Río Bueno,,2026-12-07,2,13,23,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:20:52,riobueno,Río Bueno,,2026-12-08,3,12,22,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos aislados / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:20:52,riobueno,Río Bueno,,2026-12-09,4,11,21,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:20:52,riobueno,Río Bueno,,2026-12-10,5,10,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:20:52,union,La Unión,,2026-12-06,1,13,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:20:52,union,La Unión,,2026-12-07,2,13,23,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:20:52,union,La Unión,,2026-12-08,3,12,22,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos aislados / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:20:52,union,La Unión,,2026-12-09,4,11,21,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:20:52,union,La Unión,,2026-12-10,5,10,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:21:53,ohiggins,Villa O'Higgins,,2026-12-06,1,4,20,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:21:53,ohiggins,Villa O'Higgins,,2026-12-07,2,4,21,1,madrugada: Nublado / mañana: Nublado / tarde: Cubierto y lluvia / noche: Cubierto y lluvia débil
+2026-12-05 14:21:53,ohiggins,Villa O'Higgins,,2026-12-08,3,6,21,1,madrugada: Nublado y chubascos débiles / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:21:53,ohiggins,Villa O'Higgins,,2026-12-09,4,5,21,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:21:53,ohiggins,Villa O'Higgins,,2026-12-10,5,6,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:23:18,osorno,Osorno,SCJO,2026-12-06,1,13,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:23:18,osorno,Osorno,SCJO,2026-12-07,2,13,23,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:23:18,osorno,Osorno,SCJO,2026-12-08,3,12,22,1,madrugada: Nublado y chubascos aislados / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:23:18,osorno,Osorno,SCJO,2026-12-09,4,10,21,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:23:18,osorno,Osorno,SCJO,2026-12-10,5,9,19,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:23:55,tortel,Caleta Tortel,,2026-12-06,1,5,18,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:23:55,tortel,Caleta Tortel,,2026-12-07,2,6,16,1,madrugada: Nublado / mañana: Cubierto y lluvia / tarde: Cubierto y lluvia / noche: Nublado y chubascos débiles
+2026-12-05 14:23:55,tortel,Caleta Tortel,,2026-12-08,3,6,17,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:23:55,tortel,Caleta Tortel,,2026-12-09,4,5,16,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:23:55,tortel,Caleta Tortel,,2026-12-10,5,6,15,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:26:02,cochrane,Cochrane,,2026-12-06,1,4,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 14:26:02,cochrane,Cochrane,,2026-12-07,2,4,16,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Cubierto y lluvia débil / noche: Cubierto y lluvia débil
+2026-12-05 14:26:02,cochrane,Cochrane,,2026-12-08,3,3,18,1,madrugada: Cubierto y lluvia débil / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:26:02,cochrane,Cochrane,,2026-12-09,4,3,17,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:26:02,cochrane,Cochrane,,2026-12-10,5,3,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:26:51,cochamo,Cochamó,,2026-12-06,1,11,22,1,madrugada: Nublado y chubascos aislados / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:26:51,cochamo,Cochamó,,2026-12-07,2,11,19,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:26:51,cochamo,Cochamó,,2026-12-08,3,10,19,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos aislados / tarde: Nublado / noche: Nublado
+2026-12-05 14:26:51,cochamo,Cochamó,,2026-12-09,4,9,17,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos / noche: Nublado y chubascos débiles
+2026-12-05 14:26:51,cochamo,Cochamó,,2026-12-10,5,8,16,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:27:13,pmontt,Puerto Montt,SCTE,2026-12-06,1,12,22,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-05 14:27:13,pmontt,Puerto Montt,SCTE,2026-12-07,2,12,20,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 14:27:13,pmontt,Puerto Montt,SCTE,2026-12-08,3,11,20,1,madrugada: Nublado y chubascos aislados / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial
+2026-12-05 14:27:13,pmontt,Puerto Montt,SCTE,2026-12-09,4,10,18,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:27:13,pmontt,Puerto Montt,SCTE,2026-12-10,5,8,17,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:28:17,chchico,Chile Chico,,2026-12-06,1,8,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:28:17,chchico,Chile Chico,,2026-12-07,2,3,18,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:28:17,chchico,Chile Chico,,2026-12-08,3,3,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:28:17,chchico,Chile Chico,,2026-12-09,4,2,21,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:28:17,chchico,Chile Chico,,2026-12-10,5,2,21,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:28:36,ancud,Ancud,,2026-12-06,1,12,20,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 14:28:36,ancud,Ancud,,2026-12-07,2,12,19,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:28:36,ancud,Ancud,,2026-12-08,3,11,19,1,madrugada: Nublado y chubascos / mañana: Nublado y chubascos / tarde: Nublado / noche: Nublado
+2026-12-05 14:28:36,ancud,Ancud,,2026-12-09,4,10,19,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
+2026-12-05 14:28:36,ancud,Ancud,,2026-12-10,5,9,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:30:22,castro,Castro,,2026-12-06,1,10,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:30:22,castro,Castro,,2026-12-07,2,10,19,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:30:22,castro,Castro,,2026-12-08,3,8,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:30:22,castro,Castro,,2026-12-09,4,7,19,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 14:30:22,castro,Castro,,2026-12-10,5,5,17,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:31:19,pibanez,Puerto Ingeniero Ibáñez,,2026-12-06,1,6,22,0,madrugada: Despejado con viento entre 40 y 60 km/h / mañana: Despejado con viento entre 40 y 60 km/h / tarde: Despejado con viento entre 40 y 60 km/h / noche: Nubosidad parcial
+2026-12-05 14:31:19,pibanez,Puerto Ingeniero Ibáñez,,2026-12-07,2,5,15,1,madrugada: Nubosidad parcial / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:31:19,pibanez,Puerto Ingeniero Ibáñez,,2026-12-08,3,4,17,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial con viento entre 40 y 60 km/h / tarde: Nubosidad parcial con viento entre 40 y 60 km/h / noche: Nubosidad parcial
+2026-12-05 14:31:19,pibanez,Puerto Ingeniero Ibáñez,,2026-12-09,4,4,16,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nubosidad parcial
+2026-12-05 14:31:19,pibanez,Puerto Ingeniero Ibáñez,,2026-12-10,5,4,17,1,madrugada: Nubosidad parcial / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:31:58,chaiten,Chaitén,,2026-12-06,1,8,18,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
+2026-12-05 14:31:58,chaiten,Chaitén,,2026-12-07,2,8,16,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:31:58,chaiten,Chaitén,,2026-12-08,3,7,15,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:31:58,chaiten,Chaitén,,2026-12-09,4,6,14,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos / tarde: Nublado y chubascos / noche: Nublado y chubascos débiles
+2026-12-05 14:31:58,chaiten,Chaitén,,2026-12-10,5,6,14,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:34:19,quellon,Quellón,,2026-12-06,1,10,18,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
+2026-12-05 14:34:19,quellon,Quellón,,2026-12-07,2,9,17,1,madrugada: Nublado y chubascos débiles / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:34:19,quellon,Quellón,,2026-12-08,3,8,17,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos aislados
+2026-12-05 14:34:19,quellon,Quellón,,2026-12-09,4,8,16,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos / noche: Nublado y chubascos débiles
+2026-12-05 14:34:19,quellon,Quellón,,2026-12-10,5,7,14,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:34:34,balmaceda,Balmaceda,SCBA,2026-12-06,1,5,23,0,madrugada: Despejado / mañana: Despejado con viento entre 40 y 60 km/h / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado
+2026-12-05 14:34:34,balmaceda,Balmaceda,SCBA,2026-12-07,2,4,16,1,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:34:34,balmaceda,Balmaceda,SCBA,2026-12-08,3,3,18,1,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:34:34,balmaceda,Balmaceda,SCBA,2026-12-09,4,3,17,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial
+2026-12-05 14:34:34,balmaceda,Balmaceda,SCBA,2026-12-10,5,3,18,1,madrugada: Nubosidad parcial / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:35:43,futaleufu,Futaleufú,,2026-12-06,1,12,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:35:43,futaleufu,Futaleufú,,2026-12-07,2,12,18,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:35:43,futaleufu,Futaleufú,,2026-12-08,3,10,17,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:35:43,futaleufu,Futaleufú,,2026-12-09,4,9,16,1,madrugada: Nublado y chubascos débiles / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:35:43,futaleufu,Futaleufú,,2026-12-10,5,8,15,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:37:18,lagoverde,Lago Verde,,2026-12-06,1,10,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:37:18,lagoverde,Lago Verde,,2026-12-07,2,10,16,1,madrugada: Nublado / mañana: Cubierto y lluvia / tarde: Nublado y chubascos / noche: Nublado
+2026-12-05 14:37:18,lagoverde,Lago Verde,,2026-12-08,3,8,15,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Cubierto y lluvia débil / noche: Nublado y chubascos débiles
+2026-12-05 14:37:18,lagoverde,Lago Verde,,2026-12-09,4,7,14,1,madrugada: Cubierto y lluvia débil / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:37:18,lagoverde,Lago Verde,,2026-12-10,5,6,13,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:38:12,coyhaique,Coyhaique,SCCY,2026-12-06,1,8,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-05 14:38:12,coyhaique,Coyhaique,SCCY,2026-12-07,2,8,19,1,madrugada: Nublado / mañana: Cubierto y lluvia ocasional / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:38:12,coyhaique,Coyhaique,SCCY,2026-12-08,3,6,20,1,madrugada: Nubosidad parcial / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:38:12,coyhaique,Coyhaique,SCCY,2026-12-09,4,6,19,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:38:12,coyhaique,Coyhaique,SCCY,2026-12-10,5,7,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:38:54,melinka,Melinka,,2026-12-06,1,12,18,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
+2026-12-05 14:38:54,melinka,Melinka,,2026-12-07,2,12,17,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:38:54,melinka,Melinka,,2026-12-08,3,11,16,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:38:54,melinka,Melinka,,2026-12-09,4,11,17,1,madrugada: Cubierto y lluvia débil / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
+2026-12-05 14:38:54,melinka,Melinka,,2026-12-10,5,10,17,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:41:59,aysen,Puerto Aysén,SCAS,2026-12-06,1,9,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 14:41:59,aysen,Puerto Aysén,SCAS,2026-12-07,2,10,17,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:41:59,aysen,Puerto Aysén,SCAS,2026-12-08,3,7,18,1,madrugada: Nublado / mañana: Cubierto y lluvia / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:41:59,aysen,Puerto Aysén,SCAS,2026-12-09,4,7,17,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:41:59,aysen,Puerto Aysén,SCAS,2026-12-10,5,7,18,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:41:59,cisnes,Puerto Cisnes,,2026-12-06,1,9,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 14:41:59,cisnes,Puerto Cisnes,,2026-12-07,2,10,17,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:41:59,cisnes,Puerto Cisnes,,2026-12-08,3,7,18,1,madrugada: Nublado / mañana: Cubierto y lluvia / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 14:41:59,cisnes,Puerto Cisnes,,2026-12-09,4,7,17,1,madrugada: Nublado / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 14:41:59,cisnes,Puerto Cisnes,,2026-12-10,5,7,18,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 14:56:54,jfernandez,Archipiélago Juan Fernández,,2026-12-06,1,16,19,0,madrugada: Cubierto / mañana: Cubierto / tarde: Cubierto / noche: Nublado
+2026-12-05 14:56:54,jfernandez,Archipiélago Juan Fernández,,2026-12-07,2,16,20,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:56:54,jfernandez,Archipiélago Juan Fernández,,2026-12-08,3,16,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:56:54,jfernandez,Archipiélago Juan Fernández,,2026-12-09,4,16,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:56:54,jfernandez,Archipiélago Juan Fernández,,2026-12-10,5,16,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:57:37,serena,La Serena/Coquimbo,SCSE,2026-12-06,1,15,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 14:57:37,serena,La Serena/Coquimbo,SCSE,2026-12-07,2,16,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 14:57:37,serena,La Serena/Coquimbo,SCSE,2026-12-08,3,16,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:57:37,serena,La Serena/Coquimbo,SCSE,2026-12-09,4,16,23,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:57:37,serena,La Serena/Coquimbo,SCSE,2026-12-10,5,18,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:58:30,curico,Curicó,SCIC,2026-12-06,1,14,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:58:30,curico,Curicó,SCIC,2026-12-07,2,14,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:58:30,curico,Curicó,SCIC,2026-12-08,3,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:58:30,curico,Curicó,SCIC,2026-12-09,4,14,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:58:30,curico,Curicó,SCIC,2026-12-10,5,15,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:58:30,molina,Molina,,2026-12-06,1,14,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:58:30,molina,Molina,,2026-12-07,2,14,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:58:30,molina,Molina,,2026-12-08,3,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:58:30,molina,Molina,,2026-12-09,4,14,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:58:30,molina,Molina,,2026-12-10,5,15,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:59:12,vilos,Los Vilos,,2026-12-06,1,14,24,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 14:59:12,vilos,Los Vilos,,2026-12-07,2,16,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:59:12,vilos,Los Vilos,,2026-12-08,3,16,23,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:59:12,vilos,Los Vilos,,2026-12-09,4,16,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:59:12,vilos,Los Vilos,,2026-12-10,5,19,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 14:59:50,snfernando,San Fernando,,2026-12-06,1,12,25,0,madrugada: Nublado variando a nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:59:50,snfernando,San Fernando,,2026-12-07,2,12,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 14:59:50,snfernando,San Fernando,,2026-12-08,3,11,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:59:50,snfernando,San Fernando,,2026-12-09,4,11,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 14:59:50,snfernando,San Fernando,,2026-12-10,5,12,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:00:21,parenas,Punta Arenas,SCCI,2026-12-06,1,6,12,1,"madrugada: Nublado, ocasionalmente nubosidad parcial y chubascos débiles con viento entre 60 y 80 km/h / mañana: Nubosidad parcial, ocasionalmente nublado y chubascos débiles con viento entre 40 y 60 km/h / tarde: Nubosidad parcial con viento entre 40 y 60 km/h / noche: Nubosidad parcial con viento entre 40 y 60 km/h"
+2026-12-05 15:00:21,parenas,Punta Arenas,SCCI,2026-12-07,2,3,12,0,"madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nublado"
+2026-12-05 15:00:21,parenas,Punta Arenas,SCCI,2026-12-08,3,7,15,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos ocasionales / noche: Nublado y chubascos ocasionales
+2026-12-05 15:00:21,parenas,Punta Arenas,SCCI,2026-12-09,4,9,13,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 15:00:21,parenas,Punta Arenas,SCCI,2026-12-10,5,6,14,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 15:00:59,stacruz,Santa Cruz,,2026-12-06,1,11,27,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:00:59,stacruz,Santa Cruz,,2026-12-07,2,13,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:00:59,stacruz,Santa Cruz,,2026-12-08,3,11,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:00:59,stacruz,Santa Cruz,,2026-12-09,4,11,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:00:59,stacruz,Santa Cruz,,2026-12-10,5,12,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:01:06,papudo,Papudo/Zapallar,,2026-12-06,1,13,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:01:06,papudo,Papudo/Zapallar,,2026-12-07,2,14,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:01:06,papudo,Papudo/Zapallar,,2026-12-08,3,13,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:01:06,papudo,Papudo/Zapallar,,2026-12-09,4,14,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:01:06,papudo,Papudo/Zapallar,,2026-12-10,5,16,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:01:17,parral,Parral,,2026-12-06,1,14,25,0,madrugada: Nublado / mañana: Cubierto / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:01:17,parral,Parral,,2026-12-07,2,11,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:01:17,parral,Parral,,2026-12-08,3,10,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:01:17,parral,Parral,,2026-12-09,4,9,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:01:17,parral,Parral,,2026-12-10,5,10,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:01:17,tololo,El Tololo,,2026-12-06,1,9,21,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 15:01:17,tololo,El Tololo,,2026-12-07,2,14,20,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 15:01:17,tololo,El Tololo,,2026-12-08,3,14,19,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:01:17,tololo,El Tololo,,2026-12-09,4,14,20,0,madrugada: Despejado / mañana: Despejado / tarde: Nublado / noche: Nublado
+2026-12-05 15:01:17,tololo,El Tololo,,2026-12-10,5,14,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:01:54,pichilemu,Pichilemu,,2026-12-06,1,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:01:54,pichilemu,Pichilemu,,2026-12-07,2,14,21,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Despejado
+2026-12-05 15:01:54,pichilemu,Pichilemu,,2026-12-08,3,15,21,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:01:54,pichilemu,Pichilemu,,2026-12-09,4,15,21,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:01:54,pichilemu,Pichilemu,,2026-12-10,5,16,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:02:33,vdelmar,Viña del Mar,,2026-12-06,1,12,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:02:33,vdelmar,Viña del Mar,,2026-12-07,2,12,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:02:33,vdelmar,Viña del Mar,,2026-12-08,3,13,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:02:33,vdelmar,Viña del Mar,,2026-12-09,4,13,23,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:02:33,vdelmar,Viña del Mar,,2026-12-10,5,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:03:13,algarrobo,Algarrobo,,2026-12-06,1,13,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:03:13,algarrobo,Algarrobo,,2026-12-07,2,13,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:13,algarrobo,Algarrobo,,2026-12-08,3,13,20,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:13,algarrobo,Algarrobo,,2026-12-09,4,13,21,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:03:13,algarrobo,Algarrobo,,2026-12-10,5,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:03:13,snantonio,San Antonio/Cartagena,SCSN,2026-12-06,1,13,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:03:13,snantonio,San Antonio/Cartagena,SCSN,2026-12-07,2,13,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:13,snantonio,San Antonio/Cartagena,SCSN,2026-12-08,3,13,20,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:13,snantonio,San Antonio/Cartagena,SCSN,2026-12-09,4,13,21,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:03:13,snantonio,San Antonio/Cartagena,SCSN,2026-12-10,5,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:03:38,ovalle,Ovalle,,2026-12-06,1,12,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 15:03:38,ovalle,Ovalle,,2026-12-07,2,12,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-05 15:03:38,ovalle,Ovalle,,2026-12-08,3,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:03:38,ovalle,Ovalle,,2026-12-09,4,12,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:38,ovalle,Ovalle,,2026-12-10,5,14,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:03:43,sancarlos,San Carlos,,2026-12-06,1,13,25,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:03:43,sancarlos,San Carlos,,2026-12-07,2,11,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:43,sancarlos,San Carlos,,2026-12-08,3,10,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:03:43,sancarlos,San Carlos,,2026-12-09,4,8,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:43,sancarlos,San Carlos,,2026-12-10,5,9,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:48,snantonioi,San Antonio Interior,,2026-12-06,1,13,24,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:03:48,snantonioi,San Antonio Interior,,2026-12-07,2,12,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:48,snantonioi,San Antonio Interior,,2026-12-08,3,12,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:03:48,snantonioi,San Antonio Interior,,2026-12-09,4,13,23,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:03:48,snantonioi,San Antonio Interior,,2026-12-10,5,13,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:02,porvenir,Porvenir,,2026-12-06,1,7,12,1,madrugada: Nublado y chubascos débiles con viento entre 60 y 80 km/h / mañana: Nublado variando a nubosidad parcial y chubascos débiles con viento entre 60 y 80 km/h / tarde: Nubosidad parcial con viento entre 40 y 60 km/h / noche: Nubosidad parcial con viento entre 60 y 80 km/h
+2026-12-05 15:04:02,porvenir,Porvenir,,2026-12-07,2,5,15,0,madrugada: Nubosidad parcial con viento entre 40 y 60 km/h / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:02,porvenir,Porvenir,,2026-12-08,3,8,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 15:04:02,porvenir,Porvenir,,2026-12-09,4,10,14,1,madrugada: Nublado y chubascos débiles / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-05 15:04:02,porvenir,Porvenir,,2026-12-10,5,6,14,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:42,chillan,Chillán,SCCH,2026-12-06,1,14,25,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:42,chillan,Chillán,SCCH,2026-12-07,2,12,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:04:42,chillan,Chillán,SCCH,2026-12-08,3,11,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:04:42,chillan,Chillán,SCCH,2026-12-09,4,9,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:04:42,chillan,Chillán,SCCH,2026-12-10,5,10,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:04:46,andes,Los Andes,,2026-12-06,1,13,30,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:04:46,andes,Los Andes,,2026-12-07,2,11,28,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:04:46,andes,Los Andes,,2026-12-08,3,13,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:46,andes,Los Andes,,2026-12-09,4,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:04:46,andes,Los Andes,,2026-12-10,5,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:46,snfelipe,San Felipe,,2026-12-06,1,13,30,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:04:46,snfelipe,San Felipe,,2026-12-07,2,11,28,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:04:46,snfelipe,San Felipe,,2026-12-08,3,13,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:04:46,snfelipe,San Felipe,,2026-12-09,4,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:04:46,snfelipe,San Felipe,,2026-12-10,5,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:05:51,calera,La Calera/Quillota,,2026-12-06,1,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:05:51,calera,La Calera/Quillota,,2026-12-07,2,12,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:05:51,calera,La Calera/Quillota,,2026-12-08,3,13,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:05:51,calera,La Calera/Quillota,,2026-12-09,4,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:05:51,calera,La Calera/Quillota,,2026-12-10,5,15,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:05:51,olmue,Villa Alemana/Quilpué,,2026-12-06,1,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:05:51,olmue,Villa Alemana/Quilpué,,2026-12-07,2,12,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:05:51,olmue,Villa Alemana/Quilpué,,2026-12-08,3,13,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:05:51,olmue,Villa Alemana/Quilpué,,2026-12-09,4,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:05:51,olmue,Villa Alemana/Quilpué,,2026-12-10,5,15,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:05:53,illapel,Illapel,,2026-12-06,1,12,27,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:05:53,illapel,Illapel,,2026-12-07,2,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-05 15:05:53,illapel,Illapel,,2026-12-08,3,12,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:05:53,illapel,Illapel,,2026-12-09,4,13,26,0,madrugada: Despejado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:05:53,illapel,Illapel,,2026-12-10,5,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:06:00,curacavi,Curacaví,,2026-12-06,1,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 15:06:00,curacavi,Curacaví,,2026-12-07,2,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-05 15:06:00,curacavi,Curacaví,,2026-12-08,3,12,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:06:00,curacavi,Curacaví,,2026-12-09,4,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:06:00,curacavi,Curacaví,,2026-12-10,5,15,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:06:35,casablanca,Casablanca,,2026-12-06,1,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:06:35,casablanca,Casablanca,,2026-12-07,2,13,27,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:06:35,casablanca,Casablanca,,2026-12-08,3,12,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:06:35,casablanca,Casablanca,,2026-12-09,4,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:06:35,casablanca,Casablanca,,2026-12-10,5,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:06:39,cobquecura,Cobquecura,,2026-12-06,1,15,19,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:06:39,cobquecura,Cobquecura,,2026-12-07,2,12,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:06:39,cobquecura,Cobquecura,,2026-12-08,3,13,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:06:39,cobquecura,Cobquecura,,2026-12-09,4,11,20,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:06:39,cobquecura,Cobquecura,,2026-12-10,5,12,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:07:30,ligua,La Ligua,,2026-12-06,1,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 15:07:30,ligua,La Ligua,,2026-12-07,2,13,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:07:30,ligua,La Ligua,,2026-12-08,3,14,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:07:30,ligua,La Ligua,,2026-12-09,4,14,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 15:07:30,ligua,La Ligua,,2026-12-10,5,16,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:07:56,vicuna,Vicuña,,2026-12-06,1,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 15:07:56,vicuna,Vicuña,,2026-12-07,2,12,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 15:07:56,vicuna,Vicuña,,2026-12-08,3,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:07:56,vicuna,Vicuña,,2026-12-09,4,12,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:07:56,vicuna,Vicuña,,2026-12-10,5,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:08:07,natales,Puerto Natales,SCNT,2026-12-06,1,9,15,1,madrugada: Nublado y chubascos débiles con viento entre 25 y 40 km/h / mañana: Nublado variando a nubosidad parcial con viento entre 25 y 40 km/h / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 15:08:07,natales,Puerto Natales,SCNT,2026-12-07,2,6,19,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial variando a nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:08:07,natales,Puerto Natales,SCNT,2026-12-08,3,10,18,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 15:08:07,natales,Puerto Natales,SCNT,2026-12-09,4,11,19,1,madrugada: Nublado y chubascos débiles / mañana: Nublado / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 15:08:07,natales,Puerto Natales,SCNT,2026-12-10,5,10,18,1,madrugada: Nubosidad parcial / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:09:24,combarbala,Combarbalá,,2026-12-06,1,14,28,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 15:09:24,combarbala,Combarbalá,,2026-12-07,2,14,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 15:09:24,combarbala,Combarbalá,,2026-12-08,3,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 15:09:24,combarbala,Combarbalá,,2026-12-09,4,13,27,0,madrugada: Despejado / mañana: Despejado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 15:09:24,combarbala,Combarbalá,,2026-12-10,5,15,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:12:53,torres,Torres del Paine,,2026-12-06,1,8,17,0,"madrugada: Nubosidad parcial con viento entre 25 y 40 km/h / mañana: Nubosidad parcial con viento entre 25 y 40 km/h / tarde: Nubosidad parcial, ocasionalmente nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h"
+2026-12-05 15:12:53,torres,Torres del Paine,,2026-12-07,2,6,19,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 15:12:53,torres,Torres del Paine,,2026-12-08,3,11,16,1,madrugada: Nublado / mañana: Cubierto y lluvia / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 15:12:53,torres,Torres del Paine,,2026-12-09,4,11,17,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 15:12:53,torres,Torres del Paine,,2026-12-10,5,10,18,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos / tarde: Nublado y chubascos / noche: Nublado y chubascos
+2026-12-05 15:16:30,pwilliams,Puerto Williams,,2026-12-06,1,5,9,1,madrugada: Nublado y chubascos débiles con viento entre 60 y 80 km/h / mañana: Nublado y chubascos débiles con viento entre 40 y 60 km/h / tarde: Nublado y chubascos débiles con viento entre 40 y 60 km/h / noche: Nublado y chubascos débiles con viento entre 40 y 60 km/h
+2026-12-05 15:16:30,pwilliams,Puerto Williams,,2026-12-07,2,4,11,1,madrugada: Nublado y chubascos débiles con viento entre 25 y 40 km/h / mañana: Nublado y chubascos débiles con viento entre 25 y 40 km/h / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-05 15:16:30,pwilliams,Puerto Williams,,2026-12-08,3,5,17,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 15:16:30,pwilliams,Puerto Williams,,2026-12-09,4,7,11,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
+2026-12-05 15:16:30,pwilliams,Puerto Williams,,2026-12-10,5,4,14,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-05 15:32:31,antartica,Península Antártica,SCRM,2026-12-06,1,-3,0,0,"madrugada: Cubierto con viento entre 40 y 60 km/h y ráfagas de viento hasta 70 km/h / mañana: Cubierto variando a nublado / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado, ocasionalmente nubosidad parcial"
+2026-12-05 15:32:31,antartica,Península Antártica,SCRM,2026-12-07,2,-1,1,0,madrugada: Nublado / mañana: Cubierto / tarde: Cubierto / noche: Cubierto
+2026-12-05 15:32:31,antartica,Península Antártica,SCRM,2026-12-08,3,0,1,1,madrugada: Cubierto y neblina variando a cubierto y chubascos de aguanieve / mañana: Cubierto y chubascos de aguanieve / tarde: Cubierto / noche: Cubierto con viento entre 40 y 60 km/h
+2026-12-05 15:32:31,antartica,Península Antártica,SCRM,2026-12-09,4,0,1,0,madrugada: Cubierto con viento entre 40 y 60 km/h / mañana: Cubierto con viento entre 40 y 60 km/h / tarde: Cubierto con viento entre 40 y 60 km/h / noche: Cubierto con viento entre 40 y 60 km/h
+2026-12-05 15:32:31,antartica,Península Antártica,SCRM,2026-12-10,5,0,2,0,madrugada: Cubierto y neblina / mañana: Cubierto y neblina / tarde: Cubierto y neblina / noche: Cubierto y neblina
+2026-12-05 15:45:21,rapanui,Isla de Pascua,,2026-12-06,1,18,23,0,"madrugada: Nublado, ocasionalmente nubosidad parcial / mañana: Nublado, ocasionalmente nubosidad parcial / tarde: Nublado / noche: Nublado"
+2026-12-05 15:45:21,rapanui,Isla de Pascua,,2026-12-07,2,19,24,1,madrugada: Nublado / mañana: Nublado y chubascos aislados / tarde: Nublado y chubascos ocasionales / noche: Nublado y chubascos
+2026-12-05 15:45:21,rapanui,Isla de Pascua,,2026-12-08,3,20,24,1,madrugada: Nublado y chubascos con viento entre 25 y 40 km/h / mañana: Nublado y chubascos con viento entre 25 y 40 km/h / tarde: Nublado y chubascos con viento entre 25 y 40 km/h / noche: Nublado y chubascos con viento entre 25 y 40 km/h
+2026-12-05 15:45:21,rapanui,Isla de Pascua,,2026-12-09,4,20,24,0,"madrugada: Nublado, ocasionalmente nubosidad parcial / mañana: Nublado, ocasionalmente nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial, ocasionalmente nublado"
+2026-12-05 15:45:21,rapanui,Isla de Pascua,,2026-12-10,5,20,25,0,"madrugada: Nubosidad parcial, ocasionalmente nublado / mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial, ocasionalmente nublado"
+2026-12-05 16:00:38,concepcion,Concepción,SCIE,2026-12-06,1,15,20,1,madrugada: Cubierto y chubascos aislados con viento entre 25 y 40 km/h / mañana: Nublado con viento entre 25 y 40 km/h / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:00:38,concepcion,Concepción,SCIE,2026-12-07,2,14,19,0,madrugada: Nublado / mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:00:38,concepcion,Concepción,SCIE,2026-12-08,3,14,18,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:00:38,concepcion,Concepción,SCIE,2026-12-09,4,12,19,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:00:38,concepcion,Concepción,SCIE,2026-12-10,5,13,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:00:38,lota,Lota,,2026-12-06,1,15,20,1,madrugada: Cubierto y chubascos aislados con viento entre 25 y 40 km/h / mañana: Nublado con viento entre 25 y 40 km/h / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:00:38,lota,Lota,,2026-12-07,2,14,19,0,madrugada: Nublado / mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:00:38,lota,Lota,,2026-12-08,3,14,18,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:00:38,lota,Lota,,2026-12-09,4,12,19,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:00:38,lota,Lota,,2026-12-10,5,13,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:00:38,talcahuano,Talcahuano,,2026-12-06,1,15,20,1,madrugada: Cubierto y chubascos aislados con viento entre 25 y 40 km/h / mañana: Nublado con viento entre 25 y 40 km/h / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:00:38,talcahuano,Talcahuano,,2026-12-07,2,14,19,0,madrugada: Nublado / mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:00:38,talcahuano,Talcahuano,,2026-12-08,3,14,18,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:00:38,talcahuano,Talcahuano,,2026-12-09,4,12,19,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:00:38,talcahuano,Talcahuano,,2026-12-10,5,13,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:01:46,angeles,Los Ángeles,SCGE,2026-12-06,1,14,24,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:01:46,angeles,Los Ángeles,SCGE,2026-12-07,2,12,25,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:01:46,angeles,Los Ángeles,SCGE,2026-12-08,3,12,24,0,madrugada: Nublado / mañana: Cubierto / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 16:01:46,angeles,Los Ángeles,SCGE,2026-12-09,4,10,24,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:01:46,angeles,Los Ángeles,SCGE,2026-12-10,5,10,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:03:29,lebu,Lebu,,2026-12-06,1,14,20,1,madrugada: Cubierto y chubascos aislados con viento entre 25 y 40 km/h / mañana: Nublado y chubascos aislados con viento entre 25 y 40 km/h / tarde: Nublado y chubascos aislados con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:03:29,lebu,Lebu,,2026-12-07,2,13,18,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:03:29,lebu,Lebu,,2026-12-08,3,13,17,1,madrugada: Cubierto / mañana: Nublado y chubascos aislados / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 16:03:29,lebu,Lebu,,2026-12-09,4,11,18,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:03:29,lebu,Lebu,,2026-12-10,5,12,17,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:07:01,arica,Arica,SCAR,2026-12-06,1,23,27,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:07:01,arica,Arica,SCAR,2026-12-07,2,23,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:07:01,arica,Arica,SCAR,2026-12-08,3,22,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:07:01,arica,Arica,SCAR,2026-12-09,4,22,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:07:01,arica,Arica,SCAR,2026-12-10,5,22,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:08:59,visviri,Visviri,,2026-12-06,1,-2,23,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-05 16:08:59,visviri,Visviri,,2026-12-07,2,-1,23,0,madrugada: Despejado / mañana: Despejado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:08:59,visviri,Visviri,,2026-12-08,3,1,23,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-05 16:08:59,visviri,Visviri,,2026-12-09,4,1,24,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:08:59,visviri,Visviri,,2026-12-10,5,1,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:10:03,putre,Putre,,2026-12-06,1,7,20,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 16:10:03,putre,Putre,,2026-12-07,2,7,20,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 16:10:03,putre,Putre,,2026-12-08,3,7,20,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:10:03,putre,Putre,,2026-12-09,4,7,20,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:10:03,putre,Putre,,2026-12-10,5,7,20,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:11:01,colchane,Colchane,,2026-12-06,1,-2,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:11:01,colchane,Colchane,,2026-12-07,2,-2,24,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial con viento entre 40 y 60 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-05 16:11:01,colchane,Colchane,,2026-12-08,3,-2,25,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:11:01,colchane,Colchane,,2026-12-09,4,2,25,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:11:01,colchane,Colchane,,2026-12-10,5,3,25,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:11:39,pica,Pica,,2026-12-06,1,9,34,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:11:39,pica,Pica,,2026-12-07,2,10,33,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:11:39,pica,Pica,,2026-12-08,3,9,33,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:11:39,pica,Pica,,2026-12-09,4,8,33,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:11:39,pica,Pica,,2026-12-10,5,8,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:12:31,ollague,Ollagüe,,2026-12-06,1,4,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:12:31,ollague,Ollagüe,,2026-12-07,2,3,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:12:31,ollague,Ollagüe,,2026-12-08,3,4,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:12:31,ollague,Ollagüe,,2026-12-09,4,4,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:12:31,ollague,Ollagüe,,2026-12-10,5,4,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:13:21,calama,Calama,SCCF,2026-12-06,1,6,27,0,madrugada: Despejado con viento entre 25 y 40 km/h / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:13:21,calama,Calama,SCCF,2026-12-07,2,6,27,0,madrugada: Despejado con viento entre 25 y 40 km/h / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:13:21,calama,Calama,SCCF,2026-12-08,3,6,27,0,madrugada: Despejado con viento entre 25 y 40 km/h / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:13:21,calama,Calama,SCCF,2026-12-09,4,5,27,0,madrugada: Despejado con viento entre 25 y 40 km/h / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Nubosidad parcial con viento entre 40 y 60 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-05 16:13:21,calama,Calama,SCCF,2026-12-10,5,6,26,0,madrugada: Despejado con viento entre 25 y 40 km/h / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 40 y 60 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:13:49,snpedro,San Pedro,,2026-12-06,1,8,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:13:49,snpedro,San Pedro,,2026-12-07,2,8,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:13:49,snpedro,San Pedro,,2026-12-08,3,8,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:13:49,snpedro,San Pedro,,2026-12-09,4,7,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:13:49,snpedro,San Pedro,,2026-12-10,5,7,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:17:40,tocopilla,Tocopilla,,2026-12-06,1,22,26,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:17:40,tocopilla,Tocopilla,,2026-12-07,2,22,25,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 16:17:40,tocopilla,Tocopilla,,2026-12-08,3,22,26,0,madrugada: Cubierto / mañana: Nublado / tarde: Despejado variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:17:40,tocopilla,Tocopilla,,2026-12-09,4,22,25,0,madrugada: Cubierto / mañana: Nublado / tarde: Despejado variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:17:40,tocopilla,Tocopilla,,2026-12-10,5,22,25,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:18:29,mejillones,Mejillones,,2026-12-06,1,22,29,0,madrugada: Despejado variando a nublado / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:18:29,mejillones,Mejillones,,2026-12-07,2,22,29,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:18:29,mejillones,Mejillones,,2026-12-08,3,21,28,0,madrugada: Nublado / mañana: Nublado variando a despejado / tarde: Despejado variando a nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:18:29,mejillones,Mejillones,,2026-12-09,4,21,28,0,madrugada: Nublado / mañana: Nublado variando a despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:18:29,mejillones,Mejillones,,2026-12-10,5,21,28,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:19:14,antofagasta,Antofagasta,SCFA,2026-12-06,1,21,25,0,madrugada: Nubosidad parcial variando a cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:19:14,antofagasta,Antofagasta,SCFA,2026-12-07,2,21,24,0,madrugada: Cubierto / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:19:14,antofagasta,Antofagasta,SCFA,2026-12-08,3,19,24,0,madrugada: Cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial variando a nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:19:14,antofagasta,Antofagasta,SCFA,2026-12-09,4,21,24,0,madrugada: Cubierto / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:19:14,antofagasta,Antofagasta,SCFA,2026-12-10,5,20,25,0,madrugada: Cubierto / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-05 16:33:28,vallenar,Vallenar,,2026-12-06,1,15,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:33:28,vallenar,Vallenar,,2026-12-07,2,15,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:33:28,vallenar,Vallenar,,2026-12-08,3,15,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:33:28,vallenar,Vallenar,,2026-12-09,4,15,29,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:33:28,vallenar,Vallenar,,2026-12-10,5,16,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:34:49,freirina,Freirina,,2026-12-06,1,14,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:34:49,freirina,Freirina,,2026-12-07,2,15,27,0,madrugada: Despejado / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:34:49,freirina,Freirina,,2026-12-08,3,14,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial variando a despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-05 16:34:49,freirina,Freirina,,2026-12-09,4,14,29,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 16:34:49,freirina,Freirina,,2026-12-10,5,14,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-05 16:37:20,huasco,Huasco,,2026-12-06,1,18,25,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:37:20,huasco,Huasco,,2026-12-07,2,19,25,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:37:20,huasco,Huasco,,2026-12-08,3,18,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial variando a despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-05 16:37:20,huasco,Huasco,,2026-12-09,4,18,25,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-05 16:37:20,huasco,Huasco,,2026-12-10,5,18,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-05 16:38:26,copiapo,Copiapó,,2026-12-06,1,16,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:38:26,copiapo,Copiapó,,2026-12-07,2,16,30,0,madrugada: Despejado variando a nublado / mañana: Cubierto variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:38:26,copiapo,Copiapó,,2026-12-08,3,16,29,0,madrugada: Cubierto / mañana: Cubierto variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:38:26,copiapo,Copiapó,,2026-12-09,4,16,29,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:38:26,copiapo,Copiapó,,2026-12-10,5,16,27,0,madrugada: Nubosidad parcial variando a cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:40:08,caldera,Caldera,,2026-12-06,1,19,24,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:40:08,caldera,Caldera,,2026-12-07,2,20,22,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado variando a nublado
+2026-12-05 16:40:08,caldera,Caldera,,2026-12-08,3,20,22,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado
+2026-12-05 16:40:08,caldera,Caldera,,2026-12-09,4,19,25,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial variando a nublado
+2026-12-05 16:40:08,caldera,Caldera,,2026-12-10,5,20,24,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nublado
+2026-12-05 16:41:40,chanaral,Chañaral,,2026-12-06,1,19,26,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado variando a nublado
+2026-12-05 16:41:40,chanaral,Chañaral,,2026-12-07,2,18,25,0,madrugada: Cubierto / mañana: Cubierto variando a nubosidad parcial / tarde: Despejado / noche: Despejado variando a nublado
+2026-12-05 16:41:40,chanaral,Chañaral,,2026-12-08,3,19,25,0,madrugada: Cubierto / mañana: Cubierto / tarde: Despejado / noche: Despejado variando a nublado
+2026-12-05 16:41:40,chanaral,Chañaral,,2026-12-09,4,19,26,0,madrugada: Cubierto / mañana: Nublado variando a despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial variando a nublado
+2026-12-05 16:41:40,chanaral,Chañaral,,2026-12-10,5,20,25,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nublado
+2026-12-05 16:42:41,salvador,El Salvador,,2026-12-06,1,16,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:42:41,salvador,El Salvador,,2026-12-07,2,16,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:42:41,salvador,El Salvador,,2026-12-08,3,16,25,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:42:41,salvador,El Salvador,,2026-12-09,4,16,27,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:42:41,salvador,El Salvador,,2026-12-10,5,16,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:42:56,stgop,Santiago Sector Poniente,SCEL,2026-12-06,1,13,29,0,madrugada: Nublado variando a nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 16:42:56,stgop,Santiago Sector Poniente,SCEL,2026-12-07,2,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:42:56,stgop,Santiago Sector Poniente,SCEL,2026-12-08,3,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:42:56,stgop,Santiago Sector Poniente,SCEL,2026-12-09,4,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 16:42:56,stgop,Santiago Sector Poniente,SCEL,2026-12-10,5,15,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:43:27,melipilla,Melipilla,,2026-12-06,1,13,28,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 16:43:27,melipilla,Melipilla,,2026-12-07,2,12,26,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:43:27,melipilla,Melipilla,,2026-12-08,3,12,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:43:27,melipilla,Melipilla,,2026-12-09,4,13,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 16:43:27,melipilla,Melipilla,,2026-12-10,5,16,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:43:35,stgoo,Santiago Sector Oriente,SCTB,2026-12-06,1,13,28,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 16:43:35,stgoo,Santiago Sector Oriente,SCTB,2026-12-07,2,13,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 16:43:35,stgoo,Santiago Sector Oriente,SCTB,2026-12-08,3,14,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 16:43:35,stgoo,Santiago Sector Oriente,SCTB,2026-12-09,4,14,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 16:43:35,stgoo,Santiago Sector Oriente,SCTB,2026-12-10,5,16,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:00,taltal,Taltal,,2026-12-06,1,21,28,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:44:00,taltal,Taltal,,2026-12-07,2,20,26,0,madrugada: Despejado variando a cubierto / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado
+2026-12-05 16:44:00,taltal,Taltal,,2026-12-08,3,19,26,0,madrugada: Despejado variando a cubierto / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado
+2026-12-05 16:44:00,taltal,Taltal,,2026-12-09,4,19,28,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:44:00,taltal,Taltal,,2026-12-10,5,20,28,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-05 16:44:06,snjosemaipo,San José de Maipo,,2026-12-06,1,10,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial variando a despejado
+2026-12-05 16:44:06,snjosemaipo,San José de Maipo,,2026-12-07,2,11,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 16:44:06,snjosemaipo,San José de Maipo,,2026-12-08,3,10,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:06,snjosemaipo,San José de Maipo,,2026-12-09,4,9,24,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:06,snjosemaipo,San José de Maipo,,2026-12-10,5,8,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:45,rancagua,Rancagua,,2026-12-06,1,12,27,0,madrugada: Nublado variando a nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:44:45,rancagua,Rancagua,,2026-12-07,2,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:44:45,rancagua,Rancagua,,2026-12-08,3,12,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:45,rancagua,Rancagua,,2026-12-09,4,12,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 16:44:45,rancagua,Rancagua,,2026-12-10,5,13,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:45,rengo,Rengo,,2026-12-06,1,12,27,0,madrugada: Nublado variando a nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:44:45,rengo,Rengo,,2026-12-07,2,13,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 16:44:45,rengo,Rengo,,2026-12-08,3,12,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:44:45,rengo,Rengo,,2026-12-09,4,12,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 16:44:45,rengo,Rengo,,2026-12-10,5,13,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 16:50:57,iquique,Iquique,SCDA,2026-12-06,1,22,27,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:50:57,iquique,Iquique,SCDA,2026-12-07,2,21,27,0,madrugada: Cubierto / mañana: Nublado variando a despejado / tarde: Despejado variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:50:57,iquique,Iquique,SCDA,2026-12-08,3,21,27,0,madrugada: Cubierto / mañana: Nublado variando a despejado / tarde: Despejado variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:50:57,iquique,Iquique,SCDA,2026-12-09,4,22,26,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-05 16:50:57,iquique,Iquique,SCDA,2026-12-10,5,22,26,0,madrugada: Cubierto / mañana: Nublado / tarde: Nublado variando a despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-05 17:00:10,linares,Linares,,2026-12-06,1,14,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:10,linares,Linares,,2026-12-07,2,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:10,linares,Linares,,2026-12-08,3,13,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:10,linares,Linares,,2026-12-09,4,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:00:10,linares,Linares,,2026-12-10,5,13,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:00:33,talca,Talca,,2026-12-06,1,13,28,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:33,talca,Talca,,2026-12-07,2,12,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:33,talca,Talca,,2026-12-08,3,12,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:33,talca,Talca,,2026-12-09,4,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:00:33,talca,Talca,,2026-12-10,5,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:00:49,cauquenes,Cauquenes,,2026-12-06,1,12,26,0,madrugada: Nublado / mañana: Cubierto / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:49,cauquenes,Cauquenes,,2026-12-07,2,10,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:00:49,cauquenes,Cauquenes,,2026-12-08,3,10,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:00:49,cauquenes,Cauquenes,,2026-12-09,4,9,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:00:49,cauquenes,Cauquenes,,2026-12-10,5,10,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:02:43,valpo,Valparaíso,,2026-12-06,1,13,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 17:02:43,valpo,Valparaíso,,2026-12-07,2,13,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:02:43,valpo,Valparaíso,,2026-12-08,3,12,21,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:02:43,valpo,Valparaíso,,2026-12-09,4,14,22,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 17:02:43,valpo,Valparaíso,,2026-12-10,5,15,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:14,stgoc,Santiago Sector Centro,,2026-12-06,1,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 17:50:14,stgoc,Santiago Sector Centro,,2026-12-07,2,13,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-05 17:50:14,stgoc,Santiago Sector Centro,,2026-12-08,3,13,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:14,stgoc,Santiago Sector Centro,,2026-12-09,4,13,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 17:50:14,stgoc,Santiago Sector Centro,,2026-12-10,5,15,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:25,colina,Colina,,2026-12-06,1,12,31,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 17:50:25,colina,Colina,,2026-12-07,2,12,28,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:50:25,colina,Colina,,2026-12-08,3,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:25,colina,Colina,,2026-12-09,4,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 17:50:25,colina,Colina,,2026-12-10,5,14,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:25,stgon,Santiago Sector Norte,,2026-12-06,1,12,31,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 17:50:25,stgon,Santiago Sector Norte,,2026-12-07,2,12,28,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:50:25,stgon,Santiago Sector Norte,,2026-12-08,3,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:25,stgon,Santiago Sector Norte,,2026-12-09,4,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 17:50:25,stgon,Santiago Sector Norte,,2026-12-10,5,14,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:43,stgos,Santiago Sector Sur,,2026-12-06,1,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado variando a nubosidad parcial / noche: Despejado
+2026-12-05 17:50:43,stgos,Santiago Sector Sur,,2026-12-07,2,12,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-05 17:50:43,stgos,Santiago Sector Sur,,2026-12-08,3,11,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-05 17:50:43,stgos,Santiago Sector Sur,,2026-12-09,4,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nublado
+2026-12-05 17:50:43,stgos,Santiago Sector Sur,,2026-12-10,5,13,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:53:53,constitucion,Constitución,,2026-12-06,1,14,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:53:53,constitucion,Constitución,,2026-12-07,2,12,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-05 17:53:53,constitucion,Constitución,,2026-12-08,3,13,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-05 17:53:53,constitucion,Constitución,,2026-12-09,4,12,20,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-05 17:53:53,constitucion,Constitución,,2026-12-10,5,14,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial

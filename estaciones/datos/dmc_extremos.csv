@@ -5514,7 +5514,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,370067,"Angol, Húsares",-37.7958,-72.6844,69.0,Angol,28.3,13.1,0.0
 2026-12-04,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,19.4,15.9,0.0
 2026-12-04,380013,"Maquehue, Temuco Ad.",-38.7678,-72.6319,93.0,Temuco,31.0,10.4,0.0
-2026-12-04,380018,Lonquimay,-38.455,-71.3619,912.0,Lonquimay,30.9,5.8,0.0
+2026-12-04,380018,Lonquimay,-38.455,-71.3619,912.0,Lonquimay,30.9,5.8,0.3
 2026-12-04,380029,La Araucanía Ad.,-38.9344,-72.6533,98.0,Temuco,28.5,9.3,0.0
 2026-12-04,380032,Rucamanque-UFRO,-38.6608,-72.6056,344.0,Temuco,29.3,15.5,0.0
 2026-12-04,380033,Maquehue-UFRO,-38.8378,-72.6944,74.0,Temuco,28.9,10.8,0.0
@@ -5526,7 +5526,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,31.2,16.3,0.0
 2026-12-04,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,32.4,13.3,0.0
 2026-12-04,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,24.0,13.7,0.0
-2026-12-04,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,34.6,18.9,0.7
+2026-12-04,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,34.6,18.9,0.8
 2026-12-04,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,33.3,10.6,0.0
 2026-12-04,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,33.2,9.9,0.0
 2026-12-04,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,16.2,14.2,

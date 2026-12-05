@@ -5506,8 +5506,8 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,350901,Escuela de Artillería Linares,-35.8369,-71.5928,160.0,Linares,26.8,14.9,0.0
 2026-12-04,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,22.3,11.1,0.0
 2026-12-04,360019,"Carriel Sur, Concepción Ap.",-36.7805,-73.0664,8.0,Talcahuano,19.7,16.6,0.0
-2026-12-04,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,23.4,10.7,1.7
-2026-12-04,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,11.0,0.0
+2026-12-04,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,23.4,10.7,1.8
+2026-12-04,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,11.0,0.1
 2026-12-04,360097,Liceo Polivalente San Nicolás,-36.5056,-72.2194,118.0,San Nicolás,26.0,14.0,0.0
 2026-12-04,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,29.5,11.2,0.0
 2026-12-04,370036,"El Huertón liceo agrícola, Los Ángeles",-37.4569,-72.275,173.0,Los Angeles,28.3,13.1,0.0
@@ -5526,7 +5526,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,31.2,16.3,0.0
 2026-12-04,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,32.4,13.3,0.0
 2026-12-04,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,24.0,13.7,0.0
-2026-12-04,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,34.6,18.9,0.0
+2026-12-04,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,34.6,18.9,0.7
 2026-12-04,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,33.3,10.6,0.0
 2026-12-04,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,33.2,9.9,0.0
 2026-12-04,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,16.2,14.2,
@@ -5552,7 +5552,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-04,520014,Punta Arenas Unidad Aeropolicial,-53.1528,-70.9264,53.0,Punta Arenas,19.5,12.3,0.0
 2026-12-04,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,18.7,11.2,3.6
 2026-12-04,520030,"Cerro Sombrero, Estrecho de Magallanes",-52.7764,-69.2947,64.0,Primavera,19.2,9.8,0.3
-2026-12-04,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,18.6,11.7,1.0
+2026-12-04,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,18.6,11.7,1.2
 2026-12-04,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,19.2,11.7,0.0
 2026-12-04,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,20.3,10.2,2.7
 2026-12-04,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),17.3,9.8,0.2

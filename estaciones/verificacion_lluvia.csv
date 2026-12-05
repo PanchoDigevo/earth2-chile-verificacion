@@ -22468,3 +22468,4 @@ IFS,2026-12-05 06:00,6,2026-12-05 03:00,2026-12-05 09:00,SCTB,Tobalaba (Las Cond
 IFS,2026-12-05 06:00,6,2026-12-05 03:00,2026-12-05 09:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-05 06:00,12,2026-12-05 09:00,2026-12-05 15:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-05 12:00,6,2026-12-05 09:00,2026-12-05 15:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-05 12:00,6,2026-12-05 09:00,2026-12-05 15:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.1,0.0

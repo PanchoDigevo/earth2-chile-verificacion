@@ -5659,7 +5659,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-05,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,22.8,16.9,0.8
 2026-12-05,370036,"El Huertón liceo agrícola, Los Ángeles",-37.4569,-72.275,173.0,Los Angeles,24.7,16.5,0.0
 2026-12-05,370067,"Angol, Húsares",-37.7958,-72.6844,69.0,Angol,24.7,16.5,0.0
-2026-12-05,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,20.4,13.6,2.3
+2026-12-05,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,20.4,13.6,2.4
 2026-12-05,380013,"Maquehue, Temuco Ad.",-38.7678,-72.6319,93.0,Temuco,24.5,16.1,2.7
 2026-12-05,380018,Lonquimay,-38.455,-71.3619,912.0,Lonquimay,21.7,13.8,0.1
 2026-12-05,380029,La Araucanía Ad.,-38.9344,-72.6533,98.0,Temuco,23.4,15.8,7.4
@@ -5671,7 +5671,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-05,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,20.7,14.2,1.8
 2026-12-05,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,19.5,13.8,7.3
 2026-12-05,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,19.1,14.5,24.0
-2026-12-05,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,21.4,15.4,9.3
+2026-12-05,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,21.4,15.4,9.4
 2026-12-05,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,19.3,15.1,0.6
 2026-12-05,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,22.5,14.7,15.7
 2026-12-05,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,23.7,14.1,0.2
@@ -5682,8 +5682,8 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-05,410027,"Escuela Mirasol, Puerto Montt",-41.4794,-72.9689,100.0,Puerto Montt,24.8,13.7,0.0
 2026-12-05,410040,Puerto Varas ESSAL,-41.3244,-72.9767,70.0,Puerto Varas,23.8,13.4,0.0
 2026-12-05,420015,Nueva Chaitén,-42.7853,-72.835,26.0,Chaitén,21.8,8.2,0.4
-2026-12-05,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,21.9,7.7,0.2
-2026-12-05,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,21.9,7.7,0.2
+2026-12-05,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,21.9,7.7,0.4
+2026-12-05,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,21.9,7.7,0.4
 2026-12-05,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,20.3,12.2,0.0
 2026-12-05,440004,Cisnes Puyuhuapi,-44.3233,-72.5553,11.0,Cisnes,27.2,8.4,0.0
 2026-12-05,450001,Puerto Aysén Ad.,-45.3994,-72.6772,10.0,Aysén,27.2,9.7,0.0
@@ -5701,7 +5701,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-05,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,17.0,9.7,0.0
 2026-12-05,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,18.4,11.3,0.0
 2026-12-05,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,18.6,9.7,0.3
-2026-12-05,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),15.3,8.3,0.4
+2026-12-05,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),15.3,8.3,1.8
 2026-12-05,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,1.3,-1.6,0.0
 2026-12-05,950008,Glaciar Unión,-79.7683,-82.9114,768.0,Antártica,-5.7,-17.9,
 2026-12-05,950009,Carvajal - INACH,-67.7758,-68.8883,30.0,Antártica,-0.6,-0.6,

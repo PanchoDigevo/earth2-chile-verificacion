@@ -5669,7 +5669,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-05,380080,Lequecahue Tirúa Ad.,-38.3594,-73.4883,152.0,Tirúa,21.5,14.4,0.0
 2026-12-05,380082,Isla Mocha Ad.,-38.3839,-73.8692,6.0,Tirúa,21.5,14.4,0.0
 2026-12-05,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,20.7,14.2,1.8
-2026-12-05,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,19.5,13.8,7.3
+2026-12-05,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,19.5,13.8,7.4
 2026-12-05,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,19.1,14.5,24.0
 2026-12-05,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,21.4,15.4,9.4
 2026-12-05,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,19.3,15.1,0.6
@@ -5681,7 +5681,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-05,410026,Ancud Liceo Agrícola,-41.8661,-73.8164,31.0,Ancud,20.6,13.3,0.0
 2026-12-05,410027,"Escuela Mirasol, Puerto Montt",-41.4794,-72.9689,100.0,Puerto Montt,24.8,13.7,0.0
 2026-12-05,410040,Puerto Varas ESSAL,-41.3244,-72.9767,70.0,Puerto Varas,23.8,13.4,0.0
-2026-12-05,420015,Nueva Chaitén,-42.7853,-72.835,26.0,Chaitén,21.8,8.2,0.4
+2026-12-05,420015,Nueva Chaitén,-42.7853,-72.835,26.0,Chaitén,21.8,8.2,1.0
 2026-12-05,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,21.9,7.7,0.4
 2026-12-05,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,21.9,7.7,0.4
 2026-12-05,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,20.3,12.2,0.0

@@ -1,6 +1,6 @@
 # Lluvia pronosticada frente a lluvia medida
 
-Actualizado el 07-12-2026 09:42 (hora de Chile) por `estaciones/verificar_lluvia.py`. Bloques de 6 h del seguimiento
+Actualizado el 07-12-2026 10:53 (hora de Chile) por `estaciones/verificar_lluvia.py`. Bloques de 6 h del seguimiento
 horario (`hindcast/seguimiento/pronosticos.csv`) comparados con la estación DMC más cercana bajo 1.500 m
 (mensajes SYNOP, `estaciones/datos/synop/`). Un bloque cuenta como lluvioso desde 1 mm en 6 h.
 
@@ -19,7 +19,7 @@ Estación usada para cada punto:
 | GFS | hasta 24 h | 2702 | 108 | 95 | 343 | +0,4 | 666,0 / 1758,4 |
 | GFS | hasta 48 h | 2626 | 108 | 93 | 269 | +0,3 | 661,3 / 1499,8 |
 | GFS | hasta 72 h | 2570 | 84 | 74 | 240 | +0,2 | 445,5 / 1049,7 |
-| IFS | hasta 24 h | 2614 | 108 | 88 | 415 | +0,7 | 666,0 / 2585,5 |
+| IFS | hasta 24 h | 2618 | 108 | 88 | 415 | +0,7 | 666,0 / 2585,5 |
 | IFS | hasta 48 h | 2545 | 108 | 89 | 391 | +0,6 | 661,3 / 2217,6 |
 | IFS | hasta 72 h | 2491 | 84 | 69 | 395 | +0,6 | 443,9 / 2023,5 |
 

@@ -42979,3 +42979,8 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-08 05:48:37,snjosemaipo,San José de Maipo,,2026-12-10,2,12,19,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos / noche: Nublado y chubascos débiles
 2026-12-08 05:48:37,snjosemaipo,San José de Maipo,,2026-12-11,3,9,20,1,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado y chubascos aislados / noche: Nublado y chubascos
 2026-12-08 05:48:37,snjosemaipo,San José de Maipo,,2026-12-12,4,10,18,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos / noche: Nublado y chubascos débiles
+2026-12-08 08:13:45,antartica,Península Antártica,SCRM,2026-12-08,0,,1,1,"mañana: Cubierto, niebla y chubascos de aguanieve / tarde: Cubierto, neblina y chubascos de aguanieve variando a cubierto / noche: Cubierto"
+2026-12-08 08:13:45,antartica,Península Antártica,SCRM,2026-12-09,1,0,1,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado con viento entre 40 y 60 km/h / noche: Nublado con viento entre 40 y 60 km/h variando a cubierto y neblina
+2026-12-08 08:13:45,antartica,Península Antártica,SCRM,2026-12-10,2,0,1,1,"madrugada: Cubierto y neblina / mañana: Cubierto, chubascos y niebla / tarde: Cubierto y neblina / noche: Cubierto y neblina"
+2026-12-08 08:13:45,antartica,Península Antártica,SCRM,2026-12-11,3,0,1,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Cubierto
+2026-12-08 08:13:45,antartica,Península Antártica,SCRM,2026-12-12,4,0,1,1,"madrugada: Cubierto / mañana: Cubierto, chubascos aislados y neblina / tarde: Cubierto / noche: Cubierto"

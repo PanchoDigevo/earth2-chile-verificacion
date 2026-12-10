@@ -6162,7 +6162,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-09,220027,Tocopilla (C.D.P),-22.0639,-70.1861,81.0,Tocopilla,26.0,21.7,0.0
 2026-12-09,220028,"Maria Elena, Salitrera",-22.3433,-69.6717,1292.0,María Elena,36.2,11.6,0.0
 2026-12-09,230001,Cerro Moreno Antofagasta Ap.,-23.4536,-70.4453,139.0,Antofagasta,25.3,21.3,0.0
-2026-12-09,230002,"Universidad Católica del Norte, Antofagasta",-23.6808,-70.4111,31.0,Antofagasta,23.9,22.0,
+2026-12-09,230002,"Universidad Católica del Norte, Antofagasta",-23.6808,-70.4111,31.0,Antofagasta,25.3,21.9,0.0
 2026-12-09,230004,Toconao,-23.1861,-68.0056,2495.0,San Pedro de Atacama,29.4,10.5,0.0
 2026-12-09,230021,"Llano de Chajnantor, observatorio APEX",-23.0058,-67.7592,5000.0,San Pedro de Atacama,5.9,-7.5,
 2026-12-09,230022,Mejillones,-23.1092,-70.4433,31.0,Mejillones,30.1,20.0,0.0
@@ -6251,7 +6251,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-09,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,19.1,12.5,0.3
 2026-12-09,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,22.2,9.9,0.0
 2026-12-09,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,20.9,13.2,0.0
-2026-12-09,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,21.8,11.7,0.8
+2026-12-09,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,21.8,11.7,0.9
 2026-12-09,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,17.5,10.6,0.0
 2026-12-09,400061,Purranque,-40.8667,-73.0236,75.0,Purrangue,,,0.3
 2026-12-09,410005,El Tepual  Puerto Montt Ap.,-41.4475,-73.0958,90.0,Puerto Montt,17.4,11.3,7.6
@@ -6263,7 +6263,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-09,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,20.7,12.3,0.8
 2026-12-09,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,18.2,12.9,0.2
 2026-12-09,440004,Cisnes Puyuhuapi,-44.3233,-72.5553,11.0,Cisnes,18.1,11.9,5.8
-2026-12-09,450001,Puerto Aysén Ad.,-45.3994,-72.6772,10.0,Aysén,16.7,11.4,12.4
+2026-12-09,450001,Puerto Aysén Ad.,-45.3994,-72.6772,10.0,Aysén,16.7,11.4,12.5
 2026-12-09,450004,"Teniente Vidal, Coyhaique Ad.",-45.5908,-72.1022,299.0,Coyhaique,18.0,10.1,0.2
 2026-12-09,450005,Balmaceda Ad.,-45.9183,-71.6778,517.0,Coyhaique,17.8,8.0,0.1
 2026-12-09,450022,"Mirador Marchant, Coyhaique",-45.5253,-72.0981,438.0,Coyhaique,16.5,9.8,1.4
@@ -6277,7 +6277,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-09,520030,"Cerro Sombrero, Estrecho de Magallanes",-52.7764,-69.2947,64.0,Primavera,17.4,7.1,0.0
 2026-12-09,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,17.2,7.0,0.0
 2026-12-09,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,14.5,7.5,0.0
-2026-12-09,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,13.8,7.2,12.3
+2026-12-09,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,13.8,7.2,12.4
 2026-12-09,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),11.0,6.4,2.6
 2026-12-09,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,1.7,-0.4,0.0
 2026-12-09,950008,Glaciar Unión,-79.7683,-82.9114,768.0,Antártica,-7.3,-7.3,

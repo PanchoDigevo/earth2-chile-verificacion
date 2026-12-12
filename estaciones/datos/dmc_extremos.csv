@@ -6471,7 +6471,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,310040,"Vivero Conaf, Illapel",-31.6325,-71.1519,333.0,La Serena,26.9,13.6,0.0
 2026-12-11,310044,Salamanca Pisco Capel,-31.7872,-70.9594,516.0,Salamanca,26.9,13.6,0.0
 2026-12-11,320019,San Felipe Escuela Agrícola,-32.7553,-70.7069,662.0,Valparaíso,26.0,15.0,0.6
-2026-12-11,320041,Viña del Mar  Ad. (Torquemada),-32.9494,-71.4761,140.0,Viña del Mar,21.8,14.7,2.2
+2026-12-11,320041,Viña del Mar  Ad. (Torquemada),-32.9494,-71.4761,140.0,Viña del Mar,21.8,14.7,2.5
 2026-12-11,320045,"Llay Llay, Las Peñas",-32.8814,-70.9131,423.0,Llaillay,26.5,15.0,0.1
 2026-12-11,320051,Los Libertadores,-32.8456,-70.1192,2955.0,Los Andes,,,18.0
 2026-12-11,320055,Catemu,-32.7589,-70.9428,443.0,Catemu,24.5,14.3,0.3
@@ -6485,19 +6485,19 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,330006,"Jardín Botánico (ex Parque Fauna), Viña del Mar",-33.045,-71.5019,50.0,Viña del Mar,22.2,14.4,0.0
 2026-12-11,330007,"Rodelillo, Ad.",-33.0653,-71.5564,335.0,Viña del Mar,21.1,14.3,0.2
 2026-12-11,330019,"Eulogio Sánchez, Tobalaba Ad.",-33.4553,-70.5486,649.0,La Reina,25.7,15.6,6.4
-2026-12-11,330020,"Quinta Normal, Santiago",-33.445,-70.6828,520.0,Estación Central,26.0,15.6,0.6
+2026-12-11,330020,"Quinta Normal, Santiago",-33.445,-70.6828,520.0,Estación Central,26.0,15.6,3.9
 2026-12-11,330021,Pudahuel Santiago,-33.3783,-70.7878,474.0,Pudahuel,25.9,15.8,0.1
-2026-12-11,330030,"Santo Domingo, Ad.",-33.6561,-71.6133,77.0,Santo Domingo,22.6,14.4,0.4
+2026-12-11,330030,"Santo Domingo, Ad.",-33.6561,-71.6133,77.0,Santo Domingo,22.6,14.4,2.4
 2026-12-11,330031,"Juan Fernández, Estación Meteorológica.",-33.6358,-78.8331,40.0,Juan Fernández,18.7,16.2,10.5
 2026-12-11,330071,Talagante,-33.6703,-70.8494,390.0,Talagante,25.2,14.2,0.1
-2026-12-11,330075,Río Clarillo,-33.7283,-70.4967,876.0,Pirque,22.8,13.0,8.5
+2026-12-11,330075,Río Clarillo,-33.7283,-70.4967,876.0,Pirque,22.8,13.0,8.6
 2026-12-11,330076,Chorombo Hacienda,-33.5294,-71.2292,145.0,María Pinto,24.8,14.6,
-2026-12-11,330077,El Colorado,-33.35,-70.2936,2750.0,Lo Barnechea,7.9,2.5,2.6
+2026-12-11,330077,El Colorado,-33.35,-70.2936,2750.0,Lo Barnechea,8.9,-8.7,4.6
 2026-12-11,330111,Lo Prado Cerro San Francisco,-33.4581,-70.9486,1068.0,Pudahuel,21.3,11.4,0.9
-2026-12-11,330112,San José  Guayacán,-33.6153,-70.3506,928.0,San José de Maipo,19.0,12.3,8.7
+2026-12-11,330112,San José  Guayacán,-33.6153,-70.3506,928.0,San José de Maipo,19.0,12.3,9.3
 2026-12-11,330113,El Paico,-33.7064,-71.0081,275.0,El Monte,26.7,14.4,0.2
 2026-12-11,330114,San Pablo - DASA,-33.4422,-70.7467,490.0,Pudahuel,26.0,15.5,1.5
-2026-12-11,330118,Lo Pinto,-33.2681,-70.7322,512.0,Colina,27.2,14.8,1.6
+2026-12-11,330118,Lo Pinto,-33.2681,-70.7322,512.0,Colina,27.2,14.8,1.7
 2026-12-11,330121,Curacaví Ad.,-33.4111,-71.1678,203.0,Curacaví,26.3,15.6,0.0
 2026-12-11,330122,"Aguas Andinas, La Florida",-33.545,-70.5483,670.0,La Florida,22.0,14.8,1.9
 2026-12-11,330160,"El Milagro, Buin",-33.7544,-70.7644,460.0,Buin,20.5,13.0,0.2
@@ -6505,23 +6505,23 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,330162,Colina (Reg.),-33.1622,-70.6431,755.0,Colina,22.2,14.3,1.2
 2026-12-11,330163,Peldehue Ad.,-33.1139,-70.6858,670.0,Colina,25.2,14.6,1.2
 2026-12-11,330193,Llanos de Caleu - La Dormida,-33.0494,-71.0014,1450.0,Tiltil,20.0,9.1,5.4
-2026-12-11,340031,"General Freire, Curicó Ad.",-34.9694,-71.2169,229.0,Curicó,26.5,14.3,0.4
-2026-12-11,340045,Rancagua,-34.1722,-70.7761,482.0,Rancagua,26.2,14.4,1.4
+2026-12-11,340031,"General Freire, Curicó Ad.",-34.9694,-71.2169,229.0,Curicó,26.5,14.3,1.6
+2026-12-11,340045,Rancagua,-34.1722,-70.7761,482.0,Rancagua,26.2,14.4,2.1
 2026-12-11,340048,Quimávida,-34.215,-70.9969,316.0,Doñihue,23.7,23.1,0.0
 2026-12-11,340066,Nilahue - La Quebrada,-34.6608,-71.7353,81.0,Pumanque,26.6,12.2,0.0
-2026-12-11,340093,Portezuelo-Codelco,-34.1983,-70.5792,1185.0,Rancagua,17.6,11.8,3.6
+2026-12-11,340093,Portezuelo-Codelco,-34.1983,-70.5792,1185.0,Rancagua,17.6,11.8,5.3
 2026-12-11,340115,Pichilemu aeródromo,-34.3942,-72.0186,25.0,Pichilemu,21.4,14.8,0.0
 2026-12-11,350028,Panguilemo,-35.3778,-71.6011,119.0,Pelarco,28.0,14.6,0.0
-2026-12-11,350901,Escuela de Artillería Linares,-35.8369,-71.5928,160.0,Linares,27.9,13.3,0.0
-2026-12-11,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,26.5,10.9,3.6
+2026-12-11,350901,Escuela de Artillería Linares,-35.8369,-71.5928,160.0,Linares,27.9,13.3,0.1
+2026-12-11,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,26.5,10.9,6.2
 2026-12-11,360019,"Carriel Sur, Concepción Ap.",-36.7805,-73.0664,8.0,Talcahuano,23.5,13.6,1.6
-2026-12-11,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,24.7,10.3,3.4
-2026-12-11,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,12.1,0.9
+2026-12-11,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,24.7,10.3,7.7
+2026-12-11,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,12.1,2.2
 2026-12-11,360097,Liceo Polivalente San Nicolás,-36.5056,-72.2194,118.0,San Nicolás,27.2,13.1,0.0
-2026-12-11,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,24.6,8.5,1.8
+2026-12-11,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,24.6,8.5,2.0
 2026-12-11,370036,"El Huertón liceo agrícola, Los Ángeles",-37.4569,-72.275,173.0,Los Angeles,23.7,9.9,0.0
 2026-12-11,370067,"Angol, Húsares",-37.7958,-72.6844,69.0,Angol,23.7,9.9,0.0
-2026-12-11,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,22.2,8.9,0.9
+2026-12-11,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,22.2,8.9,1.2
 2026-12-11,380013,"Maquehue, Temuco Ad.",-38.7678,-72.6319,93.0,Temuco,18.6,11.5,0.6
 2026-12-11,380018,Lonquimay,-38.455,-71.3619,912.0,Lonquimay,18.4,3.5,0.0
 2026-12-11,380029,La Araucanía Ad.,-38.9344,-72.6533,98.0,Temuco,18.3,10.0,0.8
@@ -6530,7 +6530,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,380063,Victoria (Reg.),-38.2289,-72.3433,336.0,Victoria,18.9,8.5,0.0
 2026-12-11,380080,Lequecahue Tirúa Ad.,-38.3594,-73.4883,152.0,Tirúa,18.9,12.0,0.0
 2026-12-11,380082,Isla Mocha Ad.,-38.3839,-73.8692,6.0,Tirúa,18.9,12.0,0.0
-2026-12-11,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,21.3,10.5,0.4
+2026-12-11,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,21.3,10.5,0.6
 2026-12-11,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,19.3,11.0,0.2
 2026-12-11,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,16.8,10.2,1.7
 2026-12-11,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,18.1,9.4,0.2
@@ -6564,7 +6564,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,16.2,6.6,0.0
 2026-12-11,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,13.7,5.1,0.0
 2026-12-11,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,17.3,2.7,0.0
-2026-12-11,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),15.2,8.0,0.0
+2026-12-11,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),15.2,8.0,0.6
 2026-12-11,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,0.9,-0.5,0.0
 2026-12-11,950008,Glaciar Unión,-79.7683,-82.9114,768.0,Antártica,-8.1,-8.1,
 2026-12-11,950010,Punta. Py - INACH,-64.9053,-63.7372,55.0,Antártica,0.3,0.2,

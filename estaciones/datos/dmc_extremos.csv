@@ -6484,7 +6484,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,320127,"Planta Transmisora Quintero, Armada",-32.8036,-71.4844,73.0,Quintero,22.1,14.6,1.5
 2026-12-11,330006,"Jardín Botánico (ex Parque Fauna), Viña del Mar",-33.045,-71.5019,50.0,Viña del Mar,22.2,14.4,0.0
 2026-12-11,330007,"Rodelillo, Ad.",-33.0653,-71.5564,335.0,Viña del Mar,21.1,14.3,0.2
-2026-12-11,330019,"Eulogio Sánchez, Tobalaba Ad.",-33.4553,-70.5486,649.0,La Reina,25.7,15.6,6.6
+2026-12-11,330019,"Eulogio Sánchez, Tobalaba Ad.",-33.4553,-70.5486,649.0,La Reina,25.7,15.6,6.8
 2026-12-11,330020,"Quinta Normal, Santiago",-33.445,-70.6828,520.0,Estación Central,26.0,15.6,3.9
 2026-12-11,330021,Pudahuel Santiago,-33.3783,-70.7878,474.0,Pudahuel,25.9,15.8,0.1
 2026-12-11,330030,"Santo Domingo, Ad.",-33.6561,-71.6133,77.0,Santo Domingo,22.6,14.4,10.0
@@ -6494,10 +6494,10 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,330076,Chorombo Hacienda,-33.5294,-71.2292,145.0,María Pinto,24.8,14.6,
 2026-12-11,330077,El Colorado,-33.35,-70.2936,2750.0,Lo Barnechea,8.9,-8.7,4.6
 2026-12-11,330111,Lo Prado Cerro San Francisco,-33.4581,-70.9486,1068.0,Pudahuel,21.3,11.4,1.1
-2026-12-11,330112,San José  Guayacán,-33.6153,-70.3506,928.0,San José de Maipo,19.0,12.3,10.0
+2026-12-11,330112,San José  Guayacán,-33.6153,-70.3506,928.0,San José de Maipo,19.0,12.3,10.1
 2026-12-11,330113,El Paico,-33.7064,-71.0081,275.0,El Monte,26.7,14.4,0.2
 2026-12-11,330114,San Pablo - DASA,-33.4422,-70.7467,490.0,Pudahuel,26.0,15.5,1.6
-2026-12-11,330118,Lo Pinto,-33.2681,-70.7322,512.0,Colina,27.2,14.8,1.7
+2026-12-11,330118,Lo Pinto,-33.2681,-70.7322,512.0,Colina,27.2,14.8,1.8
 2026-12-11,330121,Curacaví Ad.,-33.4111,-71.1678,203.0,Curacaví,26.3,15.6,0.0
 2026-12-11,330122,"Aguas Andinas, La Florida",-33.545,-70.5483,670.0,La Florida,22.0,14.8,1.9
 2026-12-11,330160,"El Milagro, Buin",-33.7544,-70.7644,460.0,Buin,20.5,13.0,0.2
@@ -6513,12 +6513,12 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,340115,Pichilemu aeródromo,-34.3942,-72.0186,25.0,Pichilemu,21.4,14.8,0.0
 2026-12-11,350028,Panguilemo,-35.3778,-71.6011,119.0,Pelarco,28.0,14.6,0.0
 2026-12-11,350901,Escuela de Artillería Linares,-35.8369,-71.5928,160.0,Linares,27.9,13.3,0.1
-2026-12-11,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,26.5,10.9,7.0
+2026-12-11,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,26.5,10.9,16.0
 2026-12-11,360019,"Carriel Sur, Concepción Ap.",-36.7805,-73.0664,8.0,Talcahuano,23.5,13.6,13.2
-2026-12-11,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,24.7,10.3,12.1
+2026-12-11,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,24.7,10.3,26.8
 2026-12-11,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,12.1,2.3
 2026-12-11,360097,Liceo Polivalente San Nicolás,-36.5056,-72.2194,118.0,San Nicolás,27.2,13.1,0.0
-2026-12-11,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,24.6,8.5,6.6
+2026-12-11,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,24.6,8.5,8.4
 2026-12-11,370036,"El Huertón liceo agrícola, Los Ángeles",-37.4569,-72.275,173.0,Los Angeles,23.7,9.9,0.0
 2026-12-11,370067,"Angol, Húsares",-37.7958,-72.6844,69.0,Angol,23.7,9.9,0.0
 2026-12-11,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,22.2,8.9,13.2
@@ -6537,16 +6537,16 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,20.4,12.8,0.0
 2026-12-11,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,16.5,11.4,1.4
 2026-12-11,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,21.2,9.6,0.0
-2026-12-11,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,21.6,11.4,0.3
-2026-12-11,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,20.8,9.7,1.0
+2026-12-11,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,21.6,11.4,0.5
+2026-12-11,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,20.8,9.7,1.3
 2026-12-11,400061,Purranque,-40.8667,-73.0236,75.0,Purrangue,,,1.1
-2026-12-11,410005,El Tepual  Puerto Montt Ap.,-41.4475,-73.0958,90.0,Puerto Montt,20.3,10.1,2.0
+2026-12-11,410005,El Tepual  Puerto Montt Ap.,-41.4475,-73.0958,90.0,Puerto Montt,20.3,10.1,2.2
 2026-12-11,410026,Ancud Liceo Agrícola,-41.8661,-73.8164,31.0,Ancud,22.6,10.5,0.0
 2026-12-11,410027,"Escuela Mirasol, Puerto Montt",-41.4794,-72.9689,100.0,Puerto Montt,20.9,11.8,
 2026-12-11,410040,Puerto Varas ESSAL,-41.3244,-72.9767,70.0,Puerto Varas,20.8,11.1,0.0
 2026-12-11,420015,Nueva Chaitén,-42.7853,-72.835,26.0,Chaitén,17.6,9.5,0.4
-2026-12-11,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,18.2,7.9,0.2
-2026-12-11,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,18.2,7.9,0.2
+2026-12-11,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,18.2,7.9,0.6
+2026-12-11,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,18.2,7.9,0.6
 2026-12-11,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,20.3,10.2,0.2
 2026-12-11,440004,Cisnes Puyuhuapi,-44.3233,-72.5553,11.0,Cisnes,19.8,12.3,1.6
 2026-12-11,450001,Puerto Aysén Ad.,-45.3994,-72.6772,10.0,Aysén,19.8,11.7,0.0
@@ -6564,7 +6564,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,16.2,6.6,0.0
 2026-12-11,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,13.7,5.1,0.0
 2026-12-11,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,17.3,2.7,0.0
-2026-12-11,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),15.2,8.0,2.0
+2026-12-11,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),15.2,8.0,2.8
 2026-12-11,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,0.9,-0.5,0.0
 2026-12-11,950008,Glaciar Unión,-79.7683,-82.9114,768.0,Antártica,-8.1,-8.1,
 2026-12-11,950010,Punta. Py - INACH,-64.9053,-63.7372,55.0,Antártica,0.3,0.2,

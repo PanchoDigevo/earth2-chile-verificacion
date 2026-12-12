@@ -47644,3 +47644,33 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-12 06:34:31,stgop,Santiago Sector Poniente,SCEL,2026-12-14,2,10,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-12 06:34:31,stgop,Santiago Sector Poniente,SCEL,2026-12-15,3,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
 2026-12-12 06:34:31,stgop,Santiago Sector Poniente,SCEL,2026-12-16,4,14,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-12 07:20:48,antofagasta,Antofagasta,SCFA,2026-12-12,0,,26,1,mañana: Nublado y llovizna débil variando a nubosidad parcial / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-12 07:20:48,antofagasta,Antofagasta,SCFA,2026-12-13,1,22,25,0,madrugada: Cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-12 07:20:48,antofagasta,Antofagasta,SCFA,2026-12-14,2,21,25,0,madrugada: Nublado / mañana: Nublado variando a nubosidad parcial / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado variando a nubosidad parcial
+2026-12-12 07:20:48,antofagasta,Antofagasta,SCFA,2026-12-15,3,21,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-12 07:20:48,antofagasta,Antofagasta,SCFA,2026-12-16,4,21,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-12 10:29:54,ancud,Ancud,,2026-12-12,0,,18,1,"mañana: Nublado y chubascos / tarde: Nublado, chubascos y probable tormenta eléctrica / noche: Nublado y chubascos"
+2026-12-12 10:29:54,ancud,Ancud,,2026-12-13,1,12,18,1,madrugada: Nublado y chubascos / mañana: Nublado y chubascos / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-12 10:29:54,ancud,Ancud,,2026-12-14,2,10,17,1,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado y chubascos aislados / noche: Nubosidad parcial
+2026-12-12 10:29:54,ancud,Ancud,,2026-12-15,3,9,17,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-12 10:29:54,ancud,Ancud,,2026-12-16,4,12,16,1,madrugada: Cubierto / mañana: Cubierto y lluvia débil / tarde: Cubierto y lluvia débil / noche: Nublado y chubascos débiles
+2026-12-12 10:30:34,chaiten,Chaitén,,2026-12-12,0,,19,1,"mañana: Nublado y chubascos / tarde: Nublado, chubascos y probable tormenta eléctrica / noche: Nublado y chubascos débiles"
+2026-12-12 10:30:34,chaiten,Chaitén,,2026-12-13,1,13,16,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-12 10:30:34,chaiten,Chaitén,,2026-12-14,2,11,16,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado y chubascos débiles
+2026-12-12 10:30:34,chaiten,Chaitén,,2026-12-15,3,9,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Cubierto
+2026-12-12 10:30:34,chaiten,Chaitén,,2026-12-16,4,12,15,1,madrugada: Cubierto y lluvia débil / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles
+2026-12-12 10:30:46,castro,Castro,,2026-12-12,0,,17,1,"mañana: Nublado y chubascos / tarde: Nublado, chubascos y probable tormenta eléctrica / noche: Nublado y chubascos"
+2026-12-12 10:30:46,castro,Castro,,2026-12-13,1,12,17,1,madrugada: Nublado y chubascos / mañana: Nublado y chubascos / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-12 10:30:46,castro,Castro,,2026-12-14,2,10,19,1,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado y chubascos aislados / noche: Nubosidad parcial
+2026-12-12 10:30:46,castro,Castro,,2026-12-15,3,8,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-12 10:30:46,castro,Castro,,2026-12-16,4,12,17,1,madrugada: Cubierto / mañana: Cubierto y lluvia débil / tarde: Cubierto y lluvia débil / noche: Nublado y chubascos débiles
+2026-12-12 10:31:14,futaleufu,Futaleufú,,2026-12-12,0,,17,1,"mañana: Nublado y chubascos / tarde: Nublado, chubascos y probable tormenta eléctrica / noche: Nublado y chubascos"
+2026-12-12 10:31:14,futaleufu,Futaleufú,,2026-12-13,1,11,16,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-12 10:31:14,futaleufu,Futaleufú,,2026-12-14,2,9,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-12 10:31:14,futaleufu,Futaleufú,,2026-12-15,3,8,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-12 10:31:14,futaleufu,Futaleufú,,2026-12-16,4,9,18,1,madrugada: Cubierto / mañana: Cubierto y lluvia débil / tarde: Cubierto y lluvia débil / noche: Nublado y chubascos débiles
+2026-12-12 10:32:15,lagoverde,Lago Verde,,2026-12-12,0,,19,1,"mañana: Nublado y chubascos débiles / tarde: Nublado, chubascos débiles y probable tormenta eléctrica / noche: Nublado"
+2026-12-12 10:32:15,lagoverde,Lago Verde,,2026-12-13,1,12,19,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial
+2026-12-12 10:32:15,lagoverde,Lago Verde,,2026-12-14,2,11,19,0,madrugada: Nublado / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-12 10:32:15,lagoverde,Lago Verde,,2026-12-15,3,8,17,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Cubierto
+2026-12-12 10:32:15,lagoverde,Lago Verde,,2026-12-16,4,10,15,1,madrugada: Cubierto y lluvia débil / mañana: Cubierto y lluvia débil / tarde: Nublado y chubascos débiles / noche: Nublado y chubascos débiles

@@ -6471,7 +6471,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,310040,"Vivero Conaf, Illapel",-31.6325,-71.1519,333.0,La Serena,26.9,13.6,0.0
 2026-12-11,310044,Salamanca Pisco Capel,-31.7872,-70.9594,516.0,Salamanca,26.9,13.6,0.0
 2026-12-11,320019,San Felipe Escuela Agrícola,-32.7553,-70.7069,662.0,Valparaíso,26.0,15.0,0.6
-2026-12-11,320041,Viña del Mar  Ad. (Torquemada),-32.9494,-71.4761,140.0,Viña del Mar,21.8,14.7,2.6
+2026-12-11,320041,Viña del Mar  Ad. (Torquemada),-32.9494,-71.4761,140.0,Viña del Mar,21.8,14.7,2.7
 2026-12-11,320045,"Llay Llay, Las Peñas",-32.8814,-70.9131,423.0,Llaillay,26.5,15.0,0.1
 2026-12-11,320051,Los Libertadores,-32.8456,-70.1192,2955.0,Los Andes,,,18.0
 2026-12-11,320055,Catemu,-32.7589,-70.9428,443.0,Catemu,24.5,14.3,0.3
@@ -6481,7 +6481,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,320122,Panquehue,-32.7692,-70.835,519.0,Panquehue,24.9,12.9,0.1
 2026-12-11,320123,"San Esteban, Liceo",-32.8011,-70.5781,835.0,San Esteban,25.7,13.8,1.5
 2026-12-11,320124,"Quillota, Liceo Agrícola",-32.9072,-71.2714,123.0,Quillota,26.6,14.6,0.1
-2026-12-11,320127,"Planta Transmisora Quintero, Armada",-32.8036,-71.4844,73.0,Quintero,22.1,14.6,1.5
+2026-12-11,320127,"Planta Transmisora Quintero, Armada",-32.8036,-71.4844,73.0,Quintero,22.1,14.6,1.6
 2026-12-11,330006,"Jardín Botánico (ex Parque Fauna), Viña del Mar",-33.045,-71.5019,50.0,Viña del Mar,22.2,14.4,0.0
 2026-12-11,330007,"Rodelillo, Ad.",-33.0653,-71.5564,335.0,Viña del Mar,21.1,14.3,0.2
 2026-12-11,330019,"Eulogio Sánchez, Tobalaba Ad.",-33.4553,-70.5486,649.0,La Reina,25.7,15.6,6.8
@@ -6505,7 +6505,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,330162,Colina (Reg.),-33.1622,-70.6431,755.0,Colina,22.2,14.3,1.2
 2026-12-11,330163,Peldehue Ad.,-33.1139,-70.6858,670.0,Colina,25.2,14.6,1.2
 2026-12-11,330193,Llanos de Caleu - La Dormida,-33.0494,-71.0014,1450.0,Tiltil,20.0,9.1,5.6
-2026-12-11,340031,"General Freire, Curicó Ad.",-34.9694,-71.2169,229.0,Curicó,26.5,14.3,4.2
+2026-12-11,340031,"General Freire, Curicó Ad.",-34.9694,-71.2169,229.0,Curicó,26.5,14.3,5.6
 2026-12-11,340045,Rancagua,-34.1722,-70.7761,482.0,Rancagua,26.2,14.4,2.7
 2026-12-11,340048,Quimávida,-34.215,-70.9969,316.0,Doñihue,23.7,23.1,0.0
 2026-12-11,340066,Nilahue - La Quebrada,-34.6608,-71.7353,81.0,Pumanque,26.6,12.2,0.0
@@ -6515,8 +6515,8 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,350901,Escuela de Artillería Linares,-35.8369,-71.5928,160.0,Linares,27.9,13.3,0.1
 2026-12-11,360011,"General Bernardo OHiggins, Chillán Ad.",-36.5858,-72.0367,152.0,Chillán,26.5,10.9,30.2
 2026-12-11,360019,"Carriel Sur, Concepción Ap.",-36.7805,-73.0664,8.0,Talcahuano,23.5,13.6,13.2
-2026-12-11,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,24.7,10.3,49.1
-2026-12-11,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,12.1,3.6
+2026-12-11,360046,Chillán Mayulermo,-36.828,-71.8669,397.0,San Ignacio,24.7,10.3,49.8
+2026-12-11,360047,Retiro Copihue,-36.0755,-71.7581,162.0,Retiro,25.4,12.1,6.7
 2026-12-11,360097,Liceo Polivalente San Nicolás,-36.5056,-72.2194,118.0,San Nicolás,27.2,13.1,0.0
 2026-12-11,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,24.6,8.5,8.6
 2026-12-11,370036,"El Huertón liceo agrícola, Los Ángeles",-37.4569,-72.275,173.0,Los Angeles,23.7,9.9,0.0
@@ -6547,7 +6547,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-11,420015,Nueva Chaitén,-42.7853,-72.835,26.0,Chaitén,17.6,9.5,0.6
 2026-12-11,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,18.2,7.9,1.0
 2026-12-11,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,18.2,7.9,1.0
-2026-12-11,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,20.3,10.2,0.2
+2026-12-11,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,20.3,10.2,0.6
 2026-12-11,440004,Cisnes Puyuhuapi,-44.3233,-72.5553,11.0,Cisnes,19.8,12.3,1.6
 2026-12-11,450001,Puerto Aysén Ad.,-45.3994,-72.6772,10.0,Aysén,19.8,11.7,0.0
 2026-12-11,450004,"Teniente Vidal, Coyhaique Ad.",-45.5908,-72.1022,299.0,Coyhaique,21.5,7.0,0.6

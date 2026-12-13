@@ -1,6 +1,6 @@
 # Lluvia pronosticada frente a lluvia medida
 
-Actualizado el 12-12-2026 20:43 (hora de Chile) por `estaciones/verificar_lluvia.py`. Bloques de 6 h del seguimiento
+Actualizado el 12-12-2026 22:16 (hora de Chile) por `estaciones/verificar_lluvia.py`. Bloques de 6 h del seguimiento
 horario (`hindcast/seguimiento/pronosticos.csv`) comparados con la estación DMC más cercana bajo 1.500 m
 (mensajes SYNOP, `estaciones/datos/synop/`). Un bloque cuenta como lluvioso desde 1 mm en 6 h.
 
@@ -13,15 +13,15 @@ Estación usada para cada punto:
 
 | Modelo | Plazo | Bloques | Bloques con lluvia medida | Avisados por el modelo | Falsas alarmas | Error medio (mm) | Lluvia medida / pronosticada |
 |---|---|---|---|---|---|---|---|
-| AIFS | hasta 24 h | 2834 | 112 | 109 | 631 | +0,6 | 674,0 / 2474,8 |
-| AIFS | hasta 48 h | 2758 | 112 | 103 | 629 | +0,5 | 669,3 / 2162,2 |
-| AIFS | hasta 72 h | 2703 | 88 | 76 | 567 | +0,5 | 451,9 / 1921,5 |
-| GFS | hasta 24 h | 2918 | 112 | 95 | 370 | +0,4 | 674,0 / 1864,0 |
-| GFS | hasta 48 h | 2842 | 112 | 93 | 301 | +0,3 | 669,3 / 1621,3 |
-| GFS | hasta 72 h | 2786 | 88 | 74 | 268 | +0,3 | 453,5 / 1160,8 |
-| IFS | hasta 24 h | 2824 | 112 | 92 | 458 | +0,7 | 674,0 / 2740,8 |
-| IFS | hasta 48 h | 2748 | 112 | 92 | 438 | +0,6 | 669,3 / 2412,0 |
-| IFS | hasta 72 h | 2700 | 88 | 73 | 424 | +0,6 | 450,9 / 2190,0 |
+| AIFS | hasta 24 h | 2838 | 116 | 113 | 631 | +0,6 | 690,0 / 2524,2 |
+| AIFS | hasta 48 h | 2762 | 116 | 107 | 629 | +0,6 | 685,3 / 2204,8 |
+| AIFS | hasta 72 h | 2707 | 92 | 80 | 567 | +0,6 | 467,9 / 1958,3 |
+| GFS | hasta 24 h | 2922 | 116 | 99 | 370 | +0,4 | 690,0 / 1869,0 |
+| GFS | hasta 48 h | 2846 | 116 | 95 | 301 | +0,3 | 685,3 / 1625,6 |
+| GFS | hasta 72 h | 2790 | 92 | 76 | 268 | +0,2 | 469,5 / 1163,5 |
+| IFS | hasta 24 h | 2827 | 115 | 95 | 458 | +0,7 | 686,0 / 2776,0 |
+| IFS | hasta 48 h | 2752 | 116 | 96 | 438 | +0,6 | 685,3 / 2455,3 |
+| IFS | hasta 72 h | 2704 | 92 | 77 | 424 | +0,6 | 466,9 / 2222,0 |
 
 Los pluviómetros miden un punto; el modelo, el promedio de una celda de unos 25 km. Datos de estación provisorios,
 sin control de calidad. No es un aviso: las alertas oficiales son de la DMC y SENAPRED.

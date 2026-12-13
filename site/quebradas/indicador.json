@@ -1,11 +1,11 @@
 {
-"generado": "2026-12-12T22:29Z",
+"generado": "2026-12-13T02:09Z",
 "lluvia_prevista": {
 "AIFS": {
-"corrida": "20261212_12",
-"mm6": 6.7,
-"mm24": 23.8,
-"mm48": 34.9
+"corrida": "20261212_18",
+"mm6": 12.9,
+"mm24": 22.2,
+"mm48": 26.1
 },
 "GFS": {
 "corrida": "20261212_18",
@@ -14,11 +14,11 @@
 "mm48": 7.6
 }
 },
-"mm6": 6.7,
-"mm24": 23.8,
+"mm6": 12.9,
+"mm24": 22.2,
 "horas_lluvia_7d": {
 "SCTB": 10,
-"SCEL": 7
+"SCEL": 9
 },
 "factor_antecedente": 1.2,
 "parametros": {
@@ -40,19 +40,19 @@
 {
 "id": 1,
 "nombre": "Quebrada de Apoquindo (San Carlos de Apoquindo)",
-"p6": 0.138,
-"p24": 0.116,
-"p": 0.138,
-"nivel": "bajo",
+"p6": 0.46,
+"p24": 0.105,
+"p": 0.46,
+"nivel": "atencion",
 "mm_atencion": 8.3,
 "mm_aviso": 13.5
 },
 {
 "id": 2,
 "nombre": "Quebrada Grande (Los Almendros)",
-"p6": 0.057,
-"p24": 0.052,
-"p": 0.057,
+"p6": 0.116,
+"p24": 0.05,
+"p": 0.116,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -60,9 +60,9 @@
 {
 "id": 3,
 "nombre": "Quebrada de Ramón",
-"p6": 0.057,
-"p24": 0.052,
-"p": 0.057,
+"p6": 0.114,
+"p24": 0.05,
+"p": 0.114,
 "nivel": "bajo",
 "mm_atencion": 18.4,
 "mm_aviso": 29.7
@@ -70,9 +70,9 @@
 {
 "id": 4,
 "nombre": "Quebrada Guayacán",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.111,
+"p24": 0.049,
+"p": 0.111,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -80,9 +80,9 @@
 {
 "id": 5,
 "nombre": "Quebrada sin nombre (Peñalolén norte)",
-"p6": 0.057,
-"p24": 0.052,
-"p": 0.057,
+"p6": 0.113,
+"p24": 0.05,
+"p": 0.113,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -90,9 +90,9 @@
 {
 "id": 6,
 "nombre": "Quebrada Nido del Águila",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.11,
+"p24": 0.049,
+"p": 0.11,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -100,9 +100,9 @@
 {
 "id": 7,
 "nombre": "Quebrada sin nombre (Lo Hermida)",
-"p6": 0.057,
-"p24": 0.053,
-"p": 0.057,
+"p6": 0.116,
+"p24": 0.05,
+"p": 0.116,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -110,9 +110,9 @@
 {
 "id": 8,
 "nombre": "Quebrada de Macul",
-"p6": 0.055,
-"p24": 0.05,
-"p": 0.055,
+"p6": 0.106,
+"p24": 0.048,
+"p": 0.106,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -120,9 +120,9 @@
 {
 "id": 9,
 "nombre": "Quebrada sin nombre (Canal del Monte)",
-"p6": 0.057,
-"p24": 0.052,
-"p": 0.057,
+"p6": 0.115,
+"p24": 0.05,
+"p": 0.115,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -130,9 +130,9 @@
 {
 "id": 10,
 "nombre": "Quebrada de Lo Cañas",
-"p6": 0.051,
-"p24": 0.047,
-"p": 0.051,
+"p6": 0.093,
+"p24": 0.045,
+"p": 0.093,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -140,9 +140,9 @@
 {
 "id": 11,
 "nombre": "Quebrada de Panul",
-"p6": 0.051,
-"p24": 0.047,
-"p": 0.051,
+"p6": 0.093,
+"p24": 0.045,
+"p": 0.093,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -150,9 +150,9 @@
 {
 "id": 12,
 "nombre": "Quebrada San Francisco",
-"p6": 0.059,
-"p24": 0.054,
-"p": 0.059,
+"p6": 0.124,
+"p24": 0.052,
+"p": 0.124,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -160,9 +160,9 @@
 {
 "id": 13,
 "nombre": "Quebrada Las Cañitas",
-"p6": 0.06,
-"p24": 0.054,
-"p": 0.06,
+"p6": 0.125,
+"p24": 0.052,
+"p": 0.125,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -170,9 +170,9 @@
 {
 "id": 14,
 "nombre": "Quebrada sin nombre (Pochoco)",
-"p6": 0.058,
-"p24": 0.053,
-"p": 0.058,
+"p6": 0.119,
+"p24": 0.051,
+"p": 0.119,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -180,9 +180,9 @@
 {
 "id": 15,
 "nombre": "Quebrada Agua de Aranda",
-"p6": 0.054,
-"p24": 0.05,
-"p": 0.054,
+"p6": 0.104,
+"p24": 0.048,
+"p": 0.104,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -190,9 +190,9 @@
 {
 "id": 16,
 "nombre": "Quebrada del Garin",
-"p6": 0.06,
-"p24": 0.054,
-"p": 0.06,
+"p6": 0.124,
+"p24": 0.052,
+"p": 0.124,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -200,9 +200,9 @@
 {
 "id": 17,
 "nombre": "Quebrada El Manzano",
-"p6": 0.058,
-"p24": 0.053,
-"p": 0.058,
+"p6": 0.118,
+"p24": 0.051,
+"p": 0.118,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -210,9 +210,9 @@
 {
 "id": 18,
 "nombre": "Quebrada El Quisco",
-"p6": 0.057,
-"p24": 0.052,
-"p": 0.057,
+"p6": 0.113,
+"p24": 0.05,
+"p": 0.113,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -220,9 +220,9 @@
 {
 "id": 19,
 "nombre": "Quebrada El Quisco (ramal poniente)",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.11,
+"p24": 0.049,
+"p": 0.11,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -230,9 +230,9 @@
 {
 "id": 20,
 "nombre": "Quebrada El Culén",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.11,
+"p24": 0.049,
+"p": 0.11,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -240,9 +240,9 @@
 {
 "id": 21,
 "nombre": "Estero Las Hualtatas",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.111,
+"p24": 0.049,
+"p": 0.111,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -250,9 +250,9 @@
 {
 "id": 22,
 "nombre": "Quebrada Oscura",
-"p6": 0.054,
-"p24": 0.049,
-"p": 0.054,
+"p6": 0.103,
+"p24": 0.047,
+"p": 0.103,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -260,9 +260,9 @@
 {
 "id": 23,
 "nombre": "Quebrada El Carrizo",
-"p6": 0.057,
-"p24": 0.052,
-"p": 0.057,
+"p6": 0.115,
+"p24": 0.05,
+"p": 0.115,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -270,9 +270,9 @@
 {
 "id": 24,
 "nombre": "Quebrada Los Carboneros",
-"p6": 0.057,
-"p24": 0.053,
-"p": 0.057,
+"p6": 0.116,
+"p24": 0.05,
+"p": 0.116,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -280,9 +280,9 @@
 {
 "id": 25,
 "nombre": "Quebrada Los Chanchos",
-"p6": 0.056,
-"p24": 0.052,
-"p": 0.056,
+"p6": 0.112,
+"p24": 0.049,
+"p": 0.112,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -290,9 +290,9 @@
 {
 "id": 26,
 "nombre": "Quebrada La Ermita",
-"p6": 0.056,
-"p24": 0.052,
-"p": 0.056,
+"p6": 0.112,
+"p24": 0.049,
+"p": 0.112,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -300,9 +300,9 @@
 {
 "id": 27,
 "nombre": "Quebrada Onda (Las Ondas)",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.11,
+"p24": 0.049,
+"p": 0.11,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -310,9 +310,9 @@
 {
 "id": 28,
 "nombre": "Quebrada Agua del Palo",
-"p6": 0.056,
-"p24": 0.051,
-"p": 0.056,
+"p6": 0.11,
+"p24": 0.049,
+"p": 0.11,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null

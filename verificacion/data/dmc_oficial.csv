@@ -48669,31 +48669,11 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-13 05:39:20,lebu,Lebu,,2026-12-15,2,10,19,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
 2026-12-13 05:39:20,lebu,Lebu,,2026-12-16,3,12,18,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
 2026-12-13 05:39:20,lebu,Lebu,,2026-12-17,4,13,17,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:46:35,stgoc,Santiago Sector Centro,,2026-12-13,0,,21,1,mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado
-2026-12-13 05:46:35,stgoc,Santiago Sector Centro,,2026-12-14,1,10,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
-2026-12-13 05:46:35,stgoc,Santiago Sector Centro,,2026-12-15,2,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
-2026-12-13 05:46:35,stgoc,Santiago Sector Centro,,2026-12-16,3,15,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:46:35,stgoc,Santiago Sector Centro,,2026-12-17,4,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:46:48,colina,Colina,,2026-12-13,0,,22,1,mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado
-2026-12-13 05:46:48,colina,Colina,,2026-12-14,1,9,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
-2026-12-13 05:46:48,colina,Colina,,2026-12-15,2,12,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
-2026-12-13 05:46:48,colina,Colina,,2026-12-16,3,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:46:48,colina,Colina,,2026-12-17,4,13,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
 2026-12-13 05:47:43,melipilla,Melipilla,,2026-12-13,0,,21,0,mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial variando a despejado
 2026-12-13 05:47:43,melipilla,Melipilla,,2026-12-14,1,9,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-13 05:47:43,melipilla,Melipilla,,2026-12-15,2,12,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
 2026-12-13 05:47:43,melipilla,Melipilla,,2026-12-16,3,15,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
 2026-12-13 05:47:43,melipilla,Melipilla,,2026-12-17,4,14,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:47:58,stgop,Santiago Sector Poniente,SCEL,2026-12-13,0,,21,1,mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado
-2026-12-13 05:47:58,stgop,Santiago Sector Poniente,SCEL,2026-12-14,1,10,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
-2026-12-13 05:47:58,stgop,Santiago Sector Poniente,SCEL,2026-12-15,2,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
-2026-12-13 05:47:58,stgop,Santiago Sector Poniente,SCEL,2026-12-16,3,15,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:47:58,stgop,Santiago Sector Poniente,SCEL,2026-12-17,4,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:48:06,stgon,Santiago Sector Norte,,2026-12-13,0,,22,1,mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado
-2026-12-13 05:48:06,stgon,Santiago Sector Norte,,2026-12-14,1,9,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
-2026-12-13 05:48:06,stgon,Santiago Sector Norte,,2026-12-15,2,12,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
-2026-12-13 05:48:06,stgon,Santiago Sector Norte,,2026-12-16,3,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:48:06,stgon,Santiago Sector Norte,,2026-12-17,4,13,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
 2026-12-13 05:48:18,curacavi,Curacaví,,2026-12-13,0,,21,0,mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial variando a despejado
 2026-12-13 05:48:18,curacavi,Curacaví,,2026-12-14,1,8,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-13 05:48:18,curacavi,Curacaví,,2026-12-15,2,11,28,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
@@ -48709,8 +48689,28 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-13 05:49:20,stgoo,Santiago Sector Oriente,SCTB,2026-12-15,2,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
 2026-12-13 05:49:20,stgoo,Santiago Sector Oriente,SCTB,2026-12-16,3,16,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
 2026-12-13 05:49:20,stgoo,Santiago Sector Oriente,SCTB,2026-12-17,4,15,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:49:31,stgos,Santiago Sector Sur,,2026-12-13,0,,20,1,mañana: Nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado
-2026-12-13 05:49:31,stgos,Santiago Sector Sur,,2026-12-14,1,9,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
-2026-12-13 05:49:31,stgos,Santiago Sector Sur,,2026-12-15,2,12,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
-2026-12-13 05:49:31,stgos,Santiago Sector Sur,,2026-12-16,3,13,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
-2026-12-13 05:49:31,stgos,Santiago Sector Sur,,2026-12-17,4,12,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:17,colina,Colina,,2026-12-13,0,,22,1,"mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado"
+2026-12-13 06:01:17,colina,Colina,,2026-12-14,1,9,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-13 06:01:17,colina,Colina,,2026-12-15,2,12,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-13 06:01:17,colina,Colina,,2026-12-16,3,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:17,colina,Colina,,2026-12-17,4,13,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:30,stgoc,Santiago Sector Centro,,2026-12-13,0,,21,1,"mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado"
+2026-12-13 06:01:30,stgoc,Santiago Sector Centro,,2026-12-14,1,10,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-13 06:01:30,stgoc,Santiago Sector Centro,,2026-12-15,2,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-13 06:01:30,stgoc,Santiago Sector Centro,,2026-12-16,3,15,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:30,stgoc,Santiago Sector Centro,,2026-12-17,4,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:37,stgop,Santiago Sector Poniente,SCEL,2026-12-13,0,,21,1,"mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado"
+2026-12-13 06:01:37,stgop,Santiago Sector Poniente,SCEL,2026-12-14,1,10,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-13 06:01:37,stgop,Santiago Sector Poniente,SCEL,2026-12-15,2,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-13 06:01:37,stgop,Santiago Sector Poniente,SCEL,2026-12-16,3,15,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:37,stgop,Santiago Sector Poniente,SCEL,2026-12-17,4,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:44,stgos,Santiago Sector Sur,,2026-12-13,0,,20,1,"mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado"
+2026-12-13 06:01:44,stgos,Santiago Sector Sur,,2026-12-14,1,9,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-13 06:01:44,stgos,Santiago Sector Sur,,2026-12-15,2,12,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-13 06:01:44,stgos,Santiago Sector Sur,,2026-12-16,3,13,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:44,stgos,Santiago Sector Sur,,2026-12-17,4,12,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:54,stgon,Santiago Sector Norte,,2026-12-13,0,,22,1,"mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial variando a despejado"
+2026-12-13 06:01:54,stgon,Santiago Sector Norte,,2026-12-14,1,9,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-13 06:01:54,stgon,Santiago Sector Norte,,2026-12-15,2,12,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-13 06:01:54,stgon,Santiago Sector Norte,,2026-12-16,3,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-13 06:01:54,stgon,Santiago Sector Norte,,2026-12-17,4,13,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado

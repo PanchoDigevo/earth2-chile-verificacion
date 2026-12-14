@@ -6778,7 +6778,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,330071,Talagante,-33.6703,-70.8494,390.0,Talagante,23.0,11.6,0.8
 2026-12-13,330075,Río Clarillo,-33.7283,-70.4967,876.0,Pirque,17.9,10.7,0.6
 2026-12-13,330076,Chorombo Hacienda,-33.5294,-71.2292,145.0,María Pinto,24.0,13.9,
-2026-12-13,330077,El Colorado,-33.35,-70.2936,2750.0,Lo Barnechea,5.0,1.0,1.8
+2026-12-13,330077,El Colorado,-33.35,-70.2936,2750.0,Lo Barnechea,5.0,1.0,1.9
 2026-12-13,330111,Lo Prado Cerro San Francisco,-33.4581,-70.9486,1068.0,Pudahuel,18.3,9.9,4.3
 2026-12-13,330112,San José  Guayacán,-33.6153,-70.3506,928.0,San José de Maipo,17.9,7.2,1.1
 2026-12-13,330113,El Paico,-33.7064,-71.0081,275.0,El Monte,24.0,13.6,0.0
@@ -6806,33 +6806,33 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,370033,"María Dolores, Los Angeles Ad.",-37.3969,-72.4239,114.0,Los Angeles,20.6,12.2,6.2
 2026-12-13,370036,"El Huertón liceo agrícola, Los Ángeles",-37.4569,-72.275,173.0,Los Angeles,21.0,11.6,5.2
 2026-12-13,370067,"Angol, Húsares",-37.7958,-72.6844,69.0,Angol,21.0,11.6,5.2
-2026-12-13,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,18.4,8.5,12.3
-2026-12-13,380013,"Maquehue, Temuco Ad.",-38.7678,-72.6319,93.0,Temuco,17.2,12.8,11.2
-2026-12-13,380018,Lonquimay,-38.455,-71.3619,912.0,Lonquimay,16.0,7.2,2.7
-2026-12-13,380029,La Araucanía Ad.,-38.9344,-72.6533,98.0,Temuco,15.9,11.7,9.6
-2026-12-13,380032,Rucamanque-UFRO,-38.6608,-72.6056,344.0,Temuco,16.8,12.0,6.3
-2026-12-13,380033,Maquehue-UFRO,-38.8378,-72.6944,74.0,Temuco,16.3,13.7,11.4
-2026-12-13,380063,Victoria (Reg.),-38.2289,-72.3433,336.0,Victoria,17.1,11.2,15.2
+2026-12-13,370077,"La Colcha, Arauco",-37.425,-73.3525,144.0,Curanilahue,18.4,8.5,12.9
+2026-12-13,380013,"Maquehue, Temuco Ad.",-38.7678,-72.6319,93.0,Temuco,17.2,12.8,11.3
+2026-12-13,380018,Lonquimay,-38.455,-71.3619,912.0,Lonquimay,16.0,7.2,3.2
+2026-12-13,380029,La Araucanía Ad.,-38.9344,-72.6533,98.0,Temuco,15.9,11.7,10.0
+2026-12-13,380032,Rucamanque-UFRO,-38.6608,-72.6056,344.0,Temuco,16.8,12.0,8.0
+2026-12-13,380033,Maquehue-UFRO,-38.8378,-72.6944,74.0,Temuco,16.3,13.7,12.0
+2026-12-13,380063,Victoria (Reg.),-38.2289,-72.3433,336.0,Victoria,17.1,11.2,20.9
 2026-12-13,380080,Lequecahue Tirúa Ad.,-38.3594,-73.4883,152.0,Tirúa,15.1,12.9,0.0
 2026-12-13,380082,Isla Mocha Ad.,-38.3839,-73.8692,6.0,Tirúa,15.1,12.9,0.0
 2026-12-13,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,18.4,12.5,18.8
 2026-12-13,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,18.4,12.5,12.6
-2026-12-13,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,15.8,10.6,6.5
-2026-12-13,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,14.6,12.1,21.0
+2026-12-13,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,15.8,10.6,6.7
+2026-12-13,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,14.6,12.1,21.9
 2026-12-13,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,18.2,13.6,0.6
-2026-12-13,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,15.7,11.2,16.0
+2026-12-13,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,15.7,11.2,17.5
 2026-12-13,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,17.7,12.3,11.7
 2026-12-13,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,16.0,12.3,22.1
-2026-12-13,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,15.5,11.6,11.9
+2026-12-13,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,15.5,11.6,12.5
 2026-12-13,400061,Purranque,-40.8667,-73.0236,75.0,Purrangue,,,0.3
-2026-12-13,410005,El Tepual  Puerto Montt Ap.,-41.4475,-73.0958,90.0,Puerto Montt,18.0,11.8,2.4
+2026-12-13,410005,El Tepual  Puerto Montt Ap.,-41.4475,-73.0958,90.0,Puerto Montt,18.0,11.8,3.0
 2026-12-13,410026,Ancud Liceo Agrícola,-41.8661,-73.8164,31.0,Ancud,19.4,13.6,0.2
 2026-12-13,410027,"Escuela Mirasol, Puerto Montt",-41.4794,-72.9689,100.0,Puerto Montt,19.3,12.2,
 2026-12-13,410040,Puerto Varas ESSAL,-41.3244,-72.9767,70.0,Puerto Varas,18.5,13.2,1.0
 2026-12-13,420015,Nueva Chaitén,-42.7853,-72.835,26.0,Chaitén,19.0,13.3,0.0
 2026-12-13,430001,Quellón Ad.,-43.1336,-73.6328,13.0,Quellón,18.3,13.3,2.0
 2026-12-13,430002,Futaleufú Ad.,-43.1889,-71.8522,350.0,Futaleufú,18.3,13.3,2.0
-2026-12-13,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,18.7,13.8,0.2
+2026-12-13,430009,Melinka Ad.,-43.8978,-73.7394,11.0,Aysén,18.7,13.8,0.4
 2026-12-13,440004,Cisnes Puyuhuapi,-44.3233,-72.5553,11.0,Cisnes,17.6,12.6,3.8
 2026-12-13,450001,Puerto Aysén Ad.,-45.3994,-72.6772,10.0,Aysén,20.0,14.1,0.1
 2026-12-13,450004,"Teniente Vidal, Coyhaique Ad.",-45.5908,-72.1022,299.0,Coyhaique,20.8,12.7,0.0
@@ -6844,13 +6844,13 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,520006,"Carlos Ibañez, Punta Arenas Ap.",-53.0017,-70.8386,43.0,Punta Arenas,18.6,9.7,0.0
 2026-12-13,520012,Instituto de la Patagonia (Jorge Schytte),-53.13,-70.8875,11.0,Punta Arenas,18.9,6.1,0.0
 2026-12-13,520014,Punta Arenas Unidad Aeropolicial,-53.1528,-70.9264,53.0,Punta Arenas,19.4,9.0,0.1
-2026-12-13,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,19.3,7.3,0.0
+2026-12-13,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,19.3,7.3,0.3
 2026-12-13,520030,"Cerro Sombrero, Estrecho de Magallanes",-52.7764,-69.2947,64.0,Primavera,19.1,7.9,1.5
 2026-12-13,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,18.9,8.0,0.0
-2026-12-13,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,18.9,7.8,0.5
-2026-12-13,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,15.8,6.6,5.6
-2026-12-13,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),16.2,5.5,0.0
-2026-12-13,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,2.2,-0.2,0.2
+2026-12-13,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,18.9,7.8,0.8
+2026-12-13,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,15.8,6.6,5.7
+2026-12-13,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),16.2,5.5,1.2
+2026-12-13,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,2.2,-0.2,0.4
 2026-12-13,950008,Glaciar Unión,-79.7683,-82.9114,768.0,Antártica,-7.7,-7.7,
 2026-12-13,950009,Carvajal - INACH,-67.7758,-68.8883,30.0,Antártica,2.0,2.0,
 2026-12-13,950011,Gabriel Gonzalez Videla - INACH,-64.8239,-62.8578,5.0,Antártica,1.2,1.2,

@@ -49834,3 +49834,33 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-14 08:24:16,angeles,Los Ángeles,SCGE,2026-12-16,2,12,25,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
 2026-12-14 08:24:16,angeles,Los Ángeles,SCGE,2026-12-17,3,13,21,1,madrugada: Nublado / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado y chubascos débiles con viento entre 25 y 40 km/h
 2026-12-14 08:24:16,angeles,Los Ángeles,SCGE,2026-12-18,4,13,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nubosidad parcial
+2026-12-14 12:14:45,vdelmar,Viña del Mar,,2026-12-14,0,,25,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-14 12:14:45,vdelmar,Viña del Mar,,2026-12-15,1,12,25,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-14 12:14:45,vdelmar,Viña del Mar,,2026-12-16,2,13,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:14:45,vdelmar,Viña del Mar,,2026-12-17,3,13,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:14:45,vdelmar,Viña del Mar,,2026-12-18,4,12,24,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-14 12:15:18,pichilemu,Pichilemu,,2026-12-14,0,,23,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-14 12:15:18,pichilemu,Pichilemu,,2026-12-15,1,14,23,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-14 12:15:18,pichilemu,Pichilemu,,2026-12-16,2,16,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:15:18,pichilemu,Pichilemu,,2026-12-17,3,17,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:15:18,pichilemu,Pichilemu,,2026-12-18,4,15,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-14 12:16:14,algarrobo,Algarrobo,,2026-12-14,0,,24,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-14 12:16:14,algarrobo,Algarrobo,,2026-12-15,1,12,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-14 12:16:14,algarrobo,Algarrobo,,2026-12-16,2,13,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:16:14,algarrobo,Algarrobo,,2026-12-17,3,13,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:16:14,algarrobo,Algarrobo,,2026-12-18,4,12,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-14 12:16:14,snantonio,San Antonio/Cartagena,SCSN,2026-12-14,0,,24,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-14 12:16:14,snantonio,San Antonio/Cartagena,SCSN,2026-12-15,1,12,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-14 12:16:14,snantonio,San Antonio/Cartagena,SCSN,2026-12-16,2,13,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:16:14,snantonio,San Antonio/Cartagena,SCSN,2026-12-17,3,13,21,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:16:14,snantonio,San Antonio/Cartagena,SCSN,2026-12-18,4,12,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-14 12:16:29,snantonioi,San Antonio Interior,,2026-12-14,0,,25,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-14 12:16:29,snantonioi,San Antonio Interior,,2026-12-15,1,11,24,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-14 12:16:29,snantonioi,San Antonio Interior,,2026-12-16,2,12,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:16:29,snantonioi,San Antonio Interior,,2026-12-17,3,12,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:16:29,snantonioi,San Antonio Interior,,2026-12-18,4,11,23,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-14 12:17:17,valpo,Valparaíso,,2026-12-14,0,,25,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-14 12:17:17,valpo,Valparaíso,,2026-12-15,1,13,25,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-14 12:17:17,valpo,Valparaíso,,2026-12-16,2,14,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:17:17,valpo,Valparaíso,,2026-12-17,3,14,22,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-14 12:17:17,valpo,Valparaíso,,2026-12-18,4,13,23,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado

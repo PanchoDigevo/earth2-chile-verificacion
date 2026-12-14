@@ -6793,7 +6793,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,340031,"General Freire, Curicó Ad.",-34.9694,-71.2169,229.0,Curicó,24.5,14.4,1.0
 2026-12-13,340045,Rancagua,-34.1722,-70.7761,482.0,Rancagua,23.7,13.0,0.0
 2026-12-13,340048,Quimávida,-34.215,-70.9969,316.0,Doñihue,23.9,12.7,0.0
-2026-12-13,340066,Nilahue - La Quebrada,-34.6608,-71.7353,81.0,Pumanque,24.3,11.6,0.1
+2026-12-13,340066,Nilahue - La Quebrada,-34.6608,-71.7353,81.0,Pumanque,24.3,11.6,0.2
 2026-12-13,340093,Portezuelo-Codelco,-34.1983,-70.5792,1185.0,Rancagua,17.0,7.3,0.0
 2026-12-13,340115,Pichilemu aeródromo,-34.3942,-72.0186,25.0,Pichilemu,21.2,14.7,0.0
 2026-12-13,350028,Panguilemo,-35.3778,-71.6011,119.0,Pelarco,25.2,12.7,0.0
@@ -6815,12 +6815,12 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,380063,Victoria (Reg.),-38.2289,-72.3433,336.0,Victoria,17.1,11.2,33.2
 2026-12-13,380080,Lequecahue Tirúa Ad.,-38.3594,-73.4883,152.0,Tirúa,15.1,12.9,0.0
 2026-12-13,380082,Isla Mocha Ad.,-38.3839,-73.8692,6.0,Tirúa,15.1,12.9,0.0
-2026-12-13,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,18.4,12.5,22.8
-2026-12-13,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,18.4,12.5,12.6
-2026-12-13,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,15.8,10.6,9.6
+2026-12-13,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,18.4,12.5,23.2
+2026-12-13,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,18.4,12.5,12.9
+2026-12-13,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,15.8,10.6,9.7
 2026-12-13,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,14.6,12.1,25.9
 2026-12-13,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,18.2,13.6,0.6
-2026-12-13,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,15.7,11.2,26.8
+2026-12-13,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,15.7,11.2,27.5
 2026-12-13,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,17.7,12.3,12.5
 2026-12-13,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,16.0,12.3,23.4
 2026-12-13,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,15.5,11.6,13.0
@@ -6850,7 +6850,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,18.9,7.8,0.8
 2026-12-13,540008,"Pampa Guanaco, Tierra del Fuego",-54.0508,-68.8039,150.0,Timaukel,15.8,6.6,5.7
 2026-12-13,550001,"Guardiamarina Zañartu, Pto Williams Ad.",-54.9317,-67.6156,12.0,Cabo de Hornos (Ex-Navarino),16.2,5.5,1.2
-2026-12-13,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,2.2,-0.2,3.0
+2026-12-13,950001,"C.M.A. Eduardo Frei Montalva, Antártica",-62.1919,-58.9797,45.0,Antártica,2.2,-0.2,4.4
 2026-12-13,950008,Glaciar Unión,-79.7683,-82.9114,768.0,Antártica,-7.7,-7.7,
 2026-12-13,950009,Carvajal - INACH,-67.7758,-68.8883,30.0,Antártica,2.0,2.0,
 2026-12-13,950011,Gabriel Gonzalez Videla - INACH,-64.8239,-62.8578,5.0,Antártica,1.2,1.2,

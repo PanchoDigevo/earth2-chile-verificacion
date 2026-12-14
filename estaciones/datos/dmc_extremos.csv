@@ -6775,7 +6775,7 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,330021,Pudahuel Santiago,-33.3783,-70.7878,474.0,Pudahuel,22.9,12.3,0.0
 2026-12-13,330030,"Santo Domingo, Ad.",-33.6561,-71.6133,77.0,Santo Domingo,21.1,12.9,0.0
 2026-12-13,330031,"Juan Fernández, Estación Meteorológica.",-33.6358,-78.8331,40.0,Juan Fernández,19.2,12.3,0.3
-2026-12-13,330071,Talagante,-33.6703,-70.8494,390.0,Talagante,23.0,11.6,0.8
+2026-12-13,330071,Talagante,-33.6703,-70.8494,390.0,Talagante,23.0,11.6,0.9
 2026-12-13,330075,Río Clarillo,-33.7283,-70.4967,876.0,Pirque,17.9,10.7,0.6
 2026-12-13,330076,Chorombo Hacienda,-33.5294,-71.2292,145.0,María Pinto,24.0,13.9,
 2026-12-13,330077,El Colorado,-33.35,-70.2936,2750.0,Lo Barnechea,5.0,1.0,1.9
@@ -6815,14 +6815,14 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-13,380063,Victoria (Reg.),-38.2289,-72.3433,336.0,Victoria,17.1,11.2,33.2
 2026-12-13,380080,Lequecahue Tirúa Ad.,-38.3594,-73.4883,152.0,Tirúa,15.1,12.9,0.0
 2026-12-13,380082,Isla Mocha Ad.,-38.3839,-73.8692,6.0,Tirúa,15.1,12.9,0.0
-2026-12-13,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,18.4,12.5,21.0
+2026-12-13,390006,"Pichoy, Valdivia Ad.",-39.6567,-73.0872,18.0,Mariquina,18.4,12.5,22.8
 2026-12-13,390015,Isla Teja  (Universidad Austral Valdivia),-39.7994,-73.2583,15.0,Valdivia,18.4,12.5,12.6
-2026-12-13,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,15.8,10.6,9.5
+2026-12-13,390028,Villarrica,-39.19,-72.1122,393.0,Villarrica,15.8,10.6,9.6
 2026-12-13,390029,Panguipulli,-39.6344,-72.3439,229.0,Panguipulli,14.6,12.1,25.9
 2026-12-13,390043,Corral ESSAL,-39.89,-73.4261,24.0,Corral,18.2,13.6,0.6
-2026-12-13,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,15.7,11.2,26.0
+2026-12-13,390056,Pucón Aeródromo,-39.2911,-71.9169,268.0,Pucón,15.7,11.2,26.8
 2026-12-13,400013,Juan Kalt Bode (Fundación Adolfo Matthei),-40.5906,-73.1122,53.0,Osorno,17.7,12.3,12.5
-2026-12-13,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,16.0,12.3,23.3
+2026-12-13,400058,"La Unión, Agrotec",-40.31,-73.0039,60.0,La Unión,16.0,12.3,23.4
 2026-12-13,400060,"Fundo el Maitén, Paillaco",-40.0836,-72.6589,194.0,Paillaco,15.5,11.6,13.0
 2026-12-13,400061,Purranque,-40.8667,-73.0236,75.0,Purrangue,,,0.3
 2026-12-13,410005,El Tepual  Puerto Montt Ap.,-41.4475,-73.0958,90.0,Puerto Montt,18.0,11.8,3.2

@@ -1,6 +1,6 @@
 # Lluvia pronosticada frente a lluvia medida
 
-Actualizado el 14-12-2026 23:02 (hora de Chile) por `estaciones/verificar_lluvia.py`. Bloques de 6 h del seguimiento
+Actualizado el 15-12-2026 00:02 (hora de Chile) por `estaciones/verificar_lluvia.py`. Bloques de 6 h del seguimiento
 horario (`hindcast/seguimiento/pronosticos.csv`) comparados con la estación DMC más cercana bajo 1.500 m
 (mensajes SYNOP, `estaciones/datos/synop/`). Un bloque cuenta como lluvioso desde 1 mm en 6 h.
 
@@ -13,13 +13,13 @@ Estación usada para cada punto:
 
 | Modelo | Plazo | Bloques | Bloques con lluvia medida | Avisados por el modelo | Falsas alarmas | Error medio (mm) | Lluvia medida / pronosticada |
 |---|---|---|---|---|---|---|---|
-| AIFS | hasta 24 h | 2929 | 116 | 113 | 665 | +0,7 | 690,8 / 2617,6 |
+| AIFS | hasta 24 h | 2930 | 116 | 113 | 665 | +0,7 | 690,8 / 2617,6 |
 | AIFS | hasta 48 h | 2854 | 116 | 107 | 665 | +0,6 | 686,1 / 2306,4 |
 | AIFS | hasta 72 h | 2799 | 92 | 80 | 605 | +0,6 | 468,7 / 2082,3 |
 | GFS | hasta 24 h | 3014 | 116 | 99 | 375 | +0,4 | 690,8 / 1892,2 |
 | GFS | hasta 48 h | 2938 | 116 | 95 | 303 | +0,3 | 686,1 / 1648,9 |
 | GFS | hasta 72 h | 2882 | 92 | 76 | 274 | +0,2 | 470,3 / 1177,6 |
-| IFS | hasta 24 h | 2919 | 116 | 96 | 486 | +0,8 | 690,8 / 2929,9 |
+| IFS | hasta 24 h | 2920 | 116 | 96 | 486 | +0,8 | 690,8 / 2929,9 |
 | IFS | hasta 48 h | 2844 | 116 | 96 | 464 | +0,7 | 686,1 / 2552,2 |
 | IFS | hasta 72 h | 2796 | 92 | 77 | 449 | +0,7 | 467,7 / 2386,5 |
 

@@ -7128,13 +7128,13 @@ fecha,codigo,nombre,lat,lon,altura_m,comuna,tmax,tmin,mm
 2026-12-15,450004,"Teniente Vidal, Coyhaique Ad.",-45.5908,-72.1022,299.0,Coyhaique,21.2,10.1,0.0
 2026-12-15,450005,Balmaceda Ad.,-45.9183,-71.6778,517.0,Coyhaique,19.9,10.0,0.0
 2026-12-15,450022,"Mirador Marchant, Coyhaique",-45.5253,-72.0981,438.0,Coyhaique,19.0,11.7,0.0
-2026-12-15,480002,Villa OHiggins subcomisaría,-48.4714,-72.5603,280.0,Cisnes,17.5,11.2,0.2
-2026-12-15,510005,"Teniente Gallardo, Puerto Natales Ad.",-51.6672,-72.5289,69.0,Natales,22.5,13.3,0.7
-2026-12-15,510020,"Río Serrano, Torres del Paine",-51.2167,-72.9703,22.0,Torres del Paine,22.7,15.7,0.0
+2026-12-15,480002,Villa OHiggins subcomisaría,-48.4714,-72.5603,280.0,Cisnes,17.5,11.2,0.6
+2026-12-15,510005,"Teniente Gallardo, Puerto Natales Ad.",-51.6672,-72.5289,69.0,Natales,22.5,13.3,4.9
+2026-12-15,510020,"Río Serrano, Torres del Paine",-51.2167,-72.9703,22.0,Torres del Paine,22.7,15.7,3.8
 2026-12-15,520006,"Carlos Ibañez, Punta Arenas Ap.",-53.0017,-70.8386,43.0,Punta Arenas,19.7,9.2,1.2
 2026-12-15,520012,Instituto de la Patagonia (Jorge Schytte),-53.13,-70.8875,11.0,Punta Arenas,18.5,9.2,0.5
 2026-12-15,520014,Punta Arenas Unidad Aeropolicial,-53.1528,-70.9264,53.0,Punta Arenas,17.8,9.4,1.1
-2026-12-15,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,21.5,6.8,1.2
+2026-12-15,520015,Magallanes Villa Tehuelche,-52.4289,-71.4161,176.0,Laguna Blanca,21.5,6.8,1.6
 2026-12-15,520030,"Cerro Sombrero, Estrecho de Magallanes",-52.7764,-69.2947,64.0,Primavera,19.9,10.1,0.9
 2026-12-15,530005,"Fuentes Martínez, Porvenir Ad.",-53.2536,-70.3261,25.0,Porvenir,19.0,7.9,3.0
 2026-12-15,530008,Escuela Alberto Hurtado,-53.1669,-70.9453,60.0,Punta Arenas,17.8,9.0,0.8

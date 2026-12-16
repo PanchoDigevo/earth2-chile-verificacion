@@ -51944,3 +51944,48 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-16 07:01:13,talcahuano,Talcahuano,,2026-12-18,2,15,20,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos aislados / tarde: Nubosidad parcial / noche: Nubosidad parcial
 2026-12-16 07:01:13,talcahuano,Talcahuano,,2026-12-19,3,14,19,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
 2026-12-16 07:01:13,talcahuano,Talcahuano,,2026-12-20,4,14,19,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-16 11:43:48,andes,Los Andes,,2026-12-16,0,,33,0,"mañana: Nublado variando a nubosidad parcial / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado variando a cubierto"
+2026-12-16 11:43:48,andes,Los Andes,,2026-12-17,1,15,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:43:48,andes,Los Andes,,2026-12-18,2,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:43:48,andes,Los Andes,,2026-12-19,3,11,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:43:48,andes,Los Andes,,2026-12-20,4,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:43:48,snfelipe,San Felipe,,2026-12-16,0,,33,0,"mañana: Nublado variando a nubosidad parcial / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado variando a cubierto"
+2026-12-16 11:43:48,snfelipe,San Felipe,,2026-12-17,1,15,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:43:48,snfelipe,San Felipe,,2026-12-18,2,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:43:48,snfelipe,San Felipe,,2026-12-19,3,11,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:43:48,snfelipe,San Felipe,,2026-12-20,4,12,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:01,colina,Colina,,2026-12-16,0,,33,0,"mañana: Nublado variando a nubosidad parcial / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado"
+2026-12-16 11:46:01,colina,Colina,,2026-12-17,1,16,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:46:01,colina,Colina,,2026-12-18,2,13,30,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:01,colina,Colina,,2026-12-19,3,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:01,colina,Colina,,2026-12-20,4,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:01,stgon,Santiago Sector Norte,,2026-12-16,0,,33,0,"mañana: Nublado variando a nubosidad parcial / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado"
+2026-12-16 11:46:01,stgon,Santiago Sector Norte,,2026-12-17,1,16,26,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:46:01,stgon,Santiago Sector Norte,,2026-12-18,2,13,30,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:01,stgon,Santiago Sector Norte,,2026-12-19,3,13,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:01,stgon,Santiago Sector Norte,,2026-12-20,4,13,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:10,stgoc,Santiago Sector Centro,,2026-12-16,0,,32,0,"mañana: Nublado variando a despejado / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado"
+2026-12-16 11:46:10,stgoc,Santiago Sector Centro,,2026-12-17,1,16,25,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:46:10,stgoc,Santiago Sector Centro,,2026-12-18,2,14,29,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:10,stgoc,Santiago Sector Centro,,2026-12-19,3,14,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:46:10,stgoc,Santiago Sector Centro,,2026-12-20,4,14,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:04,stgop,Santiago Sector Poniente,SCEL,2026-12-16,0,,32,0,"mañana: Nublado variando a despejado / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado"
+2026-12-16 11:47:04,stgop,Santiago Sector Poniente,SCEL,2026-12-17,1,16,25,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:47:04,stgop,Santiago Sector Poniente,SCEL,2026-12-18,2,14,29,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:04,stgop,Santiago Sector Poniente,SCEL,2026-12-19,3,14,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:04,stgop,Santiago Sector Poniente,SCEL,2026-12-20,4,14,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:40,stgoo,Santiago Sector Oriente,SCTB,2026-12-16,0,,32,0,"mañana: Nublado variando a nubosidad parcial / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado variando a cubierto"
+2026-12-16 11:47:40,stgoo,Santiago Sector Oriente,SCTB,2026-12-17,1,17,24,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado / noche: Nublado
+2026-12-16 11:47:40,stgoo,Santiago Sector Oriente,SCTB,2026-12-18,2,15,29,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:40,stgoo,Santiago Sector Oriente,SCTB,2026-12-19,3,14,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:40,stgoo,Santiago Sector Oriente,SCTB,2026-12-20,4,14,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:48,curacavi,Curacaví,,2026-12-16,0,,32,0,"mañana: Nublado variando a despejado / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado"
+2026-12-16 11:47:48,curacavi,Curacaví,,2026-12-17,1,14,25,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-16 11:47:48,curacavi,Curacaví,,2026-12-18,2,12,29,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-16 11:47:48,curacavi,Curacaví,,2026-12-19,3,11,29,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:48,curacavi,Curacaví,,2026-12-20,4,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:55,melipilla,Melipilla,,2026-12-16,0,,32,0,"mañana: Nublado variando a despejado / tarde: Nublado, ocasionalmente nubosidad parcial / noche: Nublado"
+2026-12-16 11:47:55,melipilla,Melipilla,,2026-12-17,1,15,24,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-16 11:47:55,melipilla,Melipilla,,2026-12-18,2,12,28,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-16 11:47:55,melipilla,Melipilla,,2026-12-19,3,12,28,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-16 11:47:55,melipilla,Melipilla,,2026-12-20,4,11,27,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial

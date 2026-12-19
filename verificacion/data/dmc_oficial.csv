@@ -55174,3 +55174,48 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-19 07:16:49,tocopilla,Tocopilla,,2026-12-21,2,23,27,0,madrugada: Cubierto / mañana: Nublado variando a despejado / tarde: Despejado con viento entre 25 y 40 km/h variando a nublado / noche: Cubierto
 2026-12-19 07:16:49,tocopilla,Tocopilla,,2026-12-22,3,23,26,0,madrugada: Cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial variando a nublado / noche: Cubierto
 2026-12-19 07:16:49,tocopilla,Tocopilla,,2026-12-23,4,22,27,0,madrugada: Cubierto / mañana: Nublado variando a despejado / tarde: Despejado variando a nublado / noche: Cubierto
+2026-12-19 11:50:52,stgoc,Santiago Sector Centro,,2026-12-19,0,,30,0,mañana: Cubierto / tarde: Cubierto variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:50:52,stgoc,Santiago Sector Centro,,2026-12-20,1,15,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:50:52,stgoc,Santiago Sector Centro,,2026-12-21,2,16,28,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:50:52,stgoc,Santiago Sector Centro,,2026-12-22,3,15,30,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:50:52,stgoc,Santiago Sector Centro,,2026-12-23,4,14,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:51:08,stgoo,Santiago Sector Oriente,SCTB,2026-12-19,0,,29,0,mañana: Cubierto / tarde: Cubierto variando a nublado / noche: Nublado
+2026-12-19 11:51:08,stgoo,Santiago Sector Oriente,SCTB,2026-12-20,1,16,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:51:08,stgoo,Santiago Sector Oriente,SCTB,2026-12-21,2,17,28,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:51:08,stgoo,Santiago Sector Oriente,SCTB,2026-12-22,3,16,30,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-19 11:51:08,stgoo,Santiago Sector Oriente,SCTB,2026-12-23,4,15,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:51:45,stgop,Santiago Sector Poniente,SCEL,2026-12-19,0,,30,0,mañana: Cubierto / tarde: Cubierto con viento entre 25 y 40 km/h variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:51:45,stgop,Santiago Sector Poniente,SCEL,2026-12-20,1,14,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:51:45,stgop,Santiago Sector Poniente,SCEL,2026-12-21,2,15,28,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:51:45,stgop,Santiago Sector Poniente,SCEL,2026-12-22,3,14,30,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:51:45,stgop,Santiago Sector Poniente,SCEL,2026-12-23,4,13,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:31,colina,Colina,,2026-12-19,0,,30,0,mañana: Cubierto / tarde: Cubierto variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:52:31,colina,Colina,,2026-12-20,1,14,31,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:31,colina,Colina,,2026-12-21,2,15,29,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:31,colina,Colina,,2026-12-22,3,14,31,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:52:31,colina,Colina,,2026-12-23,4,13,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:31,stgon,Santiago Sector Norte,,2026-12-19,0,,30,0,mañana: Cubierto / tarde: Cubierto variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:52:31,stgon,Santiago Sector Norte,,2026-12-20,1,14,31,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:31,stgon,Santiago Sector Norte,,2026-12-21,2,15,29,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:31,stgon,Santiago Sector Norte,,2026-12-22,3,14,31,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:52:31,stgon,Santiago Sector Norte,,2026-12-23,4,13,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:42,stgos,Santiago Sector Sur,,2026-12-19,0,,30,0,mañana: Cubierto / tarde: Cubierto variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:52:42,stgos,Santiago Sector Sur,,2026-12-20,1,13,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:42,stgos,Santiago Sector Sur,,2026-12-21,2,14,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:52:42,stgos,Santiago Sector Sur,,2026-12-22,3,13,29,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:52:42,stgos,Santiago Sector Sur,,2026-12-23,4,12,23,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:53:31,melipilla,Melipilla,,2026-12-19,0,,29,0,mañana: Cubierto / tarde: Cubierto con viento entre 25 y 40 km/h variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:53:31,melipilla,Melipilla,,2026-12-20,1,14,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:53:31,melipilla,Melipilla,,2026-12-21,2,15,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:53:31,melipilla,Melipilla,,2026-12-22,3,14,28,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:53:31,melipilla,Melipilla,,2026-12-23,4,13,23,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:54:04,curacavi,Curacaví,,2026-12-19,0,,30,0,mañana: Cubierto / tarde: Cubierto con viento entre 25 y 40 km/h variando a nublado / noche: Nubosidad parcial
+2026-12-19 11:54:04,curacavi,Curacaví,,2026-12-20,1,13,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:54:04,curacavi,Curacaví,,2026-12-21,2,14,27,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:54:04,curacavi,Curacaví,,2026-12-22,3,13,29,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Despejado / noche: Nubosidad parcial
+2026-12-19 11:54:04,curacavi,Curacaví,,2026-12-23,4,12,24,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:54:32,snjosemaipo,San José de Maipo,,2026-12-19,0,,28,0,mañana: Cubierto / tarde: Cubierto variando a nublado / noche: Nublado
+2026-12-19 11:54:32,snjosemaipo,San José de Maipo,,2026-12-20,1,13,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:54:32,snjosemaipo,San José de Maipo,,2026-12-21,2,14,26,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-19 11:54:32,snjosemaipo,San José de Maipo,,2026-12-22,3,13,28,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-19 11:54:32,snjosemaipo,San José de Maipo,,2026-12-23,4,12,23,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado

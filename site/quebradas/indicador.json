@@ -1,12 +1,6 @@
 {
-"generado": "2026-12-20T16:06Z",
+"generado": "2026-12-20T18:59Z",
 "lluvia_prevista": {
-"AIFS": {
-"corrida": "20261220_06",
-"mm6": 0.0,
-"mm24": 0.1,
-"mm48": 0.8
-},
 "GFS": {
 "corrida": "20261220_12",
 "mm6": 0.0,
@@ -15,11 +9,9 @@
 }
 },
 "mm6": 0.0,
-"mm24": 0.1,
-"horas_lluvia_7d": {
-"SCTB": 1
-},
-"factor_antecedente": 1.02,
+"mm24": 0.0,
+"horas_lluvia_7d": {},
+"factor_antecedente": 1.0,
 "parametros": {
 "KF": 0.25,
 "beta": [
@@ -43,8 +35,8 @@
 "p24": 0.026,
 "p": 0.026,
 "nivel": "bajo",
-"mm_atencion": 9.8,
-"mm_aviso": 15.9
+"mm_atencion": 10.0,
+"mm_aviso": 16.2
 },
 {
 "id": 2,
@@ -63,8 +55,8 @@
 "p24": 0.026,
 "p": 0.026,
 "nivel": "bajo",
-"mm_atencion": 21.6,
-"mm_aviso": 35.0
+"mm_atencion": 22.0,
+"mm_aviso": 35.7
 },
 {
 "id": 4,

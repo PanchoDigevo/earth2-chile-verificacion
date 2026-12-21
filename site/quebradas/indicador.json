@@ -1,15 +1,21 @@
 {
-"generado": "2026-12-21T00:01Z",
+"generado": "2026-12-21T06:00Z",
 "lluvia_prevista": {
+"AIFS": {
+"corrida": "20261221_00",
+"mm6": 0.0,
+"mm24": 0.2,
+"mm48": 1.9
+},
 "GFS": {
-"corrida": "20261220_18",
+"corrida": "20261221_00",
 "mm6": 0.0,
 "mm24": 0.0,
-"mm48": 0.3
+"mm48": 0.8
 }
 },
 "mm6": 0.0,
-"mm24": 0.0,
+"mm24": 0.2,
 "horas_lluvia_7d": {},
 "factor_antecedente": 1.0,
 "parametros": {

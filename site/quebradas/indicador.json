@@ -1,15 +1,15 @@
 {
-"generado": "2026-12-22T15:49Z",
+"generado": "2026-12-22T18:07Z",
 "lluvia_prevista": {
 "GFS": {
-"corrida": "20261222_00",
+"corrida": "20261222_12",
 "mm6": 0.0,
-"mm24": 0.3,
-"mm48": 0.3
+"mm24": 0.0,
+"mm48": 0.0
 }
 },
 "mm6": 0.0,
-"mm24": 0.3,
+"mm24": 0.0,
 "horas_lluvia_7d": {},
 "factor_antecedente": 1.0,
 "parametros": {

@@ -58974,3 +58974,8 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-22 19:15:13,cochamo,Cochamó,,2026-12-25,3,13,15,1,madrugada: Cubierto y lluvia / mañana: Nublado y chubascos / tarde: Nublado y chubascos / noche: Nublado y chubascos
 2026-12-22 19:15:13,cochamo,Cochamó,,2026-12-26,4,12,20,1,madrugada: Nublado y chubascos / mañana: Nublado y chubascos débiles / tarde: Nublado / noche: Nublado
 2026-12-22 19:15:13,cochamo,Cochamó,,2026-12-27,5,11,23,0,madrugada: Nublado / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-22 22:48:17,antartica,Península Antártica,SCRM,2026-12-23,1,1,3,1,"madrugada: Cubierto / mañana: Cubierto variando a cubierto, chubascos aislados y neblina / tarde: Cubierto, lluvia y neblina / noche: Cubierto, lluvia y neblina"
+2026-12-22 22:48:17,antartica,Península Antártica,SCRM,2026-12-24,2,0,2,1,"madrugada: Cubierto, lluvia y neblina / mañana: Cubierto, chubascos y neblina / tarde: Cubierto y neblina / noche: Cubierto y neblina"
+2026-12-22 22:48:17,antartica,Península Antártica,SCRM,2026-12-25,3,1,3,1,"madrugada: Cubierto, chubascos y neblina / mañana: Cubierto y chubascos / tarde: Cubierto y chubascos / noche: Cubierto y chubascos"
+2026-12-22 22:48:17,antartica,Península Antártica,SCRM,2026-12-26,4,1,2,1,"madrugada: Cubierto y chubascos / mañana: Cubierto y chubascos / tarde: Nublado y chubascos aislados / noche: Nublado, ocasionalmente nubosidad parcial"
+2026-12-22 22:48:17,antartica,Península Antártica,SCRM,2026-12-27,5,0,2,1,madrugada: Nublado / mañana: Cubierto / tarde: Cubierto y chubascos / noche: Cubierto y chubascos

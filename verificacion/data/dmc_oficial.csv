@@ -60539,3 +60539,43 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-24 06:08:09,stgoo,Santiago Sector Oriente,SCTB,2026-12-26,2,15,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-24 06:08:09,stgoo,Santiago Sector Oriente,SCTB,2026-12-27,3,17,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-24 06:08:09,stgoo,Santiago Sector Oriente,SCTB,2026-12-28,4,17,32,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-24 09:48:36,pmontt,Puerto Montt,SCTE,2026-12-24,0,,18,1,"mañana: Nublado y chubascos aislados / tarde: Nublado, chubascos y probable tormenta eléctrica / noche: Cubierto y lluvia"
+2026-12-24 09:48:36,pmontt,Puerto Montt,SCTE,2026-12-25,1,12,17,1,madrugada: Nublado y chubascos / mañana: Nublado / tarde: Nublado y chubascos aislados / noche: Nublado
+2026-12-24 09:48:36,pmontt,Puerto Montt,SCTE,2026-12-26,2,11,18,1,madrugada: Nublado y chubascos débiles / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nublado
+2026-12-24 09:48:36,pmontt,Puerto Montt,SCTE,2026-12-27,3,9,20,0,madrugada: Nublado / mañana: Nublado / tarde: Nublado / noche: Nublado
+2026-12-24 09:48:36,pmontt,Puerto Montt,SCTE,2026-12-28,4,10,18,1,madrugada: Nublado / mañana: Nublado y chubascos débiles / tarde: Nublado y chubascos débiles / noche: Nubosidad parcial
+2026-12-24 11:59:44,stgoc,Santiago Sector Centro,,2026-12-24,0,,27,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial"
+2026-12-24 11:59:44,stgoc,Santiago Sector Centro,,2026-12-25,1,12,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:44,stgoc,Santiago Sector Centro,,2026-12-26,2,14,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:44,stgoc,Santiago Sector Centro,,2026-12-27,3,16,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:44,stgoc,Santiago Sector Centro,,2026-12-28,4,16,32,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:51,stgop,Santiago Sector Poniente,SCEL,2026-12-24,0,,27,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado con viento entre 25 y 40 km/h / noche: Nubosidad parcial"
+2026-12-24 11:59:51,stgop,Santiago Sector Poniente,SCEL,2026-12-25,1,12,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:51,stgop,Santiago Sector Poniente,SCEL,2026-12-26,2,14,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:51,stgop,Santiago Sector Poniente,SCEL,2026-12-27,3,16,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:51,stgop,Santiago Sector Poniente,SCEL,2026-12-28,4,16,32,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:59,stgoo,Santiago Sector Oriente,SCTB,2026-12-24,0,,27,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial"
+2026-12-24 11:59:59,stgoo,Santiago Sector Oriente,SCTB,2026-12-25,1,13,24,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-24 11:59:59,stgoo,Santiago Sector Oriente,SCTB,2026-12-26,2,15,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:59,stgoo,Santiago Sector Oriente,SCTB,2026-12-27,3,17,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 11:59:59,stgoo,Santiago Sector Oriente,SCTB,2026-12-28,4,17,32,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:13,colina,Colina,,2026-12-24,0,,28,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial"
+2026-12-24 12:00:13,colina,Colina,,2026-12-25,1,11,25,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-24 12:00:13,colina,Colina,,2026-12-26,2,13,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:13,colina,Colina,,2026-12-27,3,15,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:13,colina,Colina,,2026-12-28,4,15,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:13,stgon,Santiago Sector Norte,,2026-12-24,0,,28,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial"
+2026-12-24 12:00:13,stgon,Santiago Sector Norte,,2026-12-25,1,11,25,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-24 12:00:13,stgon,Santiago Sector Norte,,2026-12-26,2,13,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:13,stgon,Santiago Sector Norte,,2026-12-27,3,15,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:13,stgon,Santiago Sector Norte,,2026-12-28,4,15,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:25,stgos,Santiago Sector Sur,,2026-12-24,0,,27,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial"
+2026-12-24 12:00:25,stgos,Santiago Sector Sur,,2026-12-25,1,10,23,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-24 12:00:25,stgos,Santiago Sector Sur,,2026-12-26,2,13,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:25,stgos,Santiago Sector Sur,,2026-12-27,3,15,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:00:25,stgos,Santiago Sector Sur,,2026-12-28,4,15,31,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-24 12:02:15,curacavi,Curacaví,,2026-12-24,0,,28,0,"mañana: Nubosidad parcial / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial"
+2026-12-24 12:02:15,curacavi,Curacaví,,2026-12-25,1,11,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:02:15,curacavi,Curacaví,,2026-12-26,2,13,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:02:15,curacavi,Curacaví,,2026-12-27,3,14,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-24 12:02:15,curacavi,Curacaví,,2026-12-28,4,14,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado

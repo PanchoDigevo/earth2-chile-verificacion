@@ -61749,3 +61749,8 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-25 07:10:38,molina,Molina,,2026-12-27,2,13,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
 2026-12-25 07:10:38,molina,Molina,,2026-12-28,3,14,31,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Nubosidad parcial
 2026-12-25 07:10:38,molina,Molina,,2026-12-29,4,14,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-25 08:20:39,antofagasta,Antofagasta,SCFA,2026-12-25,0,,26,1,mañana: Cubierto y llovizna débil variando a nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-25 08:20:39,antofagasta,Antofagasta,SCFA,2026-12-26,1,22,26,1,madrugada: Cubierto y llovizna débil / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial
+2026-12-25 08:20:39,antofagasta,Antofagasta,SCFA,2026-12-27,2,21,27,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado variando a nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-25 08:20:39,antofagasta,Antofagasta,SCFA,2026-12-28,3,21,27,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-25 08:20:39,antofagasta,Antofagasta,SCFA,2026-12-29,4,22,27,0,madrugada: Despejado variando a cubierto / mañana: Nublado variando a despejado / tarde: Despejado variando a nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial

@@ -1,12 +1,6 @@
 {
-"generado": "2026-12-25T17:20Z",
+"generado": "2026-12-25T20:07Z",
 "lluvia_prevista": {
-"AIFS": {
-"corrida": "20261225_06",
-"mm6": 0.0,
-"mm24": 1.0,
-"mm48": 1.0
-},
 "GFS": {
 "corrida": "20261225_12",
 "mm6": 0.0,
@@ -15,7 +9,7 @@
 }
 },
 "mm6": 0.0,
-"mm24": 1.0,
+"mm24": 0.0,
 "horas_lluvia_7d": {},
 "factor_antecedente": 1.0,
 "parametros": {
@@ -38,8 +32,8 @@
 "id": 1,
 "nombre": "Quebrada de Apoquindo (San Carlos de Apoquindo)",
 "p6": 0.026,
-"p24": 0.027,
-"p": 0.027,
+"p24": 0.026,
+"p": 0.026,
 "nivel": "bajo",
 "mm_atencion": 10.0,
 "mm_aviso": 16.2
@@ -148,8 +142,8 @@
 "id": 12,
 "nombre": "Quebrada San Francisco",
 "p6": 0.026,
-"p24": 0.027,
-"p": 0.027,
+"p24": 0.026,
+"p": 0.026,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -158,8 +152,8 @@
 "id": 13,
 "nombre": "Quebrada Las Cañitas",
 "p6": 0.026,
-"p24": 0.027,
-"p": 0.027,
+"p24": 0.026,
+"p": 0.026,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null
@@ -188,8 +182,8 @@
 "id": 16,
 "nombre": "Quebrada del Garin",
 "p6": 0.026,
-"p24": 0.027,
-"p": 0.027,
+"p24": 0.026,
+"p": 0.026,
 "nivel": "sin_quema",
 "mm_atencion": null,
 "mm_aviso": null

@@ -62794,3 +62794,23 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-26 05:36:40,calera,La Calera/Quillota,,2026-12-28,2,12,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-26 05:36:40,calera,La Calera/Quillota,,2026-12-29,3,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-26 05:36:40,calera,La Calera/Quillota,,2026-12-30,4,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-26 06:42:24,sancarlos,San Carlos,,2026-12-26,0,,24,0,mañana: Nublado y neblina variando a despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-26 06:42:24,sancarlos,San Carlos,,2026-12-27,1,10,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-26 06:42:24,sancarlos,San Carlos,,2026-12-28,2,13,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-26 06:42:24,sancarlos,San Carlos,,2026-12-29,3,10,26,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-26 06:42:24,sancarlos,San Carlos,,2026-12-30,4,10,26,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-26 08:27:24,parral,Parral,,2026-12-26,0,,26,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-26 08:27:24,parral,Parral,,2026-12-27,1,12,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-26 08:27:24,parral,Parral,,2026-12-28,2,13,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Nubosidad parcial
+2026-12-26 08:27:24,parral,Parral,,2026-12-29,3,11,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-26 08:27:24,parral,Parral,,2026-12-30,4,10,29,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-26 08:27:33,linares,Linares,,2026-12-26,0,,29,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-26 08:27:33,linares,Linares,,2026-12-27,1,12,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-26 08:27:33,linares,Linares,,2026-12-28,2,14,31,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Nubosidad parcial
+2026-12-26 08:27:33,linares,Linares,,2026-12-29,3,13,30,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-26 08:27:33,linares,Linares,,2026-12-30,4,12,29,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-26 11:54:36,arica,Arica,SCAR,2026-12-26,0,,29,1,mañana: Cubierto y llovizna / tarde: Nublado y chubascos aislados variando a cubierto con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-26 11:54:36,arica,Arica,SCAR,2026-12-27,1,23,28,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-26 11:54:36,arica,Arica,SCAR,2026-12-28,2,23,28,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nubosidad parcial variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-26 11:54:36,arica,Arica,SCAR,2026-12-29,3,23,28,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nubosidad parcial variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto
+2026-12-26 11:54:36,arica,Arica,SCAR,2026-12-30,4,24,28,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nubosidad parcial variando a nublado con viento entre 25 y 40 km/h / noche: Cubierto

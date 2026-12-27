@@ -63854,3 +63854,28 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-27 06:07:37,snjosemaipo,San José de Maipo,,2026-12-29,2,13,29,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
 2026-12-27 06:07:37,snjosemaipo,San José de Maipo,,2026-12-30,3,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
 2026-12-27 06:07:37,snjosemaipo,San José de Maipo,,2026-12-31,4,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-27 07:27:01,putre,Putre,,2026-12-27,0,,17,1,"mañana: Cubierto y chubascos / tarde: Cubierto, chubascos y probable tormenta eléctrica / noche: Cubierto, chubascos y probable tormenta eléctrica"
+2026-12-27 07:27:01,putre,Putre,,2026-12-28,1,6,17,1,"madrugada: Nublado / mañana: Nublado / tarde: Cubierto, chubascos y probable tormenta eléctrica / noche: Cubierto, chubascos y probable tormenta eléctrica"
+2026-12-27 07:27:01,putre,Putre,,2026-12-29,2,7,17,1,"madrugada: Nublado / mañana: Nublado / tarde: Cubierto, chubascos y probable tormenta eléctrica / noche: Cubierto y chubascos"
+2026-12-27 07:27:01,putre,Putre,,2026-12-30,3,6,16,0,madrugada: Nublado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-27 07:27:01,putre,Putre,,2026-12-31,4,6,17,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Nublado / noche: Nublado
+2026-12-27 07:27:15,colchane,Colchane,,2026-12-27,0,,22,1,"mañana: Cubierto y chubascos / tarde: Cubierto, chubascos y probable tormenta eléctrica con viento entre 25 y 40 km/h / noche: Cubierto, chubascos y probable tormenta eléctrica con viento entre 25 y 40 km/h"
+2026-12-27 07:27:15,colchane,Colchane,,2026-12-28,1,4,21,1,"madrugada: Nublado / mañana: Nublado / tarde: Cubierto, chubascos y probable tormenta eléctrica con viento entre 25 y 40 km/h / noche: Cubierto, chubascos y probable tormenta eléctrica con viento entre 25 y 40 km/h"
+2026-12-27 07:27:15,colchane,Colchane,,2026-12-29,2,4,22,1,"madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Cubierto, chubascos y probable tormenta eléctrica con viento entre 25 y 40 km/h / noche: Cubierto y chubascos con viento entre 25 y 40 km/h"
+2026-12-27 07:27:15,colchane,Colchane,,2026-12-30,3,2,24,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial con viento entre 25 y 40 km/h
+2026-12-27 07:27:15,colchane,Colchane,,2026-12-31,4,2,25,0,madrugada: Nubosidad parcial / mañana: Despejado / tarde: Nublado con viento entre 25 y 40 km/h / noche: Nublado con viento entre 25 y 40 km/h
+2026-12-27 09:24:57,valpo,Valparaíso,,2026-12-27,0,,25,0,mañana: Nublado variando a despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado variando a nubosidad parcial
+2026-12-27 09:24:57,valpo,Valparaíso,,2026-12-28,1,12,24,0,madrugada: Nublado / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-27 09:24:57,valpo,Valparaíso,,2026-12-29,2,12,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-27 09:24:57,valpo,Valparaíso,,2026-12-30,3,12,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-27 09:24:57,valpo,Valparaíso,,2026-12-31,4,12,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-27 09:25:05,vdelmar,Viña del Mar,,2026-12-27,0,,25,0,mañana: Nublado variando a despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado variando a nubosidad parcial
+2026-12-27 09:25:05,vdelmar,Viña del Mar,,2026-12-28,1,11,25,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-27 09:25:05,vdelmar,Viña del Mar,,2026-12-29,2,11,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-27 09:25:05,vdelmar,Viña del Mar,,2026-12-30,3,11,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-27 09:25:05,vdelmar,Viña del Mar,,2026-12-31,4,11,23,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-27 09:25:16,papudo,Papudo/Zapallar,,2026-12-27,0,,23,0,mañana: Nublado variando a despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado variando a nubosidad parcial
+2026-12-27 09:25:16,papudo,Papudo/Zapallar,,2026-12-28,1,11,23,0,madrugada: Nublado / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-27 09:25:16,papudo,Papudo/Zapallar,,2026-12-29,2,13,22,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-27 09:25:16,papudo,Papudo/Zapallar,,2026-12-30,3,11,22,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-27 09:25:16,papudo,Papudo/Zapallar,,2026-12-31,4,11,22,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Nubosidad parcial

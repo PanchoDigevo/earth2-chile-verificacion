@@ -64919,3 +64919,58 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-28 06:02:30,cobquecura,Cobquecura,,2026-12-30,2,11,23,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
 2026-12-28 06:02:30,cobquecura,Cobquecura,,2026-12-31,3,12,24,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
 2026-12-28 06:02:30,cobquecura,Cobquecura,,2027-01-01,4,13,23,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-28 07:24:40,curico,Curicó,SCIC,2026-12-28,0,,32,0,mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:24:40,curico,Curicó,SCIC,2026-12-29,1,15,30,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-28 07:24:40,curico,Curicó,SCIC,2026-12-30,2,12,31,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-28 07:24:40,curico,Curicó,SCIC,2026-12-31,3,13,33,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:24:40,curico,Curicó,SCIC,2027-01-01,4,15,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Nubosidad parcial
+2026-12-28 07:24:40,molina,Molina,,2026-12-28,0,,32,0,mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:24:40,molina,Molina,,2026-12-29,1,15,30,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Despejado
+2026-12-28 07:24:40,molina,Molina,,2026-12-30,2,12,31,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-28 07:24:40,molina,Molina,,2026-12-31,3,13,33,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:24:40,molina,Molina,,2027-01-01,4,15,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Nubosidad parcial
+2026-12-28 07:25:16,linares,Linares,,2026-12-28,0,,31,0,mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:25:16,linares,Linares,,2026-12-29,1,15,30,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-28 07:25:16,linares,Linares,,2026-12-30,2,12,30,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:16,linares,Linares,,2026-12-31,3,12,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:16,linares,Linares,,2027-01-01,4,14,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:26,parral,Parral,,2026-12-28,0,,31,0,mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:25:26,parral,Parral,,2026-12-29,1,12,28,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:25:26,parral,Parral,,2026-12-30,2,10,30,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-28 07:25:26,parral,Parral,,2026-12-31,3,11,32,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:26,parral,Parral,,2027-01-01,4,11,31,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:40,calera,La Calera/Quillota,,2026-12-28,0,,31,0,mañana: Nublado y neblina variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:40,calera,La Calera/Quillota,,2026-12-29,1,12,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:40,calera,La Calera/Quillota,,2026-12-30,2,14,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:40,calera,La Calera/Quillota,,2026-12-31,3,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:40,calera,La Calera/Quillota,,2027-01-01,4,14,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:49,olmue,Villa Alemana/Quilpué,,2026-12-28,0,,32,0,mañana: Nublado y neblina variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:49,olmue,Villa Alemana/Quilpué,,2026-12-29,1,12,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:49,olmue,Villa Alemana/Quilpué,,2026-12-30,2,14,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:49,olmue,Villa Alemana/Quilpué,,2026-12-31,3,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:25:49,olmue,Villa Alemana/Quilpué,,2027-01-01,4,14,28,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:26:17,sancarlos,San Carlos,,2026-12-28,0,,30,0,mañana: Despejado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:17,sancarlos,San Carlos,,2026-12-29,1,11,25,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:17,sancarlos,San Carlos,,2026-12-30,2,10,27,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:17,sancarlos,San Carlos,,2026-12-31,3,9,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:26:17,sancarlos,San Carlos,,2027-01-01,4,12,30,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:26:33,angeles,Los Ángeles,SCGE,2026-12-28,0,,29,0,mañana: Despejado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:33,angeles,Los Ángeles,SCGE,2026-12-29,1,12,23,0,madrugada: Nubosidad parcial / mañana: Nublado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:33,angeles,Los Ángeles,SCGE,2026-12-30,2,10,24,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:33,angeles,Los Ángeles,SCGE,2026-12-31,3,11,29,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:26:33,angeles,Los Ángeles,SCGE,2027-01-01,4,13,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:40:01,chillan,Chillán,SCCH,2026-12-28,0,,30,0,mañana: Despejado variando a nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:40:01,chillan,Chillán,SCCH,2026-12-29,1,12,26,0,madrugada: Nubosidad parcial / mañana: Nubosidad parcial / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:40:01,chillan,Chillán,SCCH,2026-12-30,2,11,28,0,madrugada: Despejado / mañana: Despejado con viento entre 25 y 40 km/h / tarde: Despejado con viento entre 25 y 40 km/h / noche: Despejado con viento entre 25 y 40 km/h
+2026-12-28 07:40:01,chillan,Chillán,SCCH,2026-12-31,3,10,32,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 07:40:01,chillan,Chillán,SCCH,2027-01-01,4,13,31,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 08:18:12,parenas,Punta Arenas,SCCI,2026-12-28,0,,12,1,"mañana: Nublado, ocasionalmente nubosidad parcial y chubascos débiles con viento entre 60 y 80 km/h / tarde: Nublado y chubascos débiles con viento entre 60 y 80 km/h / noche: Nublado y chubascos débiles con viento entre 60 y 80 km/h"
+2026-12-28 08:18:12,parenas,Punta Arenas,SCCI,2026-12-29,1,5,13,1,madrugada: Nublado con viento entre 40 y 60 km/h / mañana: Nublado con viento entre 40 y 60 km/h / tarde: Nublado variando a nubosidad parcial y chubascos débiles con viento entre 40 y 60 km/h / noche: Nubosidad parcial variando a nublado con viento entre 40 y 60 km/h
+2026-12-28 08:18:12,parenas,Punta Arenas,SCCI,2026-12-30,2,7,14,1,"madrugada: Nublado, ocasionalmente nubosidad parcial y chubascos débiles con viento entre 40 y 60 km/h / mañana: Nublado con viento entre 40 y 60 km/h / tarde: Nublado con viento entre 60 y 80 km/h / noche: Nublado y chubascos débiles con viento entre 60 y 80 km/h"
+2026-12-28 08:18:12,parenas,Punta Arenas,SCCI,2026-12-31,3,8,16,0,"madrugada: Nublado con viento entre 40 y 60 km/h / mañana: Nublado con viento entre 40 y 60 km/h / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nubosidad parcial, ocasionalmente nublado con viento entre 25 y 40 km/h"
+2026-12-28 08:18:12,parenas,Punta Arenas,SCCI,2027-01-01,4,8,17,0,"madrugada: Nubosidad parcial, ocasionalmente nublado con viento entre 25 y 40 km/h / mañana: Nubosidad parcial, ocasionalmente nublado / tarde: Nubosidad parcial, ocasionalmente nublado / noche: Nubosidad parcial, ocasionalmente nublado"
+2026-12-28 12:35:08,snjosemaipo,San José de Maipo,,2026-12-28,0,,32,0,mañana: Despejado / tarde: Despejado variando a nubosidad parcial con viento entre 25 y 40 km/h / noche: Despejado
+2026-12-28 12:35:08,snjosemaipo,San José de Maipo,,2026-12-29,1,12,32,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nublado / noche: Despejado
+2026-12-28 12:35:08,snjosemaipo,San José de Maipo,,2026-12-30,2,11,33,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-28 12:35:08,snjosemaipo,San José de Maipo,,2026-12-31,3,13,32,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado
+2026-12-28 12:35:08,snjosemaipo,San José de Maipo,,2027-01-01,4,13,30,0,madrugada: Despejado / mañana: Despejado / tarde: Nubosidad parcial / noche: Despejado

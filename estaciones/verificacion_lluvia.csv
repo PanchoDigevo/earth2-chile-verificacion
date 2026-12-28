@@ -32200,3 +32200,5 @@ IFS,2026-12-27 12:00,18,2026-12-27 21:00,2026-12-28 03:00,SCEL,Santiago (Pudahue
 GFS,2026-12-28 00:00,6,2026-12-27 21:00,2026-12-28 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-27 18:00,6,2026-12-27 15:00,2026-12-27 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 AIFS,2026-12-27 18:00,12,2026-12-27 21:00,2026-12-28 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-27 18:00,6,2026-12-27 15:00,2026-12-27 21:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-27 18:00,12,2026-12-27 21:00,2026-12-28 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0

@@ -33533,3 +33533,6 @@ AIFS,2026-12-31 00:00,6,2026-12-30 21:00,2026-12-31 03:00,SCEL,Santiago (Pudahue
 AIFS,2026-12-31 00:00,12,2026-12-31 03:00,2026-12-31 09:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 GFS,2026-12-31 06:00,6,2026-12-31 03:00,2026-12-31 09:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
 IFS,2026-12-31 06:00,6,2026-12-31 03:00,2026-12-31 09:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+AIFS,2026-12-31 06:00,6,2026-12-31 03:00,2026-12-31 09:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-31 00:00,6,2026-12-30 21:00,2026-12-31 03:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0
+IFS,2026-12-31 00:00,12,2026-12-31 03:00,2026-12-31 09:00,SCEL,Santiago (Pudahuel),Pudahuel (aeropuerto),85574,0.8,0.0,0.0

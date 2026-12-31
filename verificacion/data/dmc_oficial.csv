@@ -67609,3 +67609,23 @@ emision,indice,ciudad,icao,fecha,dia,tmin,tmax,lluvia,texto
 2026-12-30 17:27:35,taltal,Taltal,,2027-01-02,3,22,26,1,madrugada: Cubierto y llovizna / mañana: Cubierto y llovizna / tarde: Nublado / noche: Nublado
 2026-12-30 17:27:35,taltal,Taltal,,2027-01-03,4,21,27,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial
 2026-12-30 17:27:35,taltal,Taltal,,2027-01-04,5,21,27,0,madrugada: Nublado / mañana: Nublado variando a despejado / tarde: Despejado / noche: Despejado
+2026-12-30 17:35:39,chanaral,Chañaral,,2026-12-31,1,21,22,1,madrugada: Cubierto / mañana: Cubierto y llovizna variando a nublado / tarde: Nublado variando a despejado / noche: Despejado variando a nublado
+2026-12-30 17:35:39,chanaral,Chañaral,,2027-01-01,2,21,23,1,madrugada: Cubierto y llovizna / mañana: Cubierto y llovizna variando a nublado / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial variando a cubierto
+2026-12-30 17:35:39,chanaral,Chañaral,,2027-01-02,3,20,23,1,madrugada: Cubierto y llovizna / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado variando a nublado
+2026-12-30 17:35:39,chanaral,Chañaral,,2027-01-03,4,20,24,0,madrugada: Cubierto / mañana: Cubierto variando a nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-30 17:35:39,chanaral,Chañaral,,2027-01-04,5,20,22,0,madrugada: Cubierto / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado variando a nublado
+2026-12-30 17:36:09,caldera,Caldera,,2026-12-31,1,21,23,1,madrugada: Cubierto / mañana: Cubierto y llovizna variando a nublado / tarde: Nublado variando a despejado / noche: Despejado variando a nublado
+2026-12-30 17:36:09,caldera,Caldera,,2027-01-01,2,20,24,1,madrugada: Cubierto y llovizna / mañana: Cubierto y llovizna variando a nublado / tarde: Nublado variando a nubosidad parcial / noche: Nubosidad parcial variando a cubierto
+2026-12-30 17:36:09,caldera,Caldera,,2027-01-02,3,21,24,1,madrugada: Cubierto y llovizna / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado
+2026-12-30 17:36:09,caldera,Caldera,,2027-01-03,4,20,25,0,madrugada: Cubierto / mañana: Cubierto variando a nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-30 17:36:09,caldera,Caldera,,2027-01-04,5,20,23,0,madrugada: Nubosidad parcial variando a cubierto / mañana: Cubierto / tarde: Nublado variando a despejado / noche: Despejado variando a nublado
+2026-12-30 17:41:48,pmontt,Puerto Montt,SCTE,2026-12-31,1,10,20,0,madrugada: Nubosidad parcial / mañana: Nublado / tarde: Despejado / noche: Despejado
+2026-12-30 17:41:48,pmontt,Puerto Montt,SCTE,2027-01-01,2,11,24,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-30 17:41:48,pmontt,Puerto Montt,SCTE,2027-01-02,3,13,26,0,madrugada: Despejado / mañana: Despejado / tarde: Despejado / noche: Despejado
+2026-12-30 17:41:48,pmontt,Puerto Montt,SCTE,2027-01-03,4,12,28,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Despejado / noche: Despejado
+2026-12-30 17:41:48,pmontt,Puerto Montt,SCTE,2027-01-04,5,13,28,0,madrugada: Despejado / mañana: Nubosidad parcial / tarde: Nubosidad parcial / noche: Nubosidad parcial
+2026-12-30 20:34:58,tocopilla,Tocopilla,,2026-12-31,1,24,28,1,madrugada: Cubierto y llovizna / mañana: Cubierto y llovizna variando a nublado / tarde: Nubosidad parcial variando a nublado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-30 20:34:58,tocopilla,Tocopilla,,2027-01-01,2,22,28,0,madrugada: Cubierto / mañana: Nublado variando a nubosidad parcial / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-30 20:34:58,tocopilla,Tocopilla,,2027-01-02,3,22,27,0,madrugada: Cubierto / mañana: Nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-30 20:34:58,tocopilla,Tocopilla,,2027-01-03,4,22,27,0,madrugada: Cubierto / mañana: Cubierto variando a nublado / tarde: Despejado con viento entre 25 y 40 km/h / noche: Nublado
+2026-12-30 20:34:58,tocopilla,Tocopilla,,2027-01-04,5,22,27,0,madrugada: Cubierto / mañana: Cubierto variando a nublado / tarde: Nubosidad parcial con viento entre 25 y 40 km/h / noche: Nublado

@@ -1,21 +1,15 @@
 {
-"generado": "2027-01-01T15:18Z",
+"generado": "2027-01-01T21:24Z",
 "lluvia_prevista": {
-"AIFS": {
-"corrida": "20270101_06",
-"mm6": 0.0,
-"mm24": 0.2,
-"mm48": 0.9
-},
 "GFS": {
-"corrida": "20270101_06",
+"corrida": "20270101_12",
 "mm6": 0.0,
 "mm24": 0.0,
 "mm48": 0.1
 }
 },
 "mm6": 0.0,
-"mm24": 0.2,
+"mm24": 0.0,
 "horas_lluvia_7d": {},
 "factor_antecedente": 1.0,
 "parametros": {
